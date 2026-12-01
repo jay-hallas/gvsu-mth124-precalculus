@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="mth124-group-quiz-5">
+<title>Group Quiz 5: Sinusoidal Models and Exponential Functions</title>
+
+<introduction>
+<p>Work together as a group. Each problem is worth 5 points.</p>
+<p>
+<ul>
+<li>Explain your reasoning in complete sentences where asked.</li>
+<li>Show your work for any calculations in as much detail as possible.</li>
+<li>Since it is a team quiz, make sure you agree on your final answers; think of ways to double check your work for each problem.</li>
+<li>Invite everyone to participate, and try to build as much understanding as you can for each problem.</li>
+</ul>
+</p>
+</introduction>
+
+<!-- ============================================================ -->
+<!-- Page 1: building a sinusoidal model                           -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq124-5-wind-turbine">
+<introduction>
+<p>The blades of a wind turbine are <m>30</m> feet long, and the center of the turbine, where the blades meet, is <m>90</m> feet above the ground. The blades make one full turn every <m>4</m> seconds. At <m>t = 0</m> seconds, the tip of one blade is level with the center of the turbine and moving downward. Let <m>f(t)</m> be the height of that blade tip above the ground, in feet, <m>t</m> seconds later.</p>
+</introduction>
+<task>
+<statement>
+<p>At <m>t = 0</m>, where does the model start? Circle one choice in each row.</p>
+<tabular halign="center">
+<col width="25%"/>
+<col width="25%"/>
+<col width="25%"/>
+<col width="25%"/>
+<row><cell>maximum</cell><cell>minimum</cell><cell>midline, going up</cell><cell>midline, going down</cell></row>
+<row><cell><m>\cos(Bt)</m></cell><cell><m>-\cos(Bt)</m></cell><cell><m>\sin(Bt)</m></cell><cell><m>-\sin(Bt)</m></cell></row>
+</tabular>
+</statement>
+</task>
+<task workspace="0.75in">
+<statement>
+<p>Find the maximum and minimum heights of the blade tip. Use them to find the midline and the amplitude.</p>
+<p>Max: <fillin characters="6"/> Min: <fillin characters="6"/> Midline: <m>y =</m> <fillin characters="6"/> Amplitude: <fillin characters="6"/></p>
+</statement>
+</task>
+<task workspace="0.75in">
+<statement>
+<p>Find the period and <m>B</m>, then write a formula for <m>f(t)</m>.</p>
+<p><m>f(t) =</m> <fillin characters="24"/></p>
+</statement>
+</task>
+<task workspace="1in">
+<statement><p>Use your formula to find <m>f(3)</m>. Explain in a complete sentence why this answer makes sense for the turbine.</p></statement>
+</task>
+</exercise>
+</page>
+
+<!-- ============================================================ -->
+<!-- Page 2: exponential functions                                 -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq124-5-exponential-tables">
+<introduction>
+<p>For each table, decide whether it could be an exponential function. Show the ratios you compute. If the table is exponential, write a formula <m>f(x) = a \cdot b^x</m>. If it is not, explain how you know.</p>
+</introduction>
+<task workspace="0.75in">
+<statement>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<col right="major"/>
+<col right="minor"/>
+<col right="minor"/>
+<col right="minor"/>
+<col/>
+<row bottom="minor"><cell><m>x</m></cell><cell><m>0</m></cell><cell><m>1</m></cell><cell><m>2</m></cell><cell><m>3</m></cell></row>
+<row><cell><m>y</m></cell><cell><m>200</m></cell><cell><m>120</m></cell><cell><m>72</m></cell><cell><m>43.2</m></cell></row>
+</tabular>
+<p>Exponential? <alert>Yes</alert> <alert>No</alert> <m>f(x) =</m> <fillin characters="16"/></p>
+</statement>
+</task>
+<task workspace="0.75in">
+<statement>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<col right="major"/>
+<col right="minor"/>
+<col right="minor"/>
+<col right="minor"/>
+<col/>
+<row bottom="minor"><cell><m>x</m></cell><cell><m>0</m></cell><cell><m>1</m></cell><cell><m>2</m></cell><cell><m>3</m></cell></row>
+<row><cell><m>y</m></cell><cell><m>3</m></cell><cell><m>6</m></cell><cell><m>12</m></cell><cell><m>21</m></cell></row>
+</tabular>
+<p>Exponential? <alert>Yes</alert> <alert>No</alert> <m>f(x) =</m> <fillin characters="16"/></p>
+</statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq124-5-town-population">
+<introduction>
+<p>A small town has <m>4{,}800</m> residents, and its population grows by <m>3.5\%</m> each year. Let <m>P(t)</m> be the population of the town <m>t</m> years from now.</p>
+</introduction>
+<task workspace="0.6in">
+<statement><p>What is the growth factor <m>b</m>? Explain in a complete sentence where it comes from.</p></statement>
+</task>
+<task workspace="0.5in">
+<statement><p>Write a formula for <m>P(t)</m>.</p></statement>
+</task>
+<task workspace="0.5in">
+<statement><p>Find the population of the town <m>10</m> years from now, rounded to the nearest person.</p></statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq124-5-half-life">
+<introduction>
+<p>A patient is given a <m>600</m> mg dose of a medication that has a half-life of <m>8</m> hours. Let <m>A(t)</m> be the amount of the medication left in the patient's body, in milligrams, <m>t</m> hours after the dose.</p>
+</introduction>
+<task workspace="0.6in">
+<statement><p>Write a formula for <m>A(t)</m>.</p></statement>
+</task>
+<task workspace="0.6in">
+<statement><p>How much of the medication is left after one full day?</p></statement>
+</task>
+<task workspace="0.5in">
+<statement><p>How much of the medication is left after <m>12</m> hours? Round to two decimal places.</p></statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq124-5-two-points">
+<introduction>
+<p>Find an exponential function <m>f(x) = a \cdot b^x</m> whose graph passes through the points <m>(2, 80)</m> and <m>(5, 10)</m>.</p>
+</introduction>
+<task workspace="0.5in">
+<statement><p>Substitute each point into <m>f(x) = a \cdot b^x</m> to write two equations.</p></statement>
+</task>
+<task workspace="0.75in">
+<statement><p>Use your two equations to find <m>b</m>. Show the division you use to cancel <m>a</m>.</p></statement>
+</task>
+<task workspace="0.75in">
+<statement>
+<p>Find <m>a</m> and write a formula for <m>f(x)</m>. Then check that your formula gives <m>f(5) = 10</m>.</p>
+<p><m>f(x) =</m> <fillin characters="24"/></p>
+</statement>
+</task>
+</exercise>
+</page>
+
+<!--
+INSTRUCTOR KEY (not rendered)
+
+Problem 1:
+  (a) Midline, going down: -sin(Bt).
+  (b) Max 90 + 30 = 120 ft, min 90 - 30 = 60 ft. Midline y = 90, amplitude 30.
+  (c) Period 4 seconds, B = 2pi/4 = pi/2, f(t) = -30sin((pi/2)t) + 90.
+  (d) f(3) = -30sin(3pi/2) + 90 = 120 ft. Three seconds is three quarters of a turn: bottom at t = 1,
+      middle at t = 2, top at t = 3.
+  Common errors: amplitude 60; max 90 + 60; using sin(Bt) and ignoring direction; B = 4. A group that
+  gets f(3) = 60 has probably used sin(Bt).
+
+Problem 2:
+  (a) 120/200 = 72/120 = 43.2/72 = 0.6. Exponential: f(x) = 200(0.6)^x.
+  (b) 6/3 = 2 and 12/6 = 2, but 21/12 = 1.75. Not exponential.
+
+Problem 3:
+  (a) b = 1 + 0.035 = 1.035. The town keeps 100% of its population and adds another 3.5% each year.
+  (b) P(t) = 4800(1.035)^t
+  (c) P(10) = 4800(1.035)^10, about 6770.9, so about 6,771 people.
+
+Problem 4:
+  (a) A(t) = 600(1/2)^(t/8)
+  (b) 24 hours is 3 half-lives: A(24) = 600(1/2)^3 = 75 mg.
+  (c) A(12) = 600(1/2)^1.5, about 212.13 mg (between 300 and 150 mg, as expected).
+
+Problem 5:
+  (a) 80 = ab^2 and 10 = ab^5.
+  (b) ab^5 / ab^2 = 10/80, so b^3 = 1/8 and b = 1/2.
+  (c) 80 = a(1/4), so a = 320 and f(x) = 320(1/2)^x. Check: f(5) = 320/32 = 10.
+-->
+</worksheet>
