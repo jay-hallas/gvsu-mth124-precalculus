@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="mth124-group-quiz-2">
+<title>Group Quiz 2: Rate of Change and Linear Functions</title>
+
+<introduction>
+<p>Work together as a group. Each problem is worth 5 points.</p>
+<p>
+<ul>
+<li>Explain your reasoning in complete sentences where asked.</li>
+<li>Show your work for any calculations in as much detail as possible.</li>
+<li>Since it is a team quiz, make sure you agree on your final answers; think of ways to double check your work for each problem.</li>
+<li>Invite everyone to participate, and try to build as much understanding as you can for each problem.</li>
+</ul>
+</p>
+</introduction>
+
+<!-- ============================================================ -->
+<!-- Page 1: average rate of change                                -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq124-2-formula">
+<introduction>
+<p>Let <m>g(x) = x^2 + 2x - 3</m>.</p>
+</introduction>
+<task workspace="1in">
+<statement><p>Determine <m>g(-1)</m> and <m>g(3)</m>. Show each step of your simplification.</p></statement>
+</task>
+<task workspace="1in">
+<statement><p>Find the average rate of change of <m>g</m> from <m>x = -1</m> to <m>x = 3</m>. Show the values you use in the numerator and the denominator.</p></statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq124-2-coffee">
+<introduction>
+<p>A cup of coffee is left on a desk to cool. Its temperature <m>H</m> (measured in degrees Fahrenheit) is a function of the time <m>t</m> (measured in minutes) since it was poured. Let <m>H = f(t)</m>.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<col right="major"/>
+<col right="minor"/>
+<col right="minor"/>
+<col right="minor"/>
+<col right="minor"/>
+<col/>
+<row bottom="minor"><cell><m>t</m> (minutes)</cell><cell><m>0</m></cell><cell><m>5</m></cell><cell><m>10</m></cell><cell><m>15</m></cell><cell><m>20</m></cell></row>
+<row><cell><m>f(t)</m> (<m>^\circ</m>F)</cell><cell><m>185</m></cell><cell><m>158</m></cell><cell><m>138</m></cell><cell><m>124</m></cell><cell><m>114</m></cell></row>
+</tabular>
+</introduction>
+<task workspace="0.9in">
+<statement><p>Find the average rate of change of the temperature from <m>t=0</m> to <m>t=10</m>, and state its units.</p></statement>
+</task>
+<task workspace="0.75in">
+<statement><p>Write a full sentence explaining what your answer to part (a) means in the context of the coffee. Do not use the letters <m>f</m>, <m>H</m>, or <m>t</m>.</p></statement>
+</task>
+</exercise>
+</page>
+
+<!-- ============================================================ -->
+<!-- Page 2: linear functions                                      -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq124-2-linear-table">
+<introduction>
+<p>The table below represents a linear function <m>f(x)</m>.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<col right="major"/>
+<col right="minor"/>
+<col right="minor"/>
+<col right="minor"/>
+<col right="minor"/>
+<col/>
+<row bottom="minor"><cell><m>x</m></cell><cell><m>-2</m></cell><cell><m>1</m></cell><cell><m>4</m></cell><cell><m>7</m></cell><cell><m>10</m></cell></row>
+<row><cell><m>f(x)</m></cell><cell><m>11</m></cell><cell><m>5</m></cell><cell><m>-1</m></cell><cell><m>-7</m></cell><cell><m>-13</m></cell></row>
+</tabular>
+</introduction>
+<task workspace="0.9in">
+<statement><p>Find the slope of <m>f</m>. Show the values you use in the numerator and the denominator.</p></statement>
+</task>
+<task workspace="1.1in">
+<statement><p>Find a formula for <m>f(x)</m> in the form <m>f(x) = mx + b</m>. Then use your formula to check one other value from the table.</p></statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq124-2-truck-rental">
+<introduction>
+<p>A moving truck rental company charges a flat daily fee plus a fixed cost for each mile driven. A customer who drives the truck <m>40</m> miles in one day pays $86. A customer who drives the truck <m>100</m> miles in one day pays $131. Let <m>C(m)</m> be the cost in dollars of renting the truck for one day and driving it <m>m</m> miles.</p>
+</introduction>
+<task workspace="0.5in">
+<statement><p>Write the two pieces of information above as ordered pairs <m>(m, C(m))</m>.</p></statement>
+</task>
+<task workspace="1.1in">
+<statement><p>Find a linear model <m>C(m) = am + b</m> for the cost of the rental.</p></statement>
+</task>
+<task workspace="0.9in">
+<statement><p>What do the slope and the vertical intercept of your model mean for a customer? Answer in complete sentences with units.</p></statement>
+</task>
+<task workspace="0.6in">
+<statement><p>Use your model to find the cost of driving the truck <m>250</m> miles in one day.</p></statement>
+</task>
+</exercise>
+</page>
+
+<!--
+INSTRUCTOR KEY (not rendered)
+
+Problem 1:
+  (a) g(-1) = 1 - 2 - 3 = -4 and g(3) = 9 + 6 - 3 = 12. Watch for (-1)^2 entered as -1.
+  (b) (12 - (-4))/(3 - (-1)) = 16/4 = 4.
+
+Problem 2:
+  (a) (138 - 185)/(10 - 0) = -47/10 = -4.7 degrees Fahrenheit per minute.
+  (b) Over the first ten minutes after it was poured, the temperature of the coffee dropped by an
+      average of 4.7 degrees Fahrenheit each minute.
+
+Problem 3:
+  (a) Using (1,5) and (4,-1): m = (-1 - 5)/(4 - 1) = -6/3 = -2. Inputs go up by 3, not 1.
+  (b) 5 = -2(1) + b, so b = 7 and f(x) = -2x + 7. Check: f(10) = -20 + 7 = -13.
+
+Problem 4:
+  (a) (40, 86) and (100, 131).
+  (b) a = 45/60 = 0.75. 86 = 0.75(40) + b, so b = 56. C(m) = 0.75m + 56.
+  (c) Each additional mile adds $0.75 to the cost. The flat daily fee is $56, the cost even if the
+      truck is driven 0 miles.
+  (d) C(250) = 187.50 + 56 = $243.50.
+-->
+</worksheet>
