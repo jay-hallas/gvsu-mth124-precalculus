@@ -92,6 +92,23 @@
                                
     </chapter>
 
+    <chapter xml:id="group-quizzes">
+      <title>Group Quizzes</title>
+
+      <introduction>
+        <p>
+          These are copies of the group quizzes completed in class.
+        </p>
+      </introduction>
+
+      <xi:include href="./group-quizzes/group-quiz-01.ptx"/>
+      <xi:include href="./group-quizzes/group-quiz-02.ptx"/>
+      <xi:include href="./group-quizzes/group-quiz-03.ptx"/>
+      <xi:include href="./group-quizzes/group-quiz-04.ptx"/>
+      <xi:include href="./group-quizzes/group-quiz-05.ptx"/>
+      <xi:include href="./group-quizzes/group-quiz-06.ptx"/>
+    </chapter>
+
     <chapter xml:id="writing">
       <title>Writing Assignments</title>
       <xi:include href="./homework/homework-01.ptx"/>

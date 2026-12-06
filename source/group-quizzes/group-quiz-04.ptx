@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="mth124-group-quiz-4">
+<title>Group Quiz 4: Circular Functions</title>
+
+<introduction>
+<p>Work together as a group. Show your work, and make sure everyone agrees on your final answers.</p>
+</introduction>
+
+<!-- ============================================================ -->
+<!-- Page 1: reading midline, amplitude, and period from a graph   -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq124-4-graph-f" workspace="0.75in">
+<statement>
+<p>The graph of a circular function <m>f(x)</m> is shown below. The dots mark peaks and troughs.</p>
+<image width="75%">
+<shortdescription>A cosine-shaped wave between heights 1 and 5</shortdescription>
+<description><p>A grid with <m>x</m> from negative 2 to 10 and <m>y</m> from negative 1 to 6. The wave has troughs at (0, 1) and (8, 1) and a peak at (4, 5), each marked with a dot. It crosses height 3 halfway between each peak and trough.</p></description>
+<prefigure xmlns="https://prefigure.org" label="gq124-4-graph-f">
+<diagram dimensions="(520,300)" margins="(10,10,20,20)">
+<definition>f(x) = -2*cos(pi*x/4) + 3</definition>
+<coordinates bbox="(-2.4,-1.4,10.6,6.6)">
+<grid-axes hticks="(-2,1,10)" hlabels="(-2,1,10)" vticks="(-1,1,6)" vlabels="(-1,1,6)" spacings="((-2,1,10),(-1,1,6))"/>
+<graph function="f" domain="(-2,10)" stroke="#0072CE" thickness="3"/>
+<point p="(0,1)" size="3.5" fill="#002967"/>
+<point p="(4,5)" size="3.5" fill="#002967"/>
+<point p="(8,1)" size="3.5" fill="#002967"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+<p>Find the midline, amplitude, and period of <m>f</m>. Show how you found each one.</p>
+<p>Midline: <m>y =</m> <fillin characters="6"/> Amplitude: <fillin characters="6"/> Period: <fillin characters="6"/></p>
+</statement>
+</exercise>
+
+<exercise xml:id="gq124-4-graph-g" workspace="0.75in">
+<statement>
+<p>The graph of a circular function <m>g(x)</m> is shown below. The midline does not have to land on a whole number.</p>
+<image width="65%">
+<shortdescription>A sine-shaped wave between heights negative 2 and 1</shortdescription>
+<description><p>A grid with <m>x</m> from negative 2 to 6 and <m>y</m> from negative 3 to 2. The wave has troughs at (negative 1, negative 2) and (3, negative 2) and peaks at (1, 1) and (5, 1), each marked with a dot.</p></description>
+<prefigure xmlns="https://prefigure.org" label="gq124-4-graph-g">
+<diagram dimensions="(460,280)" margins="(10,10,20,20)">
+<definition>g(x) = 1.5*sin(pi*x/2) - 0.5</definition>
+<coordinates bbox="(-2.4,-3.4,6.6,2.6)">
+<grid-axes hticks="(-2,1,6)" hlabels="(-2,1,6)" vticks="(-3,1,2)" vlabels="(-3,1,2)" spacings="((-2,1,6),(-3,1,2))"/>
+<graph function="g" domain="(-2,6)" stroke="#0072CE" thickness="3"/>
+<point p="(-1,-2)" size="3.5" fill="#002967"/>
+<point p="(1,1)" size="3.5" fill="#002967"/>
+<point p="(3,-2)" size="3.5" fill="#002967"/>
+<point p="(5,1)" size="3.5" fill="#002967"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+<p>Find the midline, amplitude, and period of <m>g</m>. Show how you found each one.</p>
+<p>Midline: <m>y =</m> <fillin characters="6"/> Amplitude: <fillin characters="6"/> Period: <fillin characters="6"/></p>
+</statement>
+</exercise>
+</page>
+
+<!-- ============================================================ -->
+<!-- Page 2: from the formula; writing a formula                   -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq124-4-from-formula" workspace="1.75in">
+<statement>
+<p>Fill in the table for each function. Show your work for each period in the space below the table.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<col halign="left" right="major"/>
+<col width="12%" right="minor"/>
+<col width="12%" right="minor"/>
+<col width="12%" right="minor"/>
+<col width="10%" right="minor"/>
+<col width="10%"/>
+<row header="yes" bottom="major"><cell>Function</cell><cell>Midline</cell><cell>Amplitude</cell><cell>Period</cell><cell>Max</cell><cell>Min</cell></row>
+<row bottom="minor"><cell>(a) <m>f(x) = 4\sin\left(\frac{\pi}{6}x\right) + 1</m></cell><cell><m>y =</m></cell><cell/><cell/><cell/><cell/></row>
+<row bottom="minor"><cell>(b) <m>f(x) = -3\cos(4\pi x) - 2</m></cell><cell><m>y =</m></cell><cell/><cell/><cell/><cell/></row>
+<row><cell>(c) <m>f(x) = \frac52\cos\left(\frac{2\pi}{3}x\right) + \frac12</m></cell><cell><m>y =</m></cell><cell/><cell/><cell/><cell/></row>
+</tabular>
+</statement>
+</exercise>
+
+<exercise xml:id="gq124-4-write-formula" workspace="1.25in">
+<statement>
+<p>Write a <alert>sine</alert> function with midline <m>y = 4</m>, amplitude <m>2</m>, and period <m>6</m>.</p>
+<p><m>h(x) =</m> <fillin characters="24"/></p>
+</statement>
+</exercise>
+</page>
+
+<!--
+INSTRUCTOR KEY (not rendered)
+
+Problem 1: Graph drawn from f(x) = -2cos(pi x / 4) + 3.
+  Max 5, min 1. Midline y = (5 + 1)/2 = 3, amplitude (5 - 1)/2 = 2, period 8 (troughs at x = 0 and 8).
+
+Problem 2: Graph drawn from g(x) = (3/2)sin(pi x / 2) - 1/2.
+  Max 1, min -2. Midline y = (1 + (-2))/2 = -1/2, amplitude (1 - (-2))/2 = 3/2, period 4
+  (peaks at x = 1 and 5). Watch for groups who round the midline to 0 or -1.
+
+Problem 3:
+  (a) y = 1, amplitude 4, period 2pi/(pi/6) = 12, max 5, min -3
+  (b) y = -2, amplitude 3, period 2pi/(4pi) = 1/2, max 1, min -5
+  (c) y = 1/2, amplitude 5/2, period 2pi/(2pi/3) = 3, max 3, min -2
+  Common errors: amplitude -3 in (b); period 2 or 4 in (b) from flipping the fraction; in (c), max
+  computed as 5/2 + 1 instead of 1/2 + 5/2 = 3.
+
+Problem 4: 2pi/B = 6 gives B = pi/3, so h(x) = 2sin((pi/3)x) + 4. Also accept -2sin((pi/3)x) + 4.
+  Common errors: sin(6x); switching midline and amplitude to get 4sin(...) + 2.
+-->
+</worksheet>

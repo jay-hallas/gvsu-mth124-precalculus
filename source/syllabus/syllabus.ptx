@@ -3,84 +3,570 @@
 <section xml:id="syllabus" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Syllabus</title>
 
-  <introduction>
-    <p>
-    </p>
-  </introduction>
-  <!-- Include chapters -->
   <subsection xml:id="sec-course-info">
-    <title>Course Information</title>
+    <title>Basic Information</title>
 
     <p>
-      This is the syllabus for <term>course name (MATH xxx, section xxx)</term> for [term] 20xx.
-      It is a [n] credit course.
-      <!-- use a description list (dl) for short items -->
       <dl>
         <li>
-          <title>Instructor</title>
-
-          <p>
-            Prof. Lastname, Office Location, <url href="mailto:prof.lastname@example.edu">prof.lastname@example.edu</url>.
-          </p>
+          <title>Course</title>
+          <p>Precalculus: Functions and Models, MTH 124 Section 17 (Hybrid), Fall 2026</p>
         </li>
-
         <li>
-          <title>Student Hours</title>
-
-          <p>
-            TBD
-          </p>
+          <title>Instructor</title>
+          <p>Dr. Jamie Hallas, <url href="mailto:hallasj@gvsu.edu">hallasj@gvsu.edu</url>, 616-331-8966</p>
         </li>
-
+        <li>
+          <title>Office</title>
+          <p>MAK A-2-158</p>
+        </li>
         <li>
           <title>Class meets</title>
-
-          <p>
-            course times and location.
-          </p>
+          <p>Monday and Wednesday, 1:00 p.m. to 1:50 p.m., Mackinac Hall D1123, plus asynchronous online work</p>
         </li>
-
         <li>
-          <title>Course Description</title>
-
-          <p>
-            course description from catalog
-          </p>
-        </li>
-
-        <li>
-          <title>Prerequisite</title>
-
-          <p>
-            list of prerequisites
-          </p>
-        </li>
-
-        <li>
-          <title>Textbook and course materials</title>
-
-          <p>
-            <pubtitle>textbook name</pubtitle>
-            by textbook author.
-          </p>
+          <title>Final Exam</title>
+          <p>Monday, December 14, 12:00 p.m. to 1:50 p.m.</p>
         </li>
       </dl>
     </p>
 
-  <!-- Use paragraphs to break apart subsections -->
-    <paragraphs>
-      <title>Course Overview</title>
+    <table xml:id="tab-office-hours">
+      <title>Office Hours</title>
+      <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+        <col right="minor"/>
+        <col/>
+        <row header="yes" bottom="minor"><cell>Day</cell><cell>Times and Location</cell></row>
+        <row bottom="minor"><cell>Tuesday</cell><cell>10:00 a.m. to 11:00 a.m. and 1:00 p.m. to 2:00 p.m., MAK A-2-158 (Office)</cell></row>
+        <row><cell>Thursday</cell><cell>10:00 a.m. to 11:00 a.m. and 1:00 p.m. to 2:00 p.m., MAK A-2-158 (Office)</cell></row>
+      </tabular>
+    </table>
 
+    <p>
+      If office hours are busy, we may move to the Peer Collaboration Space (MAK A-2-610).
+      I am also available after class for questions, and at other times by appointment.
+    </p>
+    <p>
+      Zoom meetings are available upon request. I can answer questions over Zoom during all scheduled office hours; please email me in advance if you would like to join over Zoom, and I will send you the link.
+    </p>
+  </subsection>
+
+  <subsection xml:id="sec-welcome">
+    <title>Welcome From The Instructor</title>
+
+    <p>
+      Welcome to precalculus. This course is designed to cover fundamental aspects of college level algebra and trigonometry.
+      An overarching theme will be the development of an investigative mathematical mindset to inform the construction of models to represent real-world phenomena.
+      Hopefully you have a strong grasp of basic operations, order of operations, and algebraic ideas.
+      Likely you have encountered some of the topics of this course already as well.
+      I would suggest viewing this course as an opportunity to repair and solidify your foundational math skills.
+    </p>
+    <p>
+      This section is hybrid. We meet in person Monday and Wednesday from 1:00 to 1:50 p.m. in Mackinac Hall D1123, and the rest of the course runs asynchronously online through Blackboard.
+      Our in-person time is for activities, questions, group quizzes, and checkpoints.
+      The online portion is where you will do the reading and video, the Amplify/Desmos activities, Perusall annotation, Padlet discussion, and WebWork.
+      Because we cover less ground during class than a fully face-to-face section would, keeping up with the online work each week is what makes the in-person time useful.
+    </p>
+    <p>
+      I am a strong believer that asking and engaging with questions and putting in the practice will give you a strong chance at success.
+      My hope is that, as the instructor, I can help you create a path for success and facilitate a learning experience that builds confidence in your quantitative skills.
+      Our most aspirational goal is to discover a greater appreciation for mathematics.
+    </p>
+  </subsection>
+
+  <subsection xml:id="sec-skills">
+    <title>What Skills You Need</title>
+
+    <p>
+      Strong arithmetic and basic algebra skills will serve you well in this course.
+      In addition, you will benefit from developing effective study strategies and utilizing university resources.
+    </p>
+    <p>
+      One nice aspect of this course is that any prerequisite skill that might be missing we can go back and investigate.
+      I cannot guarantee it will always be easy to fill in missing pieces but my belief is that everyone can be successful and I am happy to assist you in answering questions from prior courses, particularly during office hours.
+    </p>
+    <p>
+      <em>From the catalog:</em> Prerequisite: MTH 110.
+    </p>
+  </subsection>
+
+  <subsection xml:id="sec-materials">
+    <title>Required Materials</title>
+
+    <p>
+      We will be using the following texts, both of which are free online.
+      You may obtain a physical copy but this is not required.
+      <ul>
+        <li><p><url href="https://activecalculus.org/prelude/book-1.html"><pubtitle>Active Prelude to Calculus</pubtitle></url>, by Matthew Boelkins et al.</p></li>
+        <li><p><url href="https://activecalculus.org/wp-content/uploads/2024/08/apc-activity-workbook-2024.pdf"><pubtitle>Active Prelude to Calculus</pubtitle> Activities Workbook</url></p></li>
+      </ul>
+    </p>
+    <p>
+      We may use the following sites, all free to you, to turn in work: WebWork, Amplify/Desmos, Padlet, and Perusall.
+      Additional information will be provided as needed.
+    </p>
+    <p>
+      Access to an internet enabled computer is required for the online portion of this course.
+      Both the Allendale and Grand Rapids campuses have labs available to students:
+      <url href="https://www.gvsu.edu/it/lab-hours-and-locations-188.htm">GVSU computer lab hours and locations</url>.
+    </p>
+    <p>
+      A laptop is required for this course.
+      There will be times in class where we engage with activities with some components benefiting from access to applications such as Desmos, and the online portion of the course depends on reliable access.
+      A computer with a webcam is required in case an assessment needs to be administered online using Respondus.
+    </p>
+    <p>
+      A calculator is recommended but not required. I will have some available to borrow if needed.
+      <em>Please do not feel obligated to purchase a graphing calculator for this course, though you are welcome to use one if you have one already.</em>
+    </p>
+    <p>
+      Since part of this class is online, please review GVSU's minimum requirements for online learning:
+      <url href="https://www.gvsu.edu/online/technology-requirements-for-onlinehybrid-courses-8.htm">Technology Requirements for Online/Hybrid Courses</url>.
+    </p>
+  </subsection>
+
+  <subsection xml:id="sec-attendance">
+    <title>Attendance Policy</title>
+
+    <p>
+      I will take attendance regularly at our Monday and Wednesday meetings.
+      This will be in addition to the other activities we will have in the course.
+      If you must miss class for some reason during the semester, you will want to communicate this to me as soon as possible.
+      A communication/attendance score is included in the grade breakdown.
+      As I know life can be complicated and things can happen, absences may occur and these can be excused as long as you contact me promptly relative to the circumstances.
+      I do not set a specific limit for the excused absences, but you do have a separate participation/engagement grade based on your online work, and attending class regularly is necessary to keep pace with that work.
+    </p>
+    <p>
+      To understand what types of absences are considered as excused by the university, see
+      <url href="https://www.gvsu.edu/catalog/2025-2026/navigation/academic-policies-and-regulations.htm#anchor-45">GVSU academic policies and regulations</url>.
+    </p>
+    <p>
+      Generally, I do not offer virtual options for attending class for individual cases.
+      I would much rather you take some time to rest, and then we can set up a time to meet later to go over what you missed.
+    </p>
+  </subsection>
+
+  <subsection xml:id="sec-assessments">
+    <title>Grading Policy</title>
+
+    <sidebyside widths="45% 45%" margins="auto">
+      <table xml:id="tab-grade-breakdown">
+        <title>Grade Breakdown</title>
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+          <col halign="left" right="minor"/>
+          <col/>
+          <row header="yes" bottom="minor"><cell>Category</cell><cell>Weight</cell></row>
+          <row bottom="minor"><cell>Learning Targets</cell><cell>30%</cell></row>
+          <row bottom="minor"><cell>Final Exam</cell><cell>20%</cell></row>
+          <row bottom="minor"><cell>Midterm Exam</cell><cell>10%</cell></row>
+          <row bottom="minor"><cell>Group Quizzes</cell><cell>10%</cell></row>
+          <row bottom="minor"><cell>Participation/Engagement Score</cell><cell>10%</cell></row>
+          <row bottom="minor"><cell>Online Homework</cell><cell>10%</cell></row>
+          <row bottom="minor"><cell>Writing Assignments</cell><cell>5%</cell></row>
+          <row><cell>Attendance/Communication</cell><cell>5%</cell></row>
+        </tabular>
+      </table>
+      <table xml:id="tab-grade-scale">
+        <title>Grading Scale</title>
+        <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+          <col right="minor"/>
+          <col/>
+          <row header="yes" bottom="minor"><cell>Grade</cell><cell>Range</cell></row>
+          <row bottom="minor"><cell>A</cell><cell>[93, 100]</cell></row>
+          <row bottom="minor"><cell>A-</cell><cell>[90, 93)</cell></row>
+          <row bottom="minor"><cell>B+</cell><cell>[87, 90)</cell></row>
+          <row bottom="minor"><cell>B</cell><cell>[83, 87)</cell></row>
+          <row bottom="minor"><cell>B-</cell><cell>[80, 83)</cell></row>
+          <row bottom="minor"><cell>C+</cell><cell>[77, 80)</cell></row>
+          <row bottom="minor"><cell>C</cell><cell>[73, 77)</cell></row>
+          <row bottom="minor"><cell>C-</cell><cell>[70, 73)</cell></row>
+          <row bottom="minor"><cell>D+</cell><cell>[67, 70)</cell></row>
+          <row bottom="minor"><cell>D</cell><cell>[60, 67)</cell></row>
+          <row><cell>F</cell><cell>[0, 60)</cell></row>
+        </tabular>
+      </table>
+    </sidebyside>
+
+    <paragraphs>
+      <title>Description of Grade Items</title>
       <p>
+        <dl>
+          <li>
+            <title>Learning Target Quizzes</title>
+            <p>We will have weekly quizzes during the last at least 30 minutes, though possibly longer depending on the number of questions, at the end of class on Wednesday. These are designed to be calculator-free though you may use a calculator if you wish. No other technology is permitted.</p>
+          </li>
+          <li>
+            <title>Final Exam</title>
+            <p>We will have a cumulative final exam covering select topics at the end of the course. This will be on December 14, 2026, at 12:00 p.m.</p>
+          </li>
+          <li>
+            <title>Midterm Exam</title>
+            <p>The midterm will cover material up to that point in the class. You will have the entire class to work on it and will be allowed at least one full note page.</p>
+          </li>
+          <li>
+            <title>Group Quizzes</title>
+            <p>Group quizzes will be Monday during class for at least 15 minutes, though often longer depending on the number of questions. You are able to ask questions, reference notes, as well as use Desmos/technology, and are expected to collaborate.</p>
+          </li>
+          <li>
+            <title>Participation/Engagement Score</title>
+            <p>In a hybrid course most of your engagement happens online, so this score is based on your weekly work in Amplify/Desmos. Each week I will look at whether you attempted the assigned activities, showed your thinking rather than only entering an answer, and responded to the prompts built into them. Completion in good faith earns full credit; I am looking for consistent weekly effort, not perfection. We will have a discussion early in the semester about what good engagement looks like, and I will evaluate this twice, once around midterms and once near the end of the semester.</p>
+          </li>
+          <li>
+            <title>Online Homework</title>
+            <p>We will have weekly assignments due through WebWork online, due Monday at midnight.</p>
+          </li>
+          <li>
+            <title>Writing Assignments/Projects</title>
+            <p>We will be having writing assignments (or projects) where you will develop solutions and reflect on the work you are doing approximately every other week. The goal is to have at least 4 of these.</p>
+          </li>
+          <li>
+            <title>Attendance/Communication</title>
+            <p>Points are awarded for being in class. You must be present for the full duration of class to ensure full credit.</p>
+          </li>
+        </dl>
+      </p>
+      <p>
+        Exams and most quizzes are graded for correctness.
+        Other items may be graded on effort or correctness based on what is suitable for the given grade item.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Notes</title>
+      <p>
+        You are permitted one notecard front and back for in-class assessments as well as a scientific calculator.
+        The questions will generally be designed to be calculator free.
+      </p>
+      <p>
+        For outside of class work, you are permitted to use any resource you can find so long as you are not copying work and you cite your sources.
+      </p>
+      <p>
+        Assignments are subject to change at the instructor's discretion.
       </p>
     </paragraphs>
   </subsection>
 
-  <!-- Other subsections for larger dividers -->
-  <subsection xml:id="sec-assessments">
-    <title>Assessments and Grades</title>
+  <subsection xml:id="sec-description">
+    <title>Course Description and Learning Outcomes</title>
 
     <p>
+      <em>From the catalog:</em>
+      Study of preparatory material for calculus using symbolic algebra and trigonometry for solving equations, representing functions, and modeling, plus appropriate technology.
+      Core topics: concept of function, average rate of change of a function, inverse and composite functions, trigonometric functions, exponential and logarithmic functions, and right triangle trigonometry.
     </p>
+    <p>
+      After successful completion of this course, you will be able to:
+      <ol>
+        <li><p>Demonstrate understanding of the concept of a function and use functions to build models of real-world quantitative phenomena.</p></li>
+        <li><p>Demonstrate broad algebraic and trigonometric skills for manipulating expressions, solving equations, and understanding and representing functions, along with graphical and numerical perspectives that support analytical work.</p></li>
+        <li><p>Identify the average rate of change of a function and be able to compute and interpret it, with units, in a wide range of settings.</p></li>
+        <li><p>Demonstrate communication and problem-solving skills that enable you to meaningfully investigate, discuss, and solve authentic problems using proper language, syntax, and notation, both orally and in writing.</p></li>
+        <li><p>Use a variety of computing technology as tools for making sense of mathematical concepts, creating and exploring models, and developing communications skills.</p></li>
+      </ol>
+    </p>
+
+    <paragraphs>
+      <title>General Education Program</title>
+      <p>
+        MTH 124 satisfies the Foundations - Mathematical Sciences category of the GVSU General Education Program.
+        The <url href="https://www.gvsu.edu/gened/">General Education Program</url> prepares students for informed citizenship, leading to responsible participation in local, national, and global communities.
+      </p>
+      <p><alert>Knowledge Student Learning Outcomes</alert>
+        <ol>
+          <li><p>Explain principles and questions that define computer science, logic, mathematics, or statistics.</p></li>
+          <li><p>Apply techniques for problem solving, including recognition of key elements, the choice of suitable methods for solving a problem, and the appropriate application of these methods.</p></li>
+        </ol>
+      </p>
+      <p><alert>Collaboration: Effectively work on a team</alert>
+        <ol>
+          <li><p>Creates an environment in which everyone feels they can contribute, while constructively building on or synthesizing the contributions of others. Notices when someone is not participating and works to engage them. Provides a way to assess and address team members' concerns as the project proceeds.</p></li>
+          <li><p>Participates in creating a plan that effectively utilizes members' strengths or helps them develop new skills, clearly articulates and allocates roles and tasks to meet deadlines, and establishes a mutually agreed-upon accountability system.</p></li>
+          <li><p>Completes all assigned tasks by the deadline, revising and adjusting plans as needed; proactively helps other team members complete their assigned tasks.</p></li>
+        </ol>
+      </p>
+      <p><alert>Quantitative Literacy: Work effectively with numerical data</alert>
+        <ol>
+          <li><p>Calculations are correct, solve the problem, and are presented clearly and concisely.</p></li>
+          <li><p>Skillfully converts data into an insightful mathematical portrayal in a way that contributes to a deeper understanding.</p></li>
+          <li><p>Uses the quantitative analysis of data as the basis for deep and thoughtful judgments, drawing insightful, carefully qualified conclusions.</p></li>
+        </ol>
+      </p>
+    </paragraphs>
+  </subsection>
+
+  <subsection xml:id="sec-ai-policy">
+    <title>Artificial Intelligence Policy</title>
+
+    <p>
+      For this course, the actual AI policy is fairly minimal.
+      AI cannot be used on checkpoint quizzes or exams.
+      For other grade items, AI generated text or answers should not be directly submitted in lieu of your own work, but you can use AI to support your learning in ways like refining ideas, revising your solutions, and formatting documents.
+      In fact, these supplemental uses are highly encouraged so that you are familiarized with AI use; a skill that will be essential in almost all fields moving forward.
+    </p>
+    <p>
+      On quizzes and exams, reminders will be included to not use AI and systems will be in place to enforce this.
+      For in-class assessments, these will be proctored without computers.
+      For any assessment administered online, this may involve the use of Respondus.
+    </p>
+    <p>
+      Because your engagement grade comes from the online activities, one specific note: the point of that work is your thinking, so submitting AI generated reasoning in Amplify counts as hindering rather than aiding learning.
+    </p>
+    <p>
+      We want to promote AI use that aids learning and discourage AI use that hinders learning.
+      This table provides examples to help you understand the difference.
+    </p>
+
+    <table xml:id="tab-ai-examples">
+      <title>AI Use That Aids or Hinders Learning</title>
+      <tabular top="minor" bottom="minor" left="minor" right="minor">
+        <col width="50%" right="minor"/>
+        <col width="50%"/>
+        <row header="yes" bottom="minor"><cell>Aiding Learning</cell><cell>Hindering Learning</cell></row>
+        <row bottom="minor"><cell>You are having a tough time with factoring, so you ask AI to give you an example to read and then a practice problem to see if you can apply the strategy.</cell><cell>You ask AI to summarize a video and copy the notes into a notes document you are keeping but do not read the notes or try to apply them.</cell></row>
+        <row bottom="minor"><cell>You lost some points on a problem on a recent quiz, so you upload your work to AI to see if it can suggest some improvements for the future.</cell><cell>You use AI to solve a quiz or test problem and just try to reword the work.</cell></row>
+        <row bottom="minor"><cell>You are doing an activity or a homework problem and are stuck on a step so you ask AI for some hints or explanations as to what to try next.</cell><cell>You are doing online homework and you ask AI about a problem and keep entering the answers it is giving you until it is correct and then do not follow up to see if you can come up with a similar answer on your own for that problem type.</cell></row>
+        <row><cell>You need to select a topic for a project and you have three in mind you have thought about but can't decide so you ask AI for additional pros or cons around each to consider.</cell><cell>You are doing a project and you ask AI to come up with three topics. You pick one and then have it generate responses for all the parts of the project.</cell></row>
+      </tabular>
+    </table>
+
+    <p>
+      <em>This is a spectrum and some examples may be more in the middle. Can you come up with midpoints between the given examples?</em>
+    </p>
+    <p>
+      All uses must also fall within the university requirements pertaining to AI:
+      <url href="https://www.gvsu.edu/policies/policy.htm?policyId=3EDA3028-A1EF-7514-962877B732FDA124">Acceptable Use Policy for Public AI Solutions</url>.
+    </p>
+  </subsection>
+
+  <subsection xml:id="sec-closure">
+    <title>Closure/Remote Status for Classes and Faculty Absence</title>
+
+    <p>
+      If we cannot hold in-person class for any reason (inclement weather, instructor illness, etc.), I will email you and explain how we will cover material.
+      Since this course already runs partly online, the asynchronous portion continues as scheduled during a closure unless I tell you otherwise.
+    </p>
+    <p>
+      The general process to expect is that I will post readings and videos for you to review and then will assign work in Blackboard such as activities and take-home quizzes as needed.
+      If I am able, I will be available for at least part of our scheduled class time over Zoom to answer questions.
+      For an extended transition to fully online learning (exceeding two days), we will meet over Zoom during our regular class time and I will cover examples related to current topics and answer questions.
+    </p>
+    <p>
+      During any periods of time covered by this policy, I will be in contact by email regularly with continuing updates on our class's plan and what the requirements are.
+      If I am unable to contact you, a Department of Mathematics representative will update you on the course.
+    </p>
+
+    <paragraphs>
+      <title>Final Exam Week Closure/Remote Status</title>
+      <p>
+        In the event of a cancellation, closure, significant interruption in technology, or remote status on our scheduled final exam day (Monday, December 14, 12:00 to 1:50 p.m.), I will do my best to offer an equitable alternative arrangement, such as an online or take-home version of the exam, or an alternate time.
+        I will communicate any changes to you and to the department in a timely manner.
+      </p>
+      <p>
+        The rescheduled due date and time for the exam will not be earlier than our originally assigned date and time, and will not fall after the close of exam period.
+        If circumstances require flexibility on an individual basis, please reach out to me directly to arrange alternatives.
+      </p>
+      <p>
+        If the exam requires physical space and cannot be rescheduled earlier in exam week, it will be held on the Friday of exam week (December 18).
+        If two or more exam days are affected by closures, the exam may be moved to the Saturday following exam week (December 19).
+      </p>
+      <p>
+        If you require disability-related accommodations, I will coordinate with Student Accessibility Resources to ensure your access is not disrupted by any of these changes.
+      </p>
+    </paragraphs>
+  </subsection>
+
+  <subsection xml:id="sec-tutoring">
+    <title>Tutoring Resources</title>
+
+    <p>
+      <alert>Math Tutoring Center:</alert>
+      GVSU's Math Tutoring Center offers both in-person and online drop-in tutoring this semester, starting Wednesday, September 2.
+      You can access the most up-to-date information at <url href="http://gvsu.edu/tutoring/math/">gvsu.edu/tutoring/math</url>.
+      There you will find current hours, information on how to access online tutoring with Discord Voice, and a schedule of when you can find tutors to help with your specific course.
+      Bring questions to any center about using technology (calculator or Desmos), on methods and concepts, or on specific problems.
+      All Math Center tutoring is FREE, so stop by early and often.
+    </p>
+    <p>
+      The Math Tutoring Center offers:
+      <ul>
+        <li><p>in-person tutoring on the Allendale campus (MAK A-2-601): Monday to Thursday 10 a.m. to 5 p.m. and Friday 10 a.m. to 2 p.m.</p></li>
+        <li><p>in-person tutoring on the Pew campus (Steelcase Library Collaboration Zone DeVos A): Tuesday to Thursday 12 p.m. to 4 p.m. (check the website, hours can change)</p></li>
+        <li><p>online tutoring with Discord Voice: Sunday to Thursday 5 p.m. to 8 p.m.</p></li>
+      </ul>
+    </p>
+    <p>
+      To access virtual drop-in tutoring, you can use the link in your Blackboard course called Math Tutoring Center or visit the website.
+      Then click on the <q>Online Math Tutoring Center</q> button, which will require a GVSU login.
+      When you enter the Discord server, please change your username to your first and last name so you can get signed in and connected with a tutor.
+    </p>
+    <p>
+      <alert>Tutoring and Reading Center Appointments:</alert>
+      GVSU's Tutoring and Reading Center offers appointment tutoring both in-person and virtually.
+      You can sign up for 50-minute tutoring appointments for many math courses.
+      Request a tutor at <url href="https://www.gvsu.edu/trc/">gvsu.edu/trc</url> or schedule directly on <url href="https://www.gvsu.edu/navigate/">Navigate</url>.
+    </p>
+  </subsection>
+
+  <subsection xml:id="sec-accessibility">
+    <title>Student Accessibility Resources</title>
+
+    <p>
+      Grand Valley State University strives to provide an inclusive environment across campus that is accessible to all individuals with a diverse range of abilities.
+      As your instructor, it is my objective to facilitate opportunities within all class activities and programs because your success is important to me.
+      If you are encountering difficulties that are interrupting your learning experience please feel free to make those known to me as soon as possible, as early planning is essential.
+      If you feel that you need accommodations in this course, you must present a memo to me from Student Accessibility Resources, indicating the existence of a disability and the approved accommodations.
+      You should schedule a meeting with me during office hours to discuss your accommodations.
+      Accommodations are not retroactive.
+      If you have not already done so, please contact the Student Accessibility Resources office (215 CON) by calling (616) 331-2490 or by email at <url href="mailto:access@gvsu.edu">access@gvsu.edu</url>.
+      Please note that I cannot provide accommodations based upon disability until I have received a copy of the Accessibility Resources issued memo, and we have discussed your accommodations.
+      Furthermore, if you have a disability and think you will need assistance evacuating this classroom and/or building in an emergency, please make me aware so that the university and I can develop a plan to assist you.
+      All discussions will remain confidential.
+    </p>
+    <p>
+      To read more, visit <url href="https://www.gvsu.edu/accessibility/">GVSU Student Accessibility Resources</url>.
+    </p>
+  </subsection>
+
+  <subsection xml:id="sec-integrity">
+    <title>Academic Integrity and Plagiarism</title>
+
+    <p>
+      The primary reason we would encounter an issue is attempting to look at a phone or a classmate's paper during an individual quiz or exam.
+    </p>
+    <p>
+      The goal of any course here at the university is to help you grow and expand your knowledge, skills, and mindset.
+      To this end, you must endeavor to create your own ideas and solutions to facilitate this process.
+      Stop and ask yourself, <q>am I using this resource to help supplement my learning process or am I using it to bypass the problems altogether?</q>
+    </p>
+    <p>
+      For this class, the main requirement is that you adhere to only using what materials are permitted on in-class assessments.
+      Any submitted written work should be in your own words.
+    </p>
+    <p>
+      You are required to be familiar with GVSU's policy on Academic Integrity, available from the Office of Student Conduct and Conflict Resolution:
+      <url href="https://www.gvsu.edu/osccr/academic-misconduct-policies-and-procedures-14.htm">GVSU Academic Integrity policy</url>.
+    </p>
+
+    <paragraphs>
+      <title>Plagiarism</title>
+      <p>
+        Merriam-Webster defines <q>plagiarize</q> as a verb which means <q>to steal and pass off (the ideas or words of another) as one's own: use (another's production) without crediting the source.</q>
+      </p>
+      <p>
+        The key here is that it is okay to use another person's ideas as long as the original source is credited in an appropriate format.
+        For a math class at this level, we won't have a very stringent process for this, but endeavor to make clear notes when applicable if you use another's idea or work.
+      </p>
+    </paragraphs>
+  </subsection>
+
+  <subsection xml:id="sec-inclusivity">
+    <title>Inclusivity</title>
+
+    <p>
+      My hope for our class is that we can build an environment where everyone feels like they can belong.
+      Please treat each other with respect.
+      Discrimination such as racism, sexism, homophobia, transphobia, and xenophobia will not be tolerated.
+    </p>
+    <p>
+      GVSU is committed to the principles of inclusion and equity.
+      Please refer to the <url href="https://www.gvsu.edu/policies/policy.htm?policyId=48229934-C4E7-FBFF-DD302C5E5B4EE45C&amp;search=inclusion">GVSU inclusion and equity policy</url> for more information.
+    </p>
+  </subsection>
+
+  <subsection xml:id="sec-calendar">
+    <title>Academic Calendar</title>
+
+    <table xml:id="tab-academic-calendar">
+      <title>Fall 2026 Academic Calendar</title>
+      <tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+        <col halign="left" right="minor"/>
+        <col halign="left"/>
+        <row header="yes" bottom="minor"><cell>Item</cell><cell>Date</cell></row>
+        <row bottom="minor"><cell>Classes Begin</cell><cell>August 31</cell></row>
+        <row bottom="minor"><cell>Last day to Add, Register, or Pay</cell><cell>September 4 by 5:00 p.m.</cell></row>
+        <row bottom="minor"><cell>100% Tuition Refund Deadline</cell><cell>September 4 by 5:00 p.m.</cell></row>
+        <row bottom="minor"><cell>Labor Day Recess</cell><cell>September 6 to 7</cell></row>
+        <row bottom="minor"><cell>75% Tuition Refund Deadline</cell><cell>September 25 by 5:00 p.m.</cell></row>
+        <row bottom="minor"><cell>Credit/No Credit Deadline</cell><cell>September 25 by 5:00 p.m.</cell></row>
+        <row bottom="minor"><cell>Mid-term Evaluations</cell><cell>October 12 to 16</cell></row>
+        <row bottom="minor"><cell>Mid-term Grades Due from Faculty</cell><cell>October 20 by 12:00 p.m.</cell></row>
+        <row bottom="minor"><cell>Mid-term Grades Available to Students</cell><cell>October 22</cell></row>
+        <row bottom="minor"><cell>Fall Break</cell><cell>October 25 to 27</cell></row>
+        <row bottom="minor"><cell>Withdraw with a <q>W</q> Grade Deadline</cell><cell>November 13 by 5:00 p.m.</cell></row>
+        <row bottom="minor"><cell>Thanksgiving Recess</cell><cell>November 25 to 29</cell></row>
+        <row bottom="minor"><cell>Examination Week</cell><cell>December 12 to 19</cell></row>
+        <row bottom="minor"><cell>Classes End and Commencement</cell><cell>December 12</cell></row>
+        <row bottom="minor"><cell>Semester Ends</cell><cell>December 19</cell></row>
+        <row bottom="minor"><cell>Grades Due from Faculty</cell><cell>December 21 by 12:00 p.m.</cell></row>
+        <row><cell>Grades Available to Students</cell><cell>December 24</cell></row>
+      </tabular>
+    </table>
+  </subsection>
+
+  <subsection xml:id="sec-policies">
+    <title>University Policies and Resources</title>
+
+    <paragraphs>
+      <title>Religious Accommodations</title>
+      <p>
+        In accordance with the Religious Inclusion Policy, GVSU will provide reasonable accommodations for faculty, staff and students to observe their religious beliefs, except where accommodating the request would result in undue hardship on the University in its mission, operation or in meeting its academic standards.
+        If you would like to request a reasonable accommodation, please complete the <url href="https://www.gvsu.edu/affirmative/religious-request.htm">religious accommodation request form</url> and submit it to your professor within the first two weeks of each semester or as soon as reasonably possible.
+        See the <url href="https://www.gvsu.edu/policies/policy.htm?policyId=129535EB-9F42-2683-61E9033594C870D2&amp;search=religious">GVSU Religious Inclusion Policy</url> for more information.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>myName Process</title>
+      <p>
+        At Grand Valley State University we recognize that an individual may wish to be identified by a professional, personal, preferred, display or use name without making an official legal name change.
+        Students, faculty, and staff may use the myName process to update Banner and some related systems with such a name.
+        The myName process will allow students, faculty, and staff to have the chosen name appear anywhere a legal name is not required.
+        For more information, visit <url href="https://www.gvsu.edu/myname/">GVSU myName process</url>.
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Title IX</title>
+      <p>
+        GVSU is committed to providing fairness and equity in all aspects of your educational experience.
+        Discrimination, Harassment, and Misconduct not only disrupt this commitment but may violate GVSU policy as well as Title IX and/or other federal or state laws.
+      </p>
+      <p>
+        Should you experience discrimination, harassment, misconduct (including sexual assault, stalking, sexual exploitation, bullying, endangerment, and hazing), and/or retaliation, please contact the Office of Civil Rights and Title IX at (616) 331-9530, and/or report the information through the University's <url href="https://www.gvsu.edu/inclusion/report-an-incident-or-concern-210.htm">online reporting form</url>.
+      </p>
+      <p>
+        Reporting does not compel you to engage in any further action.
+        It does, however, allow the Office of Civil Rights and Title IX to discuss your experience with you and to assess and approve any measures needed to assure you have a safe, fair, and equitable educational experience.
+        If any of those approved supportive measures impact your participation in this course, please provide me with a copy of the memo issued by the Office of Civil Rights and Title IX.
+        For more information, visit the <url href="https://www.gvsu.edu/titleix/">GVSU Title IX office</url>.
+      </p>
+      <p>
+        <em>I am always willing to listen if you need support but please note I may be required to report on issues related to Title IX as outlined above.</em>
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Confidential Resources</title>
+      <p>
+        <ul>
+          <li><p>University Counseling Center (free for students)</p></li>
+          <li><p>GVSU Campus Health Center</p></li>
+          <li><p>GVSU Family Health Center</p></li>
+          <li><p>Gayle R. Davis Center for Women and Gender Equity</p></li>
+          <li><p>Employee Ombuds</p></li>
+          <li><p>Student Ombuds</p></li>
+        </ul>
+      </p>
+    </paragraphs>
+
+    <paragraphs>
+      <title>Disclaimers</title>
+      <p>
+        This course is subject to the GVSU policies listed at <url href="http://www.gvsu.edu/coursepolicies/">GVSU course policies</url>.
+      </p>
+      <p>
+        I reserve the right to adjust this syllabus as needed and will notify you of any changes through Blackboard and/or by email.
+      </p>
+    </paragraphs>
   </subsection>
 </section>
