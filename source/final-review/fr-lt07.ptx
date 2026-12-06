@@ -2,7 +2,7 @@
 <worksheet xml:id="fr-lt7">
 <title>LT7: Formulas for Circular Functions</title>
 <introduction>
-<p>On the final, this learning target is one question about a turning wheel, with no picture given. You decide where the model starts, find the maximum, minimum, midline, amplitude, period, and <m>B</m>, write the formula, and use it to find a height. The first two problems here practice reading features from a formula and writing a formula from features.</p>
+<p>On the final, this learning target is one question about a turning wheel, with no picture given. You decide where the model starts, find the maximum, minimum, midline, amplitude, period, and <m>B</m>, and write the formula. The first two problems here practice reading features from a formula and writing a formula from features, and the wheel problems also ask you to use your formula, which is good practice with radian mode.</p>
 <p>A formula has the form <m>y = A \cdot (\text{base function}) + k</m>, with amplitude <m>A</m>, midline <m>y = k</m>, and <m>B = \dfrac{2\pi}{\text{period}}</m>. Start at a maximum: <m>\cos(Bx)</m>. Start at a minimum: <m>-\cos(Bx)</m>. Start on the midline going up: <m>\sin(Bx)</m>. Start on the midline going down: <m>-\sin(Bx)</m>. Use radian mode.</p>
 </introduction>
 

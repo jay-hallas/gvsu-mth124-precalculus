@@ -2,7 +2,7 @@
 <worksheet xml:id="fr-lt2">
 <title>LT2: Average Rate of Change</title>
 <introduction>
-<p>On the final, this learning target is one question. You find the average rate of change of a formula on an interval, then two average rates of change from a table in context, with units and a sentence explaining what one of them means.</p>
+<p>On the final, this learning target is one question. You find the average rate of change of a formula on an interval, then an average rate of change from a table in context, with units and a sentence explaining what it means.</p>
 <p>On <m>[a, b]</m>, the average rate of change of <m>f</m> is <m>\dfrac{f(b) - f(a)}{b - a}</m>, in output units per input unit.</p>
 </introduction>
 

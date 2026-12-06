@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <worksheet xml:id="fr-lt9">
-<title>LT9: Increasing and Decreasing</title>
+<title>LT9: Increasing, Decreasing, and Concavity</title>
 <introduction>
-<p>On the final, this learning target is one question. You read from a graph the intervals where a function is increasing and where it is decreasing, and the <m>x</m>-values where it switches from one to the other.</p>
+<p>On the final, this learning target is one question. You read from a graph the intervals where a function is increasing and where it is decreasing, and decide whether the graph is concave up or concave down at a given point.</p>
 <p>Read the graph from left to right. Increasing means the graph rises; decreasing means it falls. Write intervals with <m>x</m>-values, from where the graph starts rising (or falling) to where it stops.</p>
+<p>Concave up means the graph bends upward like a cup, as it does near a low point. Concave down means it bends downward like a cap, as it does near a high point.</p>
 </introduction>
 
 <page>
@@ -62,6 +63,15 @@
 </statement>
 <answer>
 <p><m>x = -2</m>. This is the low point, where the graph turns from falling to rising.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Is the graph of <m>f</m> concave up or concave down at <m>x = -2</m>? At <m>x = 1</m>?</p>
+</statement>
+<answer>
+<p>Concave up at <m>x = -2</m>: near the low point the graph bends upward like a cup. Concave down at <m>x = 1</m>: near the high point it bends downward like a cap.</p>
 </answer>
 </task>
 </exercise>
@@ -125,6 +135,15 @@
 <p><m>x = 4</m>. Watch for answers written with <m>y</m>-values, like <m>(-5, 3)</m>.</p>
 </answer>
 </task>
+
+<task workspace="0.75in">
+<statement>
+<p>Is the graph of <m>f</m> concave up or concave down at <m>x = 0</m>? At <m>x = 4</m>?</p>
+</statement>
+<answer>
+<p>Concave down at <m>x = 0</m>, the high point. Concave up at <m>x = 4</m>, the low point.</p>
+</answer>
+</task>
 </exercise>
 </page>
 
@@ -184,6 +203,15 @@
 </statement>
 <answer>
 <p><m>x = 3</m> and <m>x = 9</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Is the graph of <m>f</m> concave up or concave down at <m>x = 3</m>? At <m>x = 6</m>?</p>
+</statement>
+<answer>
+<p>Concave up at <m>x = 3</m>, where the wave dips to a minimum. Concave down at <m>x = 6</m>, where it peaks.</p>
 </answer>
 </task>
 </exercise>
@@ -247,6 +275,15 @@
 <p><m>x = -2</m> and <m>x = 2</m>.</p>
 </answer>
 </task>
+
+<task workspace="0.75in">
+<statement>
+<p>Is the graph of <m>f</m> concave up or concave down at <m>x = 0</m>? At <m>x = 2</m>?</p>
+</statement>
+<answer>
+<p>Concave down at <m>x = 0</m>, the hump in the middle of the W. Concave up at <m>x = 2</m>, one of the two low points.</p>
+</answer>
+</task>
 </exercise>
 </page>
 
@@ -306,6 +343,15 @@
 </statement>
 <answer>
 <p>Nowhere. The graph never switches from falling to rising.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Is the graph of <m>f</m> concave up or concave down at <m>x = 1</m>? Is it ever concave up?</p>
+</statement>
+<answer>
+<p>Concave down at <m>x = 1</m>. A parabola that opens down bends downward everywhere, so it is never concave up.</p>
 </answer>
 </task>
 </exercise>

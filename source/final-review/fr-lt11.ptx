@@ -2,7 +2,7 @@
 <worksheet xml:id="fr-lt11">
 <title>LT11: Right Triangles</title>
 <introduction>
-<p>On the final, this learning target is one question. You use two sides of a right triangle to find the third side, several trig values as fractions, and both acute angles, then solve two word problems with no picture given. Use degree mode.</p>
+<p>On the final, this learning target is one question. You use two sides of a right triangle to find the third side, several trig values as fractions, and both acute angles, then solve one word problem with no picture given. You choose between a problem that asks for a side and one that asks for an angle, so practice both kinds. Use degree mode.</p>
 <p><m>\sin(\theta) = \dfrac{\text{opp}}{\text{hyp}}</m>, <m>\cos(\theta) = \dfrac{\text{adj}}{\text{hyp}}</m>, <m>\tan(\theta) = \dfrac{\text{opp}}{\text{adj}}</m>, and <m>\csc</m>, <m>\sec</m>, <m>\cot</m> are their reciprocals. <m>a^2 + b^2 = c^2</m>, and the two acute angles add to <m>90^\circ</m>.</p>
 </introduction>
 
