@@ -127,7 +127,7 @@
 <exercise xml:id="fr-lt7-wheel-top">
 <introduction>
 <p>This problem does not include a picture. Draw one before you start.</p>
-<p>A water wheel at an old mill has a radius of 7 feet, and its center is 10 feet above the ground. The wheel makes one full turn every 16 seconds. At <m>x = 0</m>, the tip of one paddle is at the very top of the wheel. Let <m>h(x)</m> be the height of that paddle tip above the ground, in feet, <m>x</m> seconds later.</p>
+<p>A water wheel at an old mill has a radius of 7 feet, and its center is 10 feet above the ground. The wheel makes one full turn every 16 seconds. At <m>x = 0</m>, the tip of one paddle is at the very top of the wheel. Let <m>h(x)</m> be the height of that paddle tip above the ground, in feet, <m>x</m> seconds after it is at the top.</p>
 </introduction>
 
 <task workspace="0.6in">
@@ -173,7 +173,7 @@
 <exercise xml:id="fr-lt7-midline-up">
 <introduction>
 <p>This problem does not include a picture. Draw one before you start.</p>
-<p>A Ferris wheel has a diameter of 40 meters, and its center is 25 meters above the ground. It makes one full turn every 10 minutes. At <m>x = 0</m>, your seat is level with the center of the wheel and moving upward. Let <m>h(x)</m> be your height above the ground, in meters, <m>x</m> minutes later.</p>
+<p>A Ferris wheel has a diameter of 40 meters, and its center is 25 meters above the ground. It makes one full turn every 10 minutes. At <m>x = 0</m>, your seat is level with the center of the wheel and moving upward. Let <m>h(x)</m> be your height above the ground, in meters, <m>x</m> minutes after that moment.</p>
 </introduction>
 
 <task workspace="0.6in">
