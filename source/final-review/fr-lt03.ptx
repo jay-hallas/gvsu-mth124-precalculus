@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="fr-lt3">
+<title>LT3: Linear Functions</title>
+<introduction>
+<p>On the final, this learning target is one question. You write the equation of a line through two points in point-slope form and in slope-intercept form, then build a linear model from two facts in context and explain what its slope and vertical intercept mean.</p>
+<p>Slope <m>m = \dfrac{y_2 - y_1}{x_2 - x_1}</m>. Point-slope form: <m>y - y_1 = m(x - x_1)</m>. Slope-intercept form: <m>y = mx + b</m>.</p>
+</introduction>
+
+<page>
+<!-- LT3: lines through two points -->
+<exercise xml:id="fr-lt3-two-points">
+<introduction>
+<p>Find an equation of the line through each pair of points. Give your answer in point-slope form and in slope-intercept form.</p>
+</introduction>
+
+<task workspace="1.5in">
+<statement>
+<p><m>(-1, -7)</m> and <m>(3, 5)</m></p>
+</statement>
+<answer>
+<p>Slope: <m>m = \dfrac{5 - (-7)}{3 - (-1)} = \dfrac{12}{4} = 3</m>.</p>
+<p>Point-slope, using <m>(-1, -7)</m>: <m>y + 7 = 3(x + 1)</m>. Using <m>(3, 5)</m> instead gives <m>y - 5 = 3(x - 3)</m>, which is also correct.</p>
+<p>Slope-intercept: <m>y = 3x + 3 - 7 = 3x - 4</m>. Check: <m>3(3) - 4 = 5</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p><m>(-6, 1)</m> and <m>(2, -3)</m></p>
+</statement>
+<answer>
+<p>Slope: <m>m = \dfrac{-3 - 1}{2 - (-6)} = \dfrac{-4}{8} = -\dfrac{1}{2}</m>.</p>
+<p>Point-slope: <m>y - 1 = -\frac{1}{2}(x + 6)</m>.</p>
+<p>Slope-intercept: <m>y = -\frac{1}{2}x - 3 + 1 = -\frac{1}{2}x - 2</m>. Check: <m>-\frac{1}{2}(2) - 2 = -3</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p><m>(-5, 4)</m> and <m>(5, 10)</m></p>
+</statement>
+<answer>
+<p>Slope: <m>m = \dfrac{10 - 4}{5 - (-5)} = \dfrac{6}{10} = \dfrac{3}{5}</m>.</p>
+<p>Point-slope: <m>y - 4 = \frac{3}{5}(x + 5)</m>.</p>
+<p>Slope-intercept: <m>y = \frac{3}{5}x + 3 + 4 = \frac{3}{5}x + 7</m>. Check: <m>\frac{3}{5}(5) + 7 = 10</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT3: a linear function from a table -->
+<exercise xml:id="fr-lt3-table">
+<introduction>
+<p>The table below gives values of a linear function <m>f</m>.</p>
+<tabular halign="center">
+<col right="major"/>
+<col/>
+<col/>
+<col/>
+<col/>
+<col/>
+<row bottom="minor">
+<cell><m>x</m></cell>
+<cell><m>-3</m></cell>
+<cell><m>1</m></cell>
+<cell><m>5</m></cell>
+<cell><m>9</m></cell>
+<cell><m>13</m></cell>
+</row>
+<row>
+<cell><m>f(x)</m></cell>
+<cell><m>-8</m></cell>
+<cell><m>2</m></cell>
+<cell><m>12</m></cell>
+<cell><m>22</m></cell>
+<cell><m>32</m></cell>
+</row>
+</tabular>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>Find the slope of <m>f</m>. Show the values you use in the numerator and the denominator.</p>
+</statement>
+<answer>
+<p>Using <m>(1, 2)</m> and <m>(5, 12)</m>: <m>m = \dfrac{12 - 2}{5 - 1} = \dfrac{10}{4} = \dfrac{5}{2}</m>. The inputs go up by 4, not by 1, so the slope is not 10.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>Find a formula for <m>f(x)</m> in the form <m>f(x) = mx + b</m>. Then use it to check one other value from the table.</p>
+</statement>
+<answer>
+<p><m>2 = \frac{5}{2}(1) + b</m>, so <m>b = -\frac{1}{2}</m> and <m>f(x) = \frac{5}{2}x - \frac{1}{2}</m>. Check: <m>f(9) = \frac{45}{2} - \frac{1}{2} = 22</m>.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT3: model from a rate and a starting value (paper towels) -->
+<exercise xml:id="fr-lt3-rate">
+<introduction>
+<p>A new roll of paper towels has 120 sheets, and a household uses 8 sheets each day. Let <m>N(x)</m> be the number of sheets left on the roll <m>x</m> days after it is opened.</p>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>Identify the initial value and the slope of <m>N</m>, including units, and write a formula for <m>N(x)</m>.</p>
+</statement>
+<answer>
+<p>Initial value: 120 sheets. Slope: <m>-8</m> sheets per day. <m>N(x) = 120 - 8x</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Find <m>N(9)</m> and explain what it means.</p>
+</statement>
+<answer>
+<p><m>N(9) = 120 - 72 = 48</m>. Nine days after the roll is opened, 48 sheets are left.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>How many days after it is opened does the roll run out?</p>
+</statement>
+<answer>
+<p><m>120 - 8x = 0</m>, so <m>x = 15</m>. The roll runs out 15 days after it is opened.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT3: model from two facts (water bill) -->
+<exercise xml:id="fr-lt3-water-bill">
+<introduction>
+<p>A water company charges a monthly service fee plus the same price for each thousand gallons of water used. A household that uses 4 thousand gallons in a month pays $41.80 in total, and a household that uses 10 thousand gallons pays $70.60. Let <m>W(x)</m> be the monthly bill, in dollars, when <m>x</m> thousand gallons are used.</p>
+</introduction>
+
+<task workspace="0.5in">
+<statement>
+<p>Write the two facts above as ordered pairs <m>(x, W(x))</m>.</p>
+</statement>
+<answer>
+<p><m>(4, 41.80)</m> and <m>(10, 70.60)</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p>Find a formula for <m>W(x)</m>.</p>
+</statement>
+<answer>
+<p>Slope: <m>\dfrac{70.60 - 41.80}{10 - 4} = \dfrac{28.80}{6} = 4.80</m>. Then<md>
+<mrow>41.80 \amp= 4.80(4) + b</mrow>
+<mrow>b \amp= 41.80 - 19.20 = 22.60</mrow>
+</md></p>
+<p>So <m>W(x) = 4.80x + 22.60</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Write a sentence explaining what the slope means in this context. Include units.</p>
+</statement>
+<answer>
+<p>Each additional thousand gallons of water adds $4.80 to the monthly bill.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>What does the vertical intercept of <m>W</m> mean in this context?</p>
+</statement>
+<answer>
+<p>The vertical intercept, $22.60, is the monthly service fee, the bill before any water is used.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Use your formula to find the bill for a month when 7 thousand gallons are used.</p>
+</statement>
+<answer>
+<p><m>W(7) = 4.80(7) + 22.60 = 56.20</m>, so the bill is $56.20.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT3: model from two facts (descending drone, negative slope) -->
+<exercise xml:id="fr-lt3-drone">
+<introduction>
+<p>A drone descends toward the ground at a constant rate. Three seconds after it starts descending, it is 105 feet above the ground. Ten seconds after it starts descending, it is 35 feet above the ground. Let <m>H(x)</m> be the drone's height above the ground, in feet, <m>x</m> seconds after it starts descending.</p>
+</introduction>
+
+<task workspace="1.25in">
+<statement>
+<p>Find a formula for <m>H(x)</m>.</p>
+</statement>
+<answer>
+<p>Slope: <m>\dfrac{35 - 105}{10 - 3} = \dfrac{-70}{7} = -10</m>. Then <m>105 = -10(3) + b</m>, so <m>b = 135</m> and <m>H(x) = -10x + 135</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Write a sentence explaining what the slope means in this context. Include units.</p>
+</statement>
+<answer>
+<p>The drone's height drops by 10 feet each second.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>What does the vertical intercept of <m>H</m> mean in this context?</p>
+</statement>
+<answer>
+<p>The drone was 135 feet above the ground when it started descending.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>How many seconds after it starts descending does the drone reach the ground?</p>
+</statement>
+<answer>
+<p><m>-10x + 135 = 0</m>, so <m>x = 13.5</m> seconds.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+</worksheet>

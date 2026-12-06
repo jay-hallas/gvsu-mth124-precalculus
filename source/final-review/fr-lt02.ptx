@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="fr-lt2">
+<title>LT2: Average Rate of Change</title>
+<introduction>
+<p>On the final, this learning target is one question. You find the average rate of change of a formula on an interval, then two average rates of change from a table in context, with units and a sentence explaining what one of them means.</p>
+<p>On <m>[a, b]</m>, the average rate of change of <m>f</m> is <m>\dfrac{f(b) - f(a)}{b - a}</m>, in output units per input unit.</p>
+</introduction>
+
+<page>
+<!-- LT2: one formula, two intervals -->
+<exercise xml:id="fr-lt2-formula-1">
+<introduction>
+<p>Let <m>f(x) = x^2 + 2x - 6</m>.</p>
+</introduction>
+
+<task workspace="1.5in">
+<statement>
+<p>Find the average rate of change of <m>f</m> on the interval <m>[-4, 0]</m>.</p>
+</statement>
+<answer>
+<p><m>f(-4) = 16 - 8 - 6 = 2</m> and <m>f(0) = -6</m>, so<md>
+<mrow>\frac{f(0) - f(-4)}{0 - (-4)} = \frac{-6 - 2}{4} = -2</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p>Find the average rate of change of <m>f</m> on the interval <m>[1, 4]</m>.</p>
+</statement>
+<answer>
+<p><m>f(1) = 1 + 2 - 6 = -3</m> and <m>f(4) = 16 + 8 - 6 = 18</m>, so<md>
+<mrow>\frac{f(4) - f(1)}{4 - 1} = \frac{18 - (-3)}{3} = 7</mrow>
+</md></p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT2: more formulas -->
+<exercise xml:id="fr-lt2-formula-2">
+<introduction>
+<p>Find the average rate of change of each function on the given interval. Show the outputs at both ends before you divide.</p>
+</introduction>
+
+<task workspace="1.5in">
+<statement>
+<p><m>g(x) = 2x^2 - 3x + 1</m> on <m>[-2, 3]</m></p>
+</statement>
+<answer>
+<p><m>g(-2) = 8 + 6 + 1 = 15</m> and <m>g(3) = 18 - 9 + 1 = 10</m>, so<md>
+<mrow>\frac{g(3) - g(-2)}{3 - (-2)} = \frac{10 - 15}{5} = -1</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p><m>h(x) = -x^2 + 5x</m> on <m>[1, 6]</m></p>
+</statement>
+<answer>
+<p><m>h(1) = -1 + 5 = 4</m> and <m>h(6) = -36 + 30 = -6</m>, so<md>
+<mrow>\frac{h(6) - h(1)}{6 - 1} = \frac{-6 - 4}{5} = -2</mrow>
+</md></p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT2: average rate of change from a graph -->
+<exercise xml:id="fr-lt2-graph">
+<introduction>
+<p>The graph of <m>y = f(x)</m> is shown below.</p>
+<image width="55%">
+<shortdescription>A graph made of three line segments, from x = -4 to x = 4.</shortdescription>
+<description><p>The graph of y = f(x) is made of line segments joining the points (-4, -3), (-1, 3), (2, 0), and (4, 2). Dots mark the ends of the graph.</p></description>
+<prefigure xmlns="https://prefigure.org" label="fr-lt2-graph">
+<diagram dimensions="(360,290)" margins="(30,25,30,25)">
+<coordinates bbox="(-5,-4,5,4)">
+<grid spacings="((-5,1,5),(-4,1,4))" stroke="#999"/>
+<axes xlabel="x" ylabel="y" hlabels="(-4,1,4)" vlabels="(-3,1,3)" arrows="1" clear-background="yes"/>
+<line endpoints="((-4,-3),(-1,3))" stroke="#0072CE" thickness="3"/>
+<line endpoints="((-1,3),(2,0))" stroke="#0072CE" thickness="3"/>
+<line endpoints="((2,0),(4,2))" stroke="#0072CE" thickness="3"/>
+<point p="(-4,-3)" fill="#0072CE" stroke="#0072CE" size="4"/>
+<point p="(4,2)" fill="#0072CE" stroke="#0072CE" size="4"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>Find the average rate of change of <m>f</m> on <m>[-4, -1]</m>.</p>
+</statement>
+<answer>
+<p><m>\dfrac{f(-1) - f(-4)}{-1 - (-4)} = \dfrac{3 - (-3)}{3} = 2</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find the average rate of change of <m>f</m> on <m>[-1, 4]</m>.</p>
+</statement>
+<answer>
+<p><m>\dfrac{f(4) - f(-1)}{4 - (-1)} = \dfrac{2 - 3}{5} = -\dfrac{1}{5}</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>Find the average rate of change of <m>f</m> on <m>[-4, 2]</m>. Why is this not the slope of either segment in that interval?</p>
+</statement>
+<answer>
+<p><m>\dfrac{f(2) - f(-4)}{2 - (-4)} = \dfrac{0 - (-3)}{6} = \dfrac{1}{2}</m>. The interval covers two segments, and the average rate of change only uses the outputs at the two ends.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT2: table in context (cyclist) -->
+<exercise xml:id="fr-lt2-cyclist">
+<introduction>
+<p>A cyclist rides in a long-distance race. The table shows the distance <m>D(x)</m>, in miles, that the cyclist has ridden <m>x</m> hours after the start of the race.</p>
+<tabular halign="center">
+<col right="major"/>
+<col/>
+<col/>
+<col/>
+<col/>
+<row bottom="minor">
+<cell><m>x</m> (hours)</cell>
+<cell><m>0</m></cell>
+<cell><m>1</m></cell>
+<cell><m>3</m></cell>
+<cell><m>5</m></cell>
+</row>
+<row>
+<cell><m>D(x)</m> (miles)</cell>
+<cell><m>0</m></cell>
+<cell><m>16</m></cell>
+<cell><m>45</m></cell>
+<cell><m>70</m></cell>
+</row>
+</tabular>
+</introduction>
+
+<task workspace="1.5in">
+<statement>
+<p>Find the average rate of change of <m>D</m> from <m>x = 0</m> to <m>x = 3</m>. Include units. Then write a sentence explaining what your answer means in this context.</p>
+</statement>
+<answer>
+<p><m>\dfrac{45 - 0}{3 - 0} = 15</m> miles per hour.</p>
+<p>During the first 3 hours of the race, the cyclist rode an average of 15 miles per hour.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find the average rate of change of <m>D</m> from <m>x = 3</m> to <m>x = 5</m>. Include units.</p>
+</statement>
+<answer>
+<p><m>\dfrac{70 - 45}{5 - 3} = \dfrac{25}{2} = 12.5</m> miles per hour.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>During which stretch was the cyclist riding faster on average? Explain how you can tell.</p>
+</statement>
+<answer>
+<p>The first 3 hours. The cyclist averaged 15 miles per hour then, compared with 12.5 miles per hour from hour 3 to hour 5.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT2: table in context (reservoir, negative rates) -->
+<exercise xml:id="fr-lt2-reservoir">
+<introduction>
+<p>During a dry summer, the water level in a reservoir drops. The table shows the depth <m>W(x)</m> of the water, in feet, <m>x</m> weeks after June 1.</p>
+<tabular halign="center">
+<col right="major"/>
+<col/>
+<col/>
+<col/>
+<col/>
+<row bottom="minor">
+<cell><m>x</m> (weeks)</cell>
+<cell><m>0</m></cell>
+<cell><m>2</m></cell>
+<cell><m>6</m></cell>
+<cell><m>8</m></cell>
+</row>
+<row>
+<cell><m>W(x)</m> (feet)</cell>
+<cell><m>42</m></cell>
+<cell><m>38</m></cell>
+<cell><m>30</m></cell>
+<cell><m>25</m></cell>
+</row>
+</tabular>
+</introduction>
+
+<task workspace="1.5in">
+<statement>
+<p>Find the average rate of change of <m>W</m> from <m>x = 0</m> to <m>x = 6</m>. Include units. Then write a sentence explaining what your answer means in this context.</p>
+</statement>
+<answer>
+<p><m>\dfrac{30 - 42}{6 - 0} = \dfrac{-12}{6} = -2</m> feet per week.</p>
+<p>During the first 6 weeks after June 1, the water level dropped by an average of 2 feet per week.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find the average rate of change of <m>W</m> from <m>x = 6</m> to <m>x = 8</m>. Include units.</p>
+</statement>
+<answer>
+<p><m>\dfrac{25 - 30}{8 - 6} = -2.5</m> feet per week.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Was the water level dropping faster from week 0 to week 6, or from week 6 to week 8? Explain.</p>
+</statement>
+<answer>
+<p>From week 6 to week 8. It dropped 2.5 feet per week then, compared with 2 feet per week earlier. Both rates are negative, so compare how far each is from zero.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT2: interpreting a given rate (savings account) -->
+<exercise xml:id="fr-lt2-units">
+<introduction>
+<p>Let <m>B(x)</m> be the balance in a savings account, in dollars, <m>x</m> months after the account is opened. The average rate of change of <m>B</m> on the interval <m>[2, 8]</m> is <m>45</m>.</p>
+</introduction>
+
+<task workspace="0.5in">
+<statement>
+<p>What are the units of this average rate of change?</p>
+</statement>
+<answer>
+<p>Dollars per month.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Explain what <m>45</m> means in a complete sentence that does not use the letters <m>B</m> or <m>x</m>.</p>
+</statement>
+<answer>
+<p>From 2 months to 8 months after the account was opened, the balance grew by an average of $45 per month.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>By how much did the balance change from month 2 to month 8?</p>
+</statement>
+<answer>
+<p>The balance grew by <m>45 \cdot 6 = 270</m> dollars, since the interval is 6 months long.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+</worksheet>

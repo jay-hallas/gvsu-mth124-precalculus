@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="fr-lt7">
+<title>LT7: Formulas for Circular Functions</title>
+<introduction>
+<p>On the final, this learning target is one question about a turning wheel, with no picture given. You decide where the model starts, find the maximum, minimum, midline, amplitude, period, and <m>B</m>, write the formula, and use it to find a height. The first two problems here practice reading features from a formula and writing a formula from features.</p>
+<p>A formula has the form <m>y = A \cdot (\text{base function}) + k</m>, with amplitude <m>A</m>, midline <m>y = k</m>, and <m>B = \dfrac{2\pi}{\text{period}}</m>. Start at a maximum: <m>\cos(Bx)</m>. Start at a minimum: <m>-\cos(Bx)</m>. Start on the midline going up: <m>\sin(Bx)</m>. Start on the midline going down: <m>-\sin(Bx)</m>. Use radian mode.</p>
+</introduction>
+
+<page>
+<!-- LT7: features from a formula -->
+<exercise xml:id="fr-lt7-features">
+<introduction>
+<p>For each function, find the midline, the amplitude, the period, the maximum, and the minimum.</p>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p><m>f(x) = 4\cos\left(\frac{\pi}{5}x\right) + 3</m></p>
+</statement>
+<answer>
+<p>Midline <m>y = 3</m>, amplitude <m>4</m>, period <m>\dfrac{2\pi}{\pi/5} = 10</m>, maximum <m>3 + 4 = 7</m>, minimum <m>3 - 4 = -1</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p><m>g(x) = -3\sin(4\pi x) - 1</m></p>
+</statement>
+<answer>
+<p>Midline <m>y = -1</m>, amplitude <m>3</m> (the amplitude is positive; the negative sign flips the graph), period <m>\dfrac{2\pi}{4\pi} = \dfrac{1}{2}</m>, maximum <m>-1 + 3 = 2</m>, minimum <m>-1 - 3 = -4</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p><m>h(x) = \frac{3}{2}\cos\left(\frac{\pi}{6}x\right) - 4</m></p>
+</statement>
+<answer>
+<p>Midline <m>y = -4</m>, amplitude <m>\frac{3}{2}</m>, period <m>\dfrac{2\pi}{\pi/6} = 12</m>, maximum <m>-4 + \frac{3}{2} = -\frac{5}{2}</m>, minimum <m>-4 - \frac{3}{2} = -\frac{11}{2}</m>.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT7: write a formula from described features -->
+<exercise xml:id="fr-lt7-write">
+<introduction>
+<p>Write a formula for each function described.</p>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>A cosine function with midline <m>y = 2</m>, amplitude <m>5</m>, and period <m>6</m>.</p>
+</statement>
+<answer>
+<p><m>B = \dfrac{2\pi}{6} = \dfrac{\pi}{3}</m>, so <m>y = 5\cos\left(\frac{\pi}{3}x\right) + 2</m>. Watch for <m>\cos(6x)</m>, which uses the period in place of <m>B</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>A sine function with midline <m>y = -1</m>, amplitude <m>3</m>, and period <m>20</m>.</p>
+</statement>
+<answer>
+<p><m>B = \dfrac{2\pi}{20} = \dfrac{\pi}{10}</m>, so <m>y = 3\sin\left(\frac{\pi}{10}x\right) - 1</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>A function with maximum <m>9</m>, minimum <m>1</m>, and period <m>4</m> that is at its minimum when <m>x = 0</m>.</p>
+</statement>
+<answer>
+<p>Midline <m>y = \frac{9 + 1}{2} = 5</m>, amplitude <m>\frac{9 - 1}{2} = 4</m>, and <m>B = \dfrac{2\pi}{4} = \dfrac{\pi}{2}</m>. It starts at a minimum, so use <m>-\cos</m>: <m>y = -4\cos\left(\frac{\pi}{2}x\right) + 5</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT7: Ferris wheel, boarding at the lowest point -->
+<exercise xml:id="fr-lt7-ferris-low">
+<introduction>
+<p>This problem does not include a picture. Draw one before you start.</p>
+<p>A Ferris wheel has a diameter of 120 feet, and its lowest point is 8 feet above the ground. A rider boards at the lowest point, and the wheel makes one full turn every 20 minutes. Let <m>h(x)</m> be the rider's height above the ground, in feet, <m>x</m> minutes after boarding.</p>
+</introduction>
+
+<task workspace="0.6in">
+<statement>
+<p>At <m>x = 0</m>, where does the model start, and which base function goes with that start?</p>
+</statement>
+<answer>
+<p>The rider starts at the minimum, so the base function is <m>-\cos(Bx)</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find the maximum and minimum heights. Use them to find the midline and the amplitude.</p>
+</statement>
+<answer>
+<p>Maximum <m>8 + 120 = 128</m> feet, minimum <m>8</m> feet. Midline <m>y = \frac{128 + 8}{2} = 68</m>, amplitude <m>\frac{128 - 8}{2} = 60</m> feet. Watch for an amplitude of <m>120</m>; that is the diameter.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find the period and <m>B</m>, then write a formula for the height.</p>
+</statement>
+<answer>
+<p>Period <m>20</m> minutes, so <m>B = \dfrac{2\pi}{20} = \dfrac{\pi}{10}</m> and <m>h(x) = -60\cos\left(\frac{\pi}{10}x\right) + 68</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find <m>h(5)</m> and <m>h(3)</m> (radian mode). Explain why <m>h(5)</m> makes sense.</p>
+</statement>
+<answer>
+<p><m>h(5) = -60\cos\left(\frac{\pi}{2}\right) + 68 = 68</m> feet. Five minutes is a quarter turn, so the rider is level with the center of the wheel. <m>h(3) = -60\cos\left(\frac{3\pi}{10}\right) + 68 \approx 32.73</m> feet. (About <m>8.01</m> means the calculator is in degree mode.)</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT7: water wheel, starting at the top -->
+<exercise xml:id="fr-lt7-wheel-top">
+<introduction>
+<p>This problem does not include a picture. Draw one before you start.</p>
+<p>A water wheel at an old mill has a radius of 7 feet, and its center is 10 feet above the ground. The wheel makes one full turn every 16 seconds. At <m>x = 0</m>, the tip of one paddle is at the very top of the wheel. Let <m>h(x)</m> be the height of that paddle tip above the ground, in feet, <m>x</m> seconds later.</p>
+</introduction>
+
+<task workspace="0.6in">
+<statement>
+<p>At <m>x = 0</m>, where does the model start, and which base function goes with that start?</p>
+</statement>
+<answer>
+<p>The tip starts at the maximum, so the base function is <m>\cos(Bx)</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find the maximum and minimum heights. Use them to find the midline and the amplitude.</p>
+</statement>
+<answer>
+<p>Maximum <m>10 + 7 = 17</m> feet, minimum <m>10 - 7 = 3</m> feet. Midline <m>y = 10</m>, amplitude <m>7</m> feet.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find the period and <m>B</m>, then write a formula for the height.</p>
+</statement>
+<answer>
+<p>Period <m>16</m> seconds, so <m>B = \dfrac{2\pi}{16} = \dfrac{\pi}{8}</m> and <m>h(x) = 7\cos\left(\frac{\pi}{8}x\right) + 10</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find <m>h(6)</m>, rounded to two decimal places (radian mode). Explain why the answer is reasonable.</p>
+</statement>
+<answer>
+<p><m>h(6) = 7\cos\left(\frac{3\pi}{4}\right) + 10 \approx 5.05</m> feet. Six seconds is between a quarter turn (level with the center at 10 feet) and a half turn (the bottom at 3 feet), so the height should be between 3 and 10 feet.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT7: starting on the midline going up -->
+<exercise xml:id="fr-lt7-midline-up">
+<introduction>
+<p>This problem does not include a picture. Draw one before you start.</p>
+<p>A Ferris wheel has a diameter of 40 meters, and its center is 25 meters above the ground. It makes one full turn every 10 minutes. At <m>x = 0</m>, your seat is level with the center of the wheel and moving upward. Let <m>h(x)</m> be your height above the ground, in meters, <m>x</m> minutes later.</p>
+</introduction>
+
+<task workspace="0.6in">
+<statement>
+<p>At <m>x = 0</m>, where does the model start, and which base function goes with that start?</p>
+</statement>
+<answer>
+<p>On the midline, going up, so the base function is <m>\sin(Bx)</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find the maximum and minimum heights. Use them to find the midline and the amplitude.</p>
+</statement>
+<answer>
+<p>Maximum <m>25 + 20 = 45</m> meters, minimum <m>25 - 20 = 5</m> meters. Midline <m>y = 25</m>, amplitude <m>20</m> meters.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find the period and <m>B</m>, then write a formula for the height.</p>
+</statement>
+<answer>
+<p>Period <m>10</m> minutes, so <m>B = \dfrac{2\pi}{10} = \dfrac{\pi}{5}</m> and <m>h(x) = 20\sin\left(\frac{\pi}{5}x\right) + 25</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find <m>h(1)</m>, rounded to two decimal places. When are you at the lowest point for the first time?</p>
+</statement>
+<answer>
+<p><m>h(1) = 20\sin\left(\frac{\pi}{5}\right) + 25 \approx 36.76</m> meters. Starting on the midline going up, you reach the top after a quarter turn and the bottom after three quarters of a turn, so at <m>x = \frac{3}{4}(10) = 7.5</m> minutes. Check: <m>h(7.5) = 20\sin\left(\frac{3\pi}{2}\right) + 25 = 5</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT7: starting on the midline going down (tide) -->
+<exercise xml:id="fr-lt7-tide">
+<introduction>
+<p>At a dock, the depth of the water rises and falls with the tide. At high tide the water is 14 feet deep, and at low tide it is 4 feet deep. The tide repeats every 12 hours. At midnight the water is at its average depth and falling. Let <m>w(x)</m> be the depth of the water, in feet, <m>x</m> hours after midnight.</p>
+</introduction>
+
+<task workspace="0.6in">
+<statement>
+<p>At <m>x = 0</m>, where does the model start, and which base function goes with that start?</p>
+</statement>
+<answer>
+<p>On the midline, going down, so the base function is <m>-\sin(Bx)</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find the maximum and minimum heights. Use them to find the midline and the amplitude.</p>
+</statement>
+<answer>
+<p>Maximum <m>14</m> feet, minimum <m>4</m> feet. Midline <m>y = \frac{14 + 4}{2} = 9</m>, amplitude <m>\frac{14 - 4}{2} = 5</m> feet.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find the period and <m>B</m>, then write a formula for the height.</p>
+</statement>
+<answer>
+<p>Period <m>12</m> hours, so <m>B = \dfrac{2\pi}{12} = \dfrac{\pi}{6}</m> and <m>w(x) = -5\sin\left(\frac{\pi}{6}x\right) + 9</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find <m>w(2)</m>, rounded to two decimal places. At what time is the first low tide?</p>
+</statement>
+<answer>
+<p><m>w(2) = -5\sin\left(\frac{\pi}{3}\right) + 9 \approx 4.67</m> feet. Starting on the midline going down, the depth reaches its minimum after a quarter of a period, so the first low tide is at <m>x = 3</m>, which is 3 a.m. Check: <m>w(3) = -5\sin\left(\frac{\pi}{2}\right) + 9 = 4</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT7: a formula from a graph -->
+<exercise xml:id="fr-lt7-from-graph">
+<introduction>
+<p>Write a formula for the circular function graphed below.</p>
+<image width="80%">
+<shortdescription>A wave between y = -3 and y = 1 for x from 0 to 16.</shortdescription>
+<description><p>A smooth wave starting at (0, -1) and rising to a maximum at (2, 1), falling to a minimum at (6, -3), rising to a maximum at (10, 1), falling to a minimum at (14, -3), and rising to (16, -1).</p></description>
+<prefigure xmlns="https://prefigure.org" label="fr-lt7-wave">
+<diagram dimensions="(492,218)" margins="(30,25,30,25)">
+<definition>f(x) = 2*sin(pi*x/4) - 1</definition>
+<coordinates bbox="(-1,-4,17,2)">
+<grid spacings="((-1,1,17),(-4,1,2))" stroke="#999"/>
+<axes xlabel="x" ylabel="y" hlabels="(2,2,16)" vlabels="(-3,1,1)" arrows="1" clear-background="yes"/>
+<graph function="f" domain="(0,16)" stroke="#0072CE" thickness="3"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>Find the midline and the amplitude.</p>
+</statement>
+<answer>
+<p>The maximum is <m>1</m> and the minimum is <m>-3</m>, so the midline is <m>y = -1</m> and the amplitude is <m>2</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Find the period and <m>B</m>.</p>
+</statement>
+<answer>
+<p>From the maximum at <m>x = 2</m> to the next at <m>x = 10</m>, the period is <m>8</m>, so <m>B = \dfrac{2\pi}{8} = \dfrac{\pi}{4}</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Where does the graph start at <m>x = 0</m>? Write a formula for the function.</p>
+</statement>
+<answer>
+<p>At <m>x = 0</m> the graph is on the midline and going up, so use <m>\sin</m>: <m>f(x) = 2\sin\left(\frac{\pi}{4}x\right) - 1</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+</worksheet>

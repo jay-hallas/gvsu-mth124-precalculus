@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="fr-lt10">
+<title>LT10: Exponential and Log Equations</title>
+<introduction>
+<p>On the final, this learning target is one question. You solve an exponential equation and a log equation, giving an exact answer and a decimal, then work a heating or cooling problem: find <m>a</m> and <m>c</m>, write the model, and solve for a time.</p>
+<p><m>\ln</m> is base <m>e</m> and <m>\log</m> is base 10. <m>\ln(e^x) = x</m> and <m>e^{\ln(x)} = x</m>. The exponent rule <m>\ln(M^p) = p\ln(M)</m> turns <m>b^x = c</m> into <m>x = \dfrac{\ln(c)}{\ln(b)}</m>. Get the exponential (or the <m>\ln</m>) alone before you undo it.</p>
+<p>Heating and cooling: <m>T(x) = ae^{-kx} + c</m>, where <m>c</m> is the surrounding temperature and <m>a = (\text{starting temperature}) - c</m>.</p>
+</introduction>
+
+<page>
+<!-- LT10: exponential equations -->
+<exercise xml:id="fr-lt10-exp">
+<introduction>
+<p>Solve each equation. Give an exact answer, then round it to two decimal places.</p>
+</introduction>
+
+<task workspace="1.75in">
+<statement>
+<p><m>3 \cdot 2^x - 4 = 41</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>3 \cdot 2^x \amp= 45</mrow>
+<mrow>2^x \amp= 15</mrow>
+<mrow>x\ln(2) \amp= \ln(15)</mrow>
+<mrow>x \amp= \frac{\ln(15)}{\ln(2)} \approx 3.91</mrow>
+</md></p>
+<p>Watch for combining <m>3 \cdot 2^x</m> into <m>6^x</m>; the 3 is not part of the base.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p><m>7 \cdot 5^x + 2 = 30</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>7 \cdot 5^x \amp= 28</mrow>
+<mrow>5^x \amp= 4</mrow>
+<mrow>x \amp= \frac{\ln(4)}{\ln(5)} \approx 0.86</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p><m>2e^{3x} - 1 = 19</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>2e^{3x} \amp= 20</mrow>
+<mrow>e^{3x} \amp= 10</mrow>
+<mrow>3x \amp= \ln(10)</mrow>
+<mrow>x \amp= \frac{\ln(10)}{3} \approx 0.77</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>500(1.04)^x = 800</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>(1.04)^x \amp= 1.6</mrow>
+<mrow>x \amp= \frac{\ln(1.6)}{\ln(1.04)} \approx 11.98</mrow>
+</md></p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT10: log equations -->
+<exercise xml:id="fr-lt10-log">
+<introduction>
+<p>Solve each equation. Give an exact answer, then round it to two decimal places when it is not a whole number.</p>
+</introduction>
+
+<task workspace="1.75in">
+<statement>
+<p><m>2 + 4\ln(x + 2) = 14</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>4\ln(x + 2) \amp= 12</mrow>
+<mrow>\ln(x + 2) \amp= 3</mrow>
+<mrow>x + 2 \amp= e^3</mrow>
+<mrow>x \amp= e^3 - 2 \approx 18.09</mrow>
+</md></p>
+<p>Watch for <m>x = e^3</m>; subtract the 2 at the end.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p><m>3\ln(x - 4) - 5 = 1</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>3\ln(x - 4) \amp= 6</mrow>
+<mrow>\ln(x - 4) \amp= 2</mrow>
+<mrow>x \amp= e^2 + 4 \approx 11.39</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p><m>\log(2x + 5) = 2</m></p>
+</statement>
+<answer>
+<p>Since <m>\log</m> is base 10, <m>2x + 5 = 10^2 = 100</m>, so <m>x = 47.5</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>5 + 2\log(x - 3) = 11</m></p>
+</statement>
+<answer>
+<p><m>2\log(x - 3) = 6</m>, so <m>\log(x - 3) = 3</m>. Then <m>x - 3 = 10^3 = 1000</m> and <m>x = 1003</m>. Check: <m>5 + 2\log(1000) = 5 + 2(3) = 11</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT10: warming to the surrounding temperature (lemonade) -->
+<exercise xml:id="fr-lt10-warming">
+<introduction>
+<p>A pitcher of lemonade is taken out of the refrigerator at <m>37^\circ</m>F and set on a picnic table outside, where the air temperature stays at <m>82^\circ</m>F. The temperature of the lemonade, in degrees Fahrenheit, <m>x</m> minutes after it is taken out of the refrigerator can be modeled by <m>T(x) = ae^{-0.03x} + c</m>.</p>
+</introduction>
+
+<task workspace="1.25in">
+<statement>
+<p>Find <m>a</m> and <m>c</m>, then write the model. Why is <m>a</m> negative here?</p>
+</statement>
+<answer>
+<p><m>c = 82</m>, the air temperature, and <m>a = 37 - 82 = -45</m>. The model is <m>T(x) = -45e^{-0.03x} + 82</m>. The lemonade starts below the air temperature, so <m>ae^{-0.03x}</m> is negative and shrinks toward 0 as the lemonade warms up to <m>82^\circ</m>F.</p>
+</answer>
+</task>
+
+<task workspace="2in">
+<statement>
+<p>How many minutes after it is taken out of the refrigerator is the lemonade <m>70^\circ</m>F? Give an exact answer, then round it to two decimal places.</p>
+</statement>
+<answer>
+<p><md>
+<mrow>-45e^{-0.03x} + 82 \amp= 70</mrow>
+<mrow>-45e^{-0.03x} \amp= -12</mrow>
+<mrow>e^{-0.03x} \amp= \frac{12}{45} = \frac{4}{15}</mrow>
+<mrow>-0.03x \amp= \ln\left(\frac{4}{15}\right)</mrow>
+<mrow>x \amp= \frac{\ln(4/15)}{-0.03} \approx 44.06</mrow>
+</md></p>
+<p>About 44.06 minutes.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT10: cooling to room temperature (soup) -->
+<exercise xml:id="fr-lt10-cooling">
+<introduction>
+<p>A bowl of soup is served at <m>190^\circ</m>F in a dining room that stays at <m>70^\circ</m>F. The temperature of the soup, in degrees Fahrenheit, <m>x</m> minutes after it is served can be modeled by <m>T(x) = ae^{-0.06x} + c</m>.</p>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>Find <m>a</m> and <m>c</m>, then write the model.</p>
+</statement>
+<answer>
+<p><m>c = 70</m> and <m>a = 190 - 70 = 120</m>, so <m>T(x) = 120e^{-0.06x} + 70</m>. Watch for <m>a = 190</m>; the starting temperature is <m>a + c</m>, not <m>a</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.75in">
+<statement>
+<p>How many minutes after it is served is the soup <m>120^\circ</m>F? Give an exact answer and a decimal.</p>
+</statement>
+<answer>
+<p><md>
+<mrow>120e^{-0.06x} + 70 \amp= 120</mrow>
+<mrow>e^{-0.06x} \amp= \frac{50}{120} = \frac{5}{12}</mrow>
+<mrow>x \amp= \frac{\ln(5/12)}{-0.06} \approx 14.59</mrow>
+</md></p>
+<p>About 14.59 minutes.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Will the soup ever cool to <m>65^\circ</m>F? Explain.</p>
+</statement>
+<answer>
+<p>No. <m>120e^{-0.06x}</m> is always positive, so <m>T(x)</m> is always above 70. The soup gets closer and closer to room temperature but never goes below it.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT10: cooling with an unknown rate k (pie) -->
+<exercise xml:id="fr-lt10-find-k">
+<introduction>
+<p>A pie comes out of the oven at <m>205^\circ</m>F and cools on a counter in a kitchen that stays at <m>70^\circ</m>F. Twenty minutes after it comes out of the oven, the pie is <m>160^\circ</m>F. The temperature of the pie <m>x</m> minutes after it comes out of the oven is modeled by <m>T(x) = c + ae^{-kx}</m>.</p>
+</introduction>
+
+<task workspace="0.6in">
+<statement>
+<p>Find <m>c</m> and <m>a</m>.</p>
+</statement>
+<answer>
+<p><m>c = 70</m> and <m>a = 205 - 70 = 135</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.75in">
+<statement>
+<p>Use <m>T(20) = 160</m> to find <m>k</m>.</p>
+</statement>
+<answer>
+<p><md>
+<mrow>70 + 135e^{-20k} \amp= 160</mrow>
+<mrow>e^{-20k} \amp= \frac{90}{135} = \frac{2}{3}</mrow>
+<mrow>-20k \amp= \ln\left(\frac{2}{3}\right)</mrow>
+<mrow>k \amp= \frac{\ln(3/2)}{20} \approx 0.0203</mrow>
+</md></p>
+<p>Store the exact value of <m>k</m> in your calculator and use it in the next part.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p>How many minutes after it comes out of the oven is the pie <m>100^\circ</m>F? Round only your final answer.</p>
+</statement>
+<answer>
+<p><m>70 + 135e^{-kx} = 100</m>, so <m>e^{-kx} = \frac{30}{135} = \frac{2}{9}</m> and <m>x = \dfrac{\ln(2/9)}{-k} = \dfrac{20\ln(9/2)}{\ln(3/2)} \approx 74.19</m> minutes. Answers within about 0.1 of this, from a rounded <m>k</m>, show the right method.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT10: solving for time in a percent decay model -->
+<exercise xml:id="fr-lt10-decay-time">
+<introduction>
+<p>A car is bought for $24,000 and loses 18% of its value each year. Its value, in dollars, <m>x</m> years after it is bought is <m>V(x) = 24000(0.82)^x</m>.</p>
+</introduction>
+
+<task workspace="1.25in">
+<statement>
+<p>How many years after it is bought is the car worth $10,000? Give an exact answer and a decimal.</p>
+</statement>
+<answer>
+<p><m>24000(0.82)^x = 10000</m>, so <m>(0.82)^x = \frac{10000}{24000} = \frac{5}{12}</m> and <m>x = \dfrac{\ln(5/12)}{\ln(0.82)} \approx 4.41</m> years.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>How many years after it is bought is the car worth half of what was paid for it? Explain why you do not need the price of $24,000 to answer this.</p>
+</statement>
+<answer>
+<p><m>(0.82)^x = \frac{1}{2}</m>, so <m>x = \dfrac{\ln(1/2)}{\ln(0.82)} \approx 3.49</m> years. Dividing both sides by the starting price always leaves <m>(0.82)^x = \frac{1}{2}</m>, so any price takes the same time to lose half its value.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT10: a log model in context (downloads) -->
+<exercise xml:id="fr-lt10-log-context">
+<introduction>
+<p>The total number of downloads of a new podcast episode, in thousands, <m>x</m> days after it is released is <m>D(x) = 15 + 40\ln(x + 1)</m>.</p>
+</introduction>
+
+<task workspace="1.25in">
+<statement>
+<p>How many days after release does the episode reach 135 thousand downloads? Give an exact answer and a decimal.</p>
+</statement>
+<answer>
+<p><m>15 + 40\ln(x + 1) = 135</m>, so <m>\ln(x + 1) = 3</m> and <m>x = e^3 - 1 \approx 19.09</m> days.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p>The goal is 250 thousand downloads in the first 30 days. Solve <m>D(x) = 250</m>, then explain in a complete sentence whether the episode meets the goal.</p>
+</statement>
+<answer>
+<p><m>\ln(x + 1) = \frac{235}{40} = 5.875</m>, so <m>x = e^{5.875} - 1 \approx 355.02</m> days. The episode does not meet the goal, because it takes about 355 days to reach 250 thousand downloads, much longer than 30 days. (Check: <m>D(30) \approx 152.4</m> thousand.)</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+</worksheet>
