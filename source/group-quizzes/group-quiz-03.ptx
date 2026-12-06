@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="mth124-group-quiz-3">
+<title>Group Quiz 3: Linear, Composition, and Inverse Functions</title>
+
+<introduction>
+<p>Work together as a group. Show your work, and make sure everyone agrees on your final answers.</p>
+</introduction>
+
+<!-- ============================================================ -->
+<!-- Page 1: linear functions                                      -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq124-3-linear-table">
+<introduction>
+<p>The table below gives several values of a linear function <m>f</m>.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<col right="major"/>
+<col right="minor"/>
+<col right="minor"/>
+<col right="minor"/>
+<col right="minor"/>
+<col/>
+<row bottom="minor"><cell><m>x</m></cell><cell><m>-2</m></cell><cell><m>2</m></cell><cell><m>6</m></cell><cell><m>10</m></cell><cell><m>14</m></cell></row>
+<row><cell><m>f(x)</m></cell><cell><m>9</m></cell><cell><m>7</m></cell><cell><m>5</m></cell><cell><m>3</m></cell><cell><m>1</m></cell></row>
+</tabular>
+</introduction>
+<task workspace="0.5in">
+<statement><p>Find the slope of <m>f</m>.</p></statement>
+</task>
+<task workspace="0.6in">
+<statement><p>Find a formula for <m>f(x)</m> in the form <m>f(x) = mx + b</m>, and verify it using a value from the table.</p></statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq124-3-rain-barrel">
+<introduction>
+<p>A rain barrel contains <m>45</m> gallons of water when a dry spell begins, and the water level drops at a constant rate of <m>2.5</m> gallons per day. Let <m>W(d)</m> denote the number of gallons remaining <m>d</m> days after the dry spell begins.</p>
+</introduction>
+<task workspace="0.4in">
+<statement><p>Identify the initial value and the slope of <m>W</m>, including units.</p></statement>
+</task>
+<task workspace="0.4in">
+<statement><p>Write a formula for <m>W(d)</m>.</p></statement>
+</task>
+<task workspace="0.5in">
+<statement><p>How many days does it take for the barrel to empty?</p></statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq124-3-gym">
+<introduction>
+<p>A gym charges a one-time sign-up fee plus a fixed fee each month. A member who has belonged for <m>4</m> months has paid a total of $210. A member who has belonged for <m>10</m> months has paid a total of $390. Let <m>M(t)</m> be the total amount paid, in dollars, <m>t</m> months after signing up.</p>
+</introduction>
+<task workspace="0.6in">
+<statement><p>Express this information as two ordered pairs, and find a linear model <m>M(t) = at + b</m> for the total amount paid.</p></statement>
+</task>
+<task workspace="0.5in">
+<statement><p>Interpret the slope and the vertical intercept of your model in the context of the gym membership.</p></statement>
+</task>
+<task workspace="0.4in">
+<statement><p>Use your model to determine the total a member has paid after <m>12</m> months.</p></statement>
+</task>
+</exercise>
+</page>
+
+<!-- ============================================================ -->
+<!-- Page 2: composition                                           -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq124-3-composition-table">
+<introduction>
+<p>The table below gives values of two functions <m>f</m> and <m>g</m>.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<col right="major"/>
+<col right="minor"/>
+<col right="minor"/>
+<col right="minor"/>
+<col right="minor"/>
+<col/>
+<row bottom="minor"><cell><m>x</m></cell><cell><m>1</m></cell><cell><m>2</m></cell><cell><m>3</m></cell><cell><m>4</m></cell><cell><m>5</m></cell></row>
+<row bottom="minor"><cell><m>f(x)</m></cell><cell><m>3</m></cell><cell><m>5</m></cell><cell><m>1</m></cell><cell><m>2</m></cell><cell><m>4</m></cell></row>
+<row><cell><m>g(x)</m></cell><cell><m>4</m></cell><cell><m>1</m></cell><cell><m>5</m></cell><cell><m>3</m></cell><cell><m>2</m></cell></row>
+</tabular>
+</introduction>
+<task workspace="0.75in">
+<statement><p>Evaluate <m>f(g(2))</m> and <m>g(f(3))</m>.</p></statement>
+</task>
+<task workspace="0.6in">
+<statement><p>Evaluate <m>(g \circ g)(4)</m>.</p></statement>
+</task>
+<task workspace="0.8in">
+<statement><p>Does <m>f(g(2)) = g(f(2))</m>?</p></statement>
+</task>
+<task workspace="1in">
+<statement><p>Find the value of <m>x</m> for which <m>f(g(x)) = 4</m>.</p></statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq124-3-composition-formulas">
+<introduction>
+<p>Let <m>f(x) = 2x^2 - 1</m> and <m>g(x) = x + 3</m>.</p>
+</introduction>
+<task workspace="1.1in">
+<statement><p>Find and simplify <m>f(g(x))</m>.</p></statement>
+</task>
+<task workspace="0.9in">
+<statement><p>Find and simplify <m>g(f(x))</m>.</p></statement>
+</task>
+<task workspace="1.1in">
+<statement><p>Verify both formulas using <m>x = 1</m>.</p></statement>
+</task>
+</exercise>
+</page>
+
+<!-- ============================================================ -->
+<!-- Page 3: inverse functions                                     -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq124-3-inverse-graphs">
+<introduction>
+<p>Determine whether each graph represents a function that has an inverse. Circle <alert>Yes</alert> or <alert>No</alert> and justify your answer.</p>
+<sidebyside widths="24% 24% 24% 24%" margins="0%">
+<image>
+<shortdescription>Graph (a): an increasing cubic curve</shortdescription>
+<description><p>Graph (a) on a grid from negative 3 to 3: the curve <m>y = 0.25x^3</m>, which rises from lower left to upper right and flattens briefly near the origin.</p></description>
+<prefigure xmlns="https://prefigure.org" label="gq124-3-graph-a">
+<diagram dimensions="(200,200)" margins="5">
+<definition>f(x) = 0.25*x^3</definition>
+<coordinates bbox="(-3.4,-3.4,3.4,3.4)">
+<grid spacings="((-3,1,3),(-3,1,3))"/>
+<axes hticks="(-2,2,2)" hlabels="(-2,2,2)" vticks="(-2,2,2)" vlabels="(-2,2,2)"/>
+<graph function="f" domain="(-2.25,2.25)" stroke="#0072CE" thickness="2.5" arrows="2"/>
+<label anchor="(-2.6,2.6)">(a)</label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+<image>
+<shortdescription>Graph (b): a downward-opening parabola</shortdescription>
+<description><p>Graph (b) on a grid from negative 3 to 3: the parabola <m>y = 2 - 0.5x^2</m>, which opens downward with its vertex at (0, 2).</p></description>
+<prefigure xmlns="https://prefigure.org" label="gq124-3-graph-b">
+<diagram dimensions="(200,200)" margins="5">
+<definition>f(x) = 2 - 0.5*x^2</definition>
+<coordinates bbox="(-3.4,-3.4,3.4,3.4)">
+<grid spacings="((-3,1,3),(-3,1,3))"/>
+<axes hticks="(-2,2,2)" hlabels="(-2,2,2)" vticks="(-2,2,2)" vlabels="(-2,2,2)"/>
+<graph function="f" domain="(-2.95,2.95)" stroke="#0072CE" thickness="2.5" arrows="2"/>
+<label anchor="(-2.6,2.6)">(b)</label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+<image>
+<shortdescription>Graph (c): a circle</shortdescription>
+<description><p>Graph (c) on a grid from negative 3 to 3: a circle centered at (0.5, 0) with radius 2.5.</p></description>
+<prefigure xmlns="https://prefigure.org" label="gq124-3-graph-c">
+<diagram dimensions="(200,200)" margins="5">
+<coordinates bbox="(-3.4,-3.4,3.4,3.4)">
+<grid spacings="((-3,1,3),(-3,1,3))"/>
+<axes hticks="(-2,2,2)" hlabels="(-2,2,2)" vticks="(-2,2,2)" vlabels="(-2,2,2)"/>
+<circle center="(0.5,0)" radius="2.5" stroke="#0072CE" thickness="2.5"/>
+<label anchor="(-2.6,2.6)">(c)</label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+<image>
+<shortdescription>Graph (d): an increasing exponential curve</shortdescription>
+<description><p>Graph (d) on a grid from negative 3 to 3: the curve <m>y = 2^x - 2</m>, which levels off toward <m>y = -2</m> on the left and rises steeply on the right.</p></description>
+<prefigure xmlns="https://prefigure.org" label="gq124-3-graph-d">
+<diagram dimensions="(200,200)" margins="5">
+<definition>f(x) = 2.0^x - 2</definition>
+<coordinates bbox="(-3.4,-3.4,3.4,3.4)">
+<grid spacings="((-3,1,3),(-3,1,3))"/>
+<axes hticks="(-2,2,2)" hlabels="(-2,2,2)" vticks="(-2,2,2)" vlabels="(-2,2,2)"/>
+<graph function="f" domain="(-2.95,1.98)" stroke="#0072CE" thickness="2.5" arrows="2"/>
+<label anchor="(-2.6,2.6)">(d)</label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</sidebyside>
+</introduction>
+<task workspace="0.2in">
+<statement><p><alert>Yes</alert> <alert>No</alert> Reason: <fillin characters="50"/></p></statement>
+</task>
+<task workspace="0.2in">
+<statement><p><alert>Yes</alert> <alert>No</alert> Reason: <fillin characters="50"/></p></statement>
+</task>
+<task workspace="0.2in">
+<statement><p><alert>Yes</alert> <alert>No</alert> Reason: <fillin characters="50"/></p></statement>
+</task>
+<task workspace="0.2in">
+<statement><p><alert>Yes</alert> <alert>No</alert> Reason: <fillin characters="50"/></p></statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq124-3-linear-inverse">
+<introduction>
+<p>Let <m>f(x) = -5x + 2</m>.</p>
+</introduction>
+<task workspace="1.25in">
+<statement><p>Find a formula for <m>f^{-1}(x)</m>.</p></statement>
+</task>
+<task workspace="1in">
+<statement><p>Verify your formula by computing <m>f(3)</m> and then applying <m>f^{-1}</m> to the result.</p></statement>
+</task>
+<task workspace="0.8in">
+<statement><p>What input of <m>f</m> produces an output of <m>12</m>?</p></statement>
+</task>
+</exercise>
+</page>
+
+<!-- ============================================================ -->
+<!-- Page 4: optional page, average rate of change                 -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq124-3-bonus-symbolic">
+<introduction>
+<p><em>This page is optional.</em></p>
+<p>Let <m>g(x) = x^2 - 4x + 1</m>.</p>
+</introduction>
+<task workspace="1.25in">
+<statement><p>Find <m>g(1)</m> and <m>g(5)</m>.</p></statement>
+</task>
+<task workspace="1.4in">
+<statement><p>Find the average rate of change of <m>g</m> from <m>x = 1</m> to <m>x = 5</m>.</p></statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq124-3-bonus-population">
+<introduction>
+<p>The table below gives the population of a town, in thousands of people, <m>t</m> years after 2020. Let <m>P(t)</m> be the population <m>t</m> years after 2020.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<col right="major"/>
+<col right="minor"/>
+<col right="minor"/>
+<col right="minor"/>
+<col right="minor"/>
+<col/>
+<row bottom="minor"><cell><m>t</m> (years)</cell><cell><m>0</m></cell><cell><m>5</m></cell><cell><m>10</m></cell><cell><m>15</m></cell><cell><m>20</m></cell></row>
+<row><cell><m>P(t)</m> (thousands)</cell><cell><m>12</m></cell><cell><m>15</m></cell><cell><m>21</m></cell><cell><m>28</m></cell><cell><m>34</m></cell></row>
+</tabular>
+</introduction>
+<task workspace="1.25in">
+<statement><p>Find the average rate of change of the population from <m>t = 0</m> to <m>t = 10</m>, and state its units.</p></statement>
+</task>
+<task workspace="1in">
+<statement><p>Write a full sentence interpreting your answer to part (a) in the context of the town's population. Do not use the letters <m>P</m> or <m>t</m>.</p></statement>
+</task>
+</exercise>
+</page>
+
+<!--
+INSTRUCTOR KEY (not rendered)
+
+Problem 1:
+  (a) Using (-2,9) and (2,7): m = (7 - 9)/(2 - (-2)) = -2/4 = -1/2.
+  (b) 7 = -(1/2)(2) + b, so b = 8 and f(x) = -(1/2)x + 8. Check: f(10) = -5 + 8 = 3.
+
+Problem 2:
+  (a) Initial value 45 gallons; slope -2.5 gallons per day.
+  (b) W(d) = 45 - 2.5d
+  (c) 45 - 2.5d = 0, so d = 18 days.
+
+Problem 3:
+  (a) (4, 210) and (10, 390). a = 180/6 = 30. 210 = 30(4) + b, so b = 90. M(t) = 30t + 90.
+  (b) The gym charges $30 for each additional month. The sign-up fee is $90, the amount paid at 0 months.
+  (c) M(12) = 360 + 90 = $450.
+
+Problem 4:
+  (a) g(2) = 1 and f(1) = 3, so f(g(2)) = 3. f(3) = 1 and g(1) = 4, so g(f(3)) = 4.
+  (b) g(4) = 3 and g(3) = 5, so (g o g)(4) = 5.
+  (c) f(g(2)) = 3, but f(2) = 5 and g(5) = 2, so g(f(2)) = 2. Not equal; order matters.
+  (d) f(y) = 4 when y = 5, so we need g(x) = 5, which happens at x = 3.
+
+Problem 5:
+  (a) f(g(x)) = 2(x + 3)^2 - 1 = 2x^2 + 12x + 17. Watch for (x + 3)^2 = x^2 + 9.
+  (b) g(f(x)) = 2x^2 - 1 + 3 = 2x^2 + 2.
+  (c) g(1) = 4 and f(4) = 31, and 2 + 12 + 17 = 31. f(1) = 1 and g(1) = 4, and 2 + 2 = 4.
+
+Problem 6:
+  (a) Yes. It is a function and passes the Horizontal Line Test.
+  (b) No. It is a function, but a horizontal line such as y = 0 crosses it twice.
+  (c) No. It is not a function; a vertical line such as x = 0.5 crosses it twice.
+  (d) Yes. It is a function and every horizontal line crosses it at most once.
+
+Problem 7:
+  (a) x = -5y + 2, so f^{-1}(x) = (2 - x)/5 = -(1/5)x + 2/5.
+  (b) f(3) = -13 and f^{-1}(-13) = (2 + 13)/5 = 3.
+  (c) f^{-1}(12) = (2 - 12)/5 = -2. Check: f(-2) = 10 + 2 = 12.
+
+Optional 1:
+  (a) g(1) = -2 and g(5) = 6.
+  (b) (6 - (-2))/(5 - 1) = 8/4 = 2.
+
+Optional 2:
+  (a) (21 - 12)/10 = 0.9 thousand people per year, or 900 people per year.
+  (b) Between 2020 and 2030, the town's population grew by an average of 900 people each year.
+-->
+</worksheet>

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="mth124-group-quiz-1">
+<title>Group Quiz 1: Functions and Average Rate of Change</title>
+
+<introduction>
+<p>Work together as a group. Each problem is worth 5 points.</p>
+<p>
+<ul>
+<li>Explain your reasoning in complete sentences where asked.</li>
+<li>Show your work for any calculations in as much detail as possible.</li>
+<li>Since it is a team quiz, make sure you agree on your final answers; think of ways to double check your work for each problem.</li>
+<li>Invite everyone to participate, and try to build as much understanding as you can for each problem.</li>
+</ul>
+</p>
+</introduction>
+
+<!-- ============================================================ -->
+<!-- Page 1: functions from tables; evaluating a formula and ARoC   -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq124-1-tables">
+<introduction>
+<p>Determine in each case whether the table can represent a function. Explain your reasoning in a complete sentence.</p>
+</introduction>
+<task workspace="0.75in">
+<statement>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<col right="major"/>
+<col right="minor"/>
+<col right="minor"/>
+<col right="minor"/>
+<col right="minor"/>
+<col/>
+<row bottom="minor"><cell><m>x</m></cell><cell><m>-6</m></cell><cell><m>-2</m></cell><cell><m>0</m></cell><cell><m>3</m></cell><cell><m>9</m></cell></row>
+<row><cell><m>y</m></cell><cell><m>4</m></cell><cell><m>-7</m></cell><cell><m>12</m></cell><cell><m>-7</m></cell><cell><m>5</m></cell></row>
+</tabular>
+</statement>
+</task>
+<task workspace="0.75in">
+<statement>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<col right="major"/>
+<col right="minor"/>
+<col right="minor"/>
+<col right="minor"/>
+<col right="minor"/>
+<col/>
+<row bottom="minor"><cell><m>x</m></cell><cell><m>1</m></cell><cell><m>4</m></cell><cell><m>7</m></cell><cell><m>4</m></cell><cell><m>10</m></cell></row>
+<row><cell><m>y</m></cell><cell><m>0</m></cell><cell><m>6</m></cell><cell><m>-2</m></cell><cell><m>13</m></cell><cell><m>6</m></cell></row>
+</tabular>
+</statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq124-1-formula">
+<introduction>
+<p>Let <m>g(x) = 2x^2 - 3x + 1</m>.</p>
+</introduction>
+<task workspace="1.25in">
+<statement><p>Determine <m>g(-2)</m>. Show each step of your simplification.</p></statement>
+</task>
+<task workspace="1.5in">
+<statement><p>Find the average rate of change of <m>g</m> from <m>x = -2</m> to <m>x = 1</m>. Show the values you use in the numerator and the denominator.</p></statement>
+</task>
+</exercise>
+</page>
+
+<!-- ============================================================ -->
+<!-- Page 2: reading a graph; ARoC from a table in context          -->
+<!-- ============================================================ -->
+<page>
+<exercise xml:id="gq124-1-graph">
+<introduction>
+<p>A function <m>f(x)</m> is defined by the graph below.</p>
+<image width="50%">
+<shortdescription>A piecewise linear function on a grid from negative 4 to 4</shortdescription>
+<description><p>A grid with <m>x</m> from negative 4 to 4 and <m>y</m> from negative 3 to 3. The graph of <m>f</m> is made of straight segments connecting the points (negative 4, 1), (negative 2, negative 3), (1, 3), (3, negative 1), and (4, 1). Each of these points is marked with a dot.</p></description>
+<prefigure xmlns="https://prefigure.org" label="gq124-1-piecewise">
+<diagram dimensions="(360,280)" margins="(10,10,10,10)">
+<coordinates bbox="(-4.6,-3.6,4.6,3.6)">
+<grid-axes hticks="(-4,1,4)" hlabels="(-4,1,4)" vticks="(-3,1,3)" vlabels="(-3,1,3)" spacings="((-4,1,4),(-3,1,3))"/>
+<polygon points="((-4,1),(-2,-3),(1,3),(3,-1),(4,1))" stroke="#0072CE" thickness="3"/>
+<point p="(-4,1)" size="3.5" fill="#0072CE"/>
+<point p="(-2,-3)" size="3.5" fill="#0072CE"/>
+<point p="(1,3)" size="3.5" fill="#0072CE"/>
+<point p="(3,-1)" size="3.5" fill="#0072CE"/>
+<point p="(4,1)" size="3.5" fill="#0072CE"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+<task workspace="0.6in">
+<statement><p>Determine <m>f(-2)</m> and <m>f(3)</m>.</p></statement>
+</task>
+<task workspace="0.6in">
+<statement><p>Find all <m>x</m> values such that <m>f(x) = 1</m>.</p></statement>
+</task>
+<task workspace="0.9in">
+<statement><p>Find the average rate of change of <m>f</m> from <m>x = -2</m> to <m>x = 1</m>.</p></statement>
+</task>
+</exercise>
+
+<exercise xml:id="gq124-1-hiker">
+<introduction>
+<p>A hiker starts up a trail. Her elevation <m>E</m> (measured in feet above sea level) is a function of the time <m>t</m> (measured in minutes) since she started hiking. Let <m>E = f(t)</m>.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<col right="major"/>
+<col right="minor"/>
+<col right="minor"/>
+<col right="minor"/>
+<col right="minor"/>
+<col/>
+<row bottom="minor"><cell><m>t</m> (minutes)</cell><cell><m>0</m></cell><cell><m>20</m></cell><cell><m>40</m></cell><cell><m>60</m></cell><cell><m>80</m></cell></row>
+<row><cell><m>f(t)</m> (feet)</cell><cell><m>600</m></cell><cell><m>940</m></cell><cell><m>1180</m></cell><cell><m>1300</m></cell><cell><m>1420</m></cell></row>
+</tabular>
+</introduction>
+<task workspace="0.75in">
+<statement><p>Interpret the meaning of the statement <m>f(20) = 940</m> in the context of this scenario. Write a full sentence that does not use the letters <m>f</m> or <m>t</m>.</p></statement>
+</task>
+<task workspace="1in">
+<statement><p>Find the average rate of change of her elevation from <m>t=0</m> to <m>t=20</m>, and state its units.</p></statement>
+</task>
+<task workspace="1.1in">
+<statement><p>Find the average rate of change from <m>t=20</m> to <m>t=80</m>. During which stretch was her elevation increasing faster? Explain how you can tell from the two numbers.</p></statement>
+</task>
+</exercise>
+</page>
+
+<!--
+INSTRUCTOR KEY (not rendered)
+
+Problem 1:
+  (a) Yes. Every input is assigned exactly one output. It is fine that -2 and 3 share the output -7.
+  (b) No. The input x = 4 appears twice with two different outputs, 6 and 13. The repeated output 6
+      at x = 4 and x = 10 is not the problem.
+
+Problem 2:
+  (a) g(-2) = 2(4) + 6 + 1 = 15. Watch the sign on the middle term.
+  (b) g(1) = 2 - 3 + 1 = 0, so (0 - 15)/(1 - (-2)) = -15/3 = -5. The average rate of change only
+      compares the two endpoints, even though g is not decreasing on that whole interval.
+
+Problem 3: corners at (-4,1), (-2,-3), (1,3), (3,-1), (4,1).
+  (a) f(-2) = -3 and f(3) = -1.
+  (b) x = -4, 0, 2, 4. Two are corners and two are mid-segment crossings.
+  (c) (3 - (-3))/(1 - (-2)) = 6/3 = 2, which matches the slope of that segment.
+
+Problem 4:
+  (a) Twenty minutes after she started hiking, the hiker was at an elevation of 940 feet above sea level.
+  (b) (940 - 600)/20 = 17 feet per minute.
+  (c) (1420 - 940)/60 = 8 feet per minute. Her elevation increased faster during the first twenty
+      minutes, 17 feet per minute on average compared with 8.
+-->
+</worksheet>

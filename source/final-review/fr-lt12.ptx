@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="fr-lt12">
+<title>LT12: Polynomials</title>
+<introduction>
+<p>On the final, this learning target is one question. From a factored formula, you find the zeros, the degree, the leading coefficient, and the end behavior. From a graph, you find the zeros, decide whether the degree is even or odd and whether the leading coefficient is positive or negative, and describe the end behavior.</p>
+<p>A factor <m>(x - r)</m> gives a zero at <m>x = r</m>, so <m>(x + 4)</m> gives <m>x = -4</m>. With no repeated factors, the degree is the number of linear factors. Even degree: both ends go the same way (up if the leading coefficient is positive, down if it is negative). Odd degree: the ends go opposite ways (down on the left and up on the right if the leading coefficient is positive, the reverse if it is negative).</p>
+</introduction>
+
+<page>
+<!-- LT12: zeros, degree, leading coefficient, end behavior from factored form -->
+<exercise xml:id="fr-lt12-formulas">
+<introduction>
+<p>For each polynomial, find all zeros, the degree, and the leading coefficient. Then describe the end behavior.</p>
+</introduction>
+
+<task workspace="1.25in">
+<statement>
+<p><m>f(x) = 3(x + 5)(x + 1)(x - 2)(x - 4)</m></p>
+</statement>
+<answer>
+<p>Zeros: <m>x = -5, -1, 2, 4</m>. Degree <m>4</m>, leading coefficient <m>3</m>.</p>
+<p>Even degree, positive leading coefficient: as <m>x \to -\infty</m>, <m>f(x) \to \infty</m>, and as <m>x \to \infty</m>, <m>f(x) \to \infty</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>g(x) = -(x + 3)(x + 1)(x - 2)(x - 6)</m></p>
+</statement>
+<answer>
+<p>Zeros: <m>x = -3, -1, 2, 6</m> (watch the signs: <m>(x + 3)</m> gives <m>-3</m>). Degree <m>4</m>, leading coefficient <m>-1</m>.</p>
+<p>Even degree, negative leading coefficient: as <m>x \to -\infty</m>, <m>g(x) \to -\infty</m>, and as <m>x \to \infty</m>, <m>g(x) \to -\infty</m>. The leading coefficient is <m>-1</m> because of the negative sign in front.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>h(x) = 4x(x + 6)(x - 3)</m></p>
+</statement>
+<answer>
+<p>Zeros: <m>x = 0, -6, 3</m> (the factor <m>x</m> gives the zero <m>x = 0</m>). Degree <m>3</m>, leading coefficient <m>4</m>.</p>
+<p>Odd degree, positive leading coefficient: as <m>x \to -\infty</m>, <m>h(x) \to -\infty</m>, and as <m>x \to \infty</m>, <m>h(x) \to \infty</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>k(x) = -\frac{1}{2}(x + 7)(x - 1)(x - 5)</m></p>
+</statement>
+<answer>
+<p>Zeros: <m>x = -7, 1, 5</m>. Degree <m>3</m>, leading coefficient <m>-\frac{1}{2}</m>.</p>
+<p>Odd degree, negative leading coefficient: as <m>x \to -\infty</m>, <m>k(x) \to \infty</m>, and as <m>x \to \infty</m>, <m>k(x) \to -\infty</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT12: degree and leading coefficient from standard form -->
+<exercise xml:id="fr-lt12-standard">
+<introduction>
+<p>For each polynomial, find the degree and the leading coefficient, then describe the end behavior. The terms are not always written in order.</p>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p><m>m(x) = 6 + 5x^2 - 2x^3</m></p>
+</statement>
+<answer>
+<p>Degree <m>3</m>, leading coefficient <m>-2</m>. As <m>x \to -\infty</m>, <m>m(x) \to \infty</m>; as <m>x \to \infty</m>, <m>m(x) \to -\infty</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p><m>n(x) = 7 + 3x^4 - x^6</m></p>
+</statement>
+<answer>
+<p>Degree <m>6</m>, leading coefficient <m>-1</m>. Both ends go down: <m>n(x) \to -\infty</m> on each side.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p><m>r(x) = 0.5x^5 - 4x^2 + 1</m></p>
+</statement>
+<answer>
+<p>Degree <m>5</m>, leading coefficient <m>0.5</m>. As <m>x \to -\infty</m>, <m>r(x) \to -\infty</m>; as <m>x \to \infty</m>, <m>r(x) \to \infty</m>.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT12: graph, negative cubic -->
+<exercise xml:id="fr-lt12-graph-1">
+<introduction>
+<p>The graph of a polynomial <m>y = Q(x)</m> is shown below. The arrows show that the graph keeps going in the same direction.</p>
+<image width="60%">
+<shortdescription>A polynomial graph that comes down from the upper left and goes off to the lower right.</shortdescription>
+<description><p>The graph comes down from the upper left, crosses the x-axis at x = -3, dips to a low point, rises through the origin to a high point, and crosses again at x = 4 before falling to the lower right.</p></description>
+<prefigure xmlns="https://prefigure.org" label="fr-lt12-poly-1">
+<diagram dimensions="(390,370)" margins="(30,25,30,25)">
+<definition>q(x) = -0.25*(x + 3)*x*(x - 4)</definition>
+<coordinates bbox="(-5,-8,6,8)">
+<grid spacings="((-5,1,6),(-8,2,8))" stroke="#999"/>
+<axes xlabel="x" ylabel="y" hlabels="(-4,1,5)" vlabels="(-6,2,6)" arrows="1" clear-background="yes"/>
+<graph function="q" domain="(-3.907,4.758)" stroke="#0072CE" thickness="3" arrows="2"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+
+<task workspace="0.6in">
+<statement>
+<p>Find all zeros of <m>Q</m>.</p>
+</statement>
+<answer>
+<p><m>x = -3</m>, <m>x = 0</m>, and <m>x = 4</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Is the degree of <m>Q</m> even or odd? Is its leading coefficient positive or negative?</p>
+</statement>
+<answer>
+<p>Odd degree, because the two ends go in opposite directions. Negative leading coefficient, because the graph goes up on the left and down on the right.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Describe the end behavior of <m>Q</m>.</p>
+</statement>
+<answer>
+<p>As <m>x \to -\infty</m>, <m>Q(x) \to \infty</m>; as <m>x \to \infty</m>, <m>Q(x) \to -\infty</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT12: graph, positive quartic -->
+<exercise xml:id="fr-lt12-graph-2">
+<introduction>
+<p>The graph of a polynomial <m>y = Q(x)</m> is shown below. The arrows show that the graph keeps going in the same direction.</p>
+<image width="60%">
+<shortdescription>A W-shaped polynomial graph with both ends going up.</shortdescription>
+<description><p>The graph comes down from the upper left, crosses the x-axis at x = -4, dips, rises through x = -2 to a high point, falls through x = 1, dips again, and rises through x = 3 to the upper right.</p></description>
+<prefigure xmlns="https://prefigure.org" label="fr-lt12-poly-2">
+<diagram dimensions="(390,336)" margins="(30,25,30,25)">
+<definition>q(x) = 0.1*(x + 4)*(x + 2)*(x - 1)*(x - 3)</definition>
+<coordinates bbox="(-6,-4,5,7)">
+<grid spacings="((-6,1,5),(-4,1,7))" stroke="#999"/>
+<axes xlabel="x" ylabel="y" hlabels="(-5,1,4)" vlabels="(-3,1,6)" arrows="1" clear-background="yes"/>
+<graph function="q" domain="(-4.558,3.558)" stroke="#0072CE" thickness="3" arrows="2"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+
+<task workspace="0.6in">
+<statement>
+<p>Find all zeros of <m>Q</m>.</p>
+</statement>
+<answer>
+<p><m>x = -4</m>, <m>x = -2</m>, <m>x = 1</m>, and <m>x = 3</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Is the degree of <m>Q</m> even or odd? Is its leading coefficient positive or negative?</p>
+</statement>
+<answer>
+<p>Even degree, because both ends go the same direction. Positive leading coefficient, because both ends go up.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Describe the end behavior of <m>Q</m>.</p>
+</statement>
+<answer>
+<p>As <m>x \to -\infty</m>, <m>Q(x) \to \infty</m>; as <m>x \to \infty</m>, <m>Q(x) \to \infty</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT12: graph, positive cubic -->
+<exercise xml:id="fr-lt12-graph-3">
+<introduction>
+<p>The graph of a polynomial <m>y = Q(x)</m> is shown below. The arrows show that the graph keeps going in the same direction.</p>
+<image width="60%">
+<shortdescription>A polynomial graph that comes up from the lower left and goes off to the upper right.</shortdescription>
+<description><p>The graph rises from the lower left, crosses the x-axis at x = -5, reaches a high point, falls through x = -1 to a low point, and rises through x = 3 to the upper right.</p></description>
+<prefigure xmlns="https://prefigure.org" label="fr-lt12-poly-3">
+<diagram dimensions="(420,370)" margins="(30,25,30,25)">
+<definition>q(x) = 0.2*(x + 5)*(x + 1)*(x - 3)</definition>
+<coordinates bbox="(-7,-8,5,8)">
+<grid spacings="((-7,1,5),(-8,2,8))" stroke="#999"/>
+<axes xlabel="x" ylabel="y" hlabels="(-6,1,4)" vlabels="(-6,2,6)" arrows="1" clear-background="yes"/>
+<graph function="q" domain="(-5.823,3.823)" stroke="#0072CE" thickness="3" arrows="2"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+
+<task workspace="0.6in">
+<statement>
+<p>Find all zeros of <m>Q</m>.</p>
+</statement>
+<answer>
+<p><m>x = -5</m>, <m>x = -1</m>, and <m>x = 3</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Is the degree of <m>Q</m> even or odd? Is its leading coefficient positive or negative?</p>
+</statement>
+<answer>
+<p>Odd degree, because the ends go in opposite directions. Positive leading coefficient, because the graph goes down on the left and up on the right.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Describe the end behavior of <m>Q</m>.</p>
+</statement>
+<answer>
+<p>As <m>x \to -\infty</m>, <m>Q(x) \to -\infty</m>; as <m>x \to \infty</m>, <m>Q(x) \to \infty</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT12: graph, negative quartic -->
+<exercise xml:id="fr-lt12-graph-4">
+<introduction>
+<p>The graph of a polynomial <m>y = Q(x)</m> is shown below. The arrows show that the graph keeps going in the same direction.</p>
+<image width="60%">
+<shortdescription>An M-shaped polynomial graph with both ends going down.</shortdescription>
+<description><p>The graph rises from the lower left, crosses the x-axis at x = -3, reaches a high point, falls through the origin, dips below the axis, rises through x = 2 to a second high point, and falls through x = 5 to the lower right.</p></description>
+<prefigure xmlns="https://prefigure.org" label="fr-lt12-poly-4">
+<diagram dimensions="(420,330)" margins="(30,25,30,25)">
+<definition>q(x) = -0.1*(x + 3)*x*(x - 2)*(x - 5)</definition>
+<coordinates bbox="(-5,-7,7,7)">
+<grid spacings="((-5,1,7),(-7,2,7))" stroke="#999"/>
+<axes xlabel="x" ylabel="y" hlabels="(-4,1,6)" vlabels="(-5,2,5)" arrows="1" clear-background="yes"/>
+<graph function="q" domain="(-3.391,5.391)" stroke="#0072CE" thickness="3" arrows="2"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+
+<task workspace="0.6in">
+<statement>
+<p>Find all zeros of <m>Q</m>.</p>
+</statement>
+<answer>
+<p><m>x = -3</m>, <m>x = 0</m>, <m>x = 2</m>, and <m>x = 5</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Is the degree of <m>Q</m> even or odd? Is its leading coefficient positive or negative?</p>
+</statement>
+<answer>
+<p>Even degree, because both ends go the same direction. Negative leading coefficient, because both ends go down.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Describe the end behavior of <m>Q</m>.</p>
+</statement>
+<answer>
+<p>As <m>x \to -\infty</m>, <m>Q(x) \to -\infty</m>; as <m>x \to \infty</m>, <m>Q(x) \to -\infty</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+</worksheet>
