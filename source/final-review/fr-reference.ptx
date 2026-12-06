@@ -43,7 +43,7 @@
 <p><ul>
 <li><p>A function has an inverse when it is one-to-one: no two different inputs share an output.</p></li>
 <li><p><m>f^{-1}(b) = a</m> means <m>f(a) = b</m>. In a table, find <m>b</m> in the output row.</p></li>
-<li><p>For a formula: write <m>x</m> where <m>f(x)</m> was and <m>y</m> for the input, then solve for <m>y</m>.</p></li>
+<li><p>For a formula: write <m>y = f(x)</m>, switch <m>x</m> and <m>y</m>, then solve for <m>y</m>. The result is <m>f^{-1}(x)</m>.</p></li>
 </ul></p>
 </paragraphs>
 
@@ -68,8 +68,8 @@
 <title>LT8: Exponential Functions</title>
 <p><ul>
 <li><p><m>f(x) = a \cdot b^x</m>, with initial value <m>a</m> (the output when <m>x = 0</m>) and growth factor <m>b</m>.</p></li>
-<li><p>Growth by <m>r\%</m>: <m>b = 1 + r</m>. Decay by <m>r\%</m>: <m>b = 1 - r</m> (<m>r</m> as a decimal).</p></li>
-<li><p>Two points: plug both in, then divide one equation by the other to cancel <m>a</m>.</p></li>
+<li><p>Write the percent as a decimal <m>r</m>. Growth: <m>b = 1 + r</m>. Decay: <m>b = 1 - r</m>.</p></li>
+<li><p>Two points: plug both in, divide one equation by the other to cancel <m>a</m> and solve for <m>b</m>, then substitute back to find <m>a</m>.</p></li>
 <li><p>If <m>b^n = c</m>, then <m>b = \sqrt[n]{c}</m>.</p></li>
 </ul></p>
 </paragraphs>
@@ -101,7 +101,7 @@
 <li><p><m>\sin(\theta) = \dfrac{\text{opp}}{\text{hyp}}</m>, <m>\cos(\theta) = \dfrac{\text{adj}}{\text{hyp}}</m>, <m>\tan(\theta) = \dfrac{\text{opp}}{\text{adj}}</m>.</p></li>
 <li><p><m>\csc(\theta) = \dfrac{1}{\sin(\theta)}</m>, <m>\sec(\theta) = \dfrac{1}{\cos(\theta)}</m>, <m>\cot(\theta) = \dfrac{1}{\tan(\theta)}</m>.</p></li>
 <li><p><m>a^2 + b^2 = c^2</m>, where <m>c</m> is the hypotenuse. The two acute angles add to <m>90^\circ</m>.</p></li>
-<li><p>Find an angle from two sides with an inverse, like <m>\sin^{-1}</m>. Use degree mode.</p></li>
+<li><p>Find an angle from two sides with an inverse, like <m>\sin^{-1}</m>. (<m>\sin^{-1}</m> is not <m>\frac{1}{\sin}</m>; that is <m>\csc</m>.) Use degree mode.</p></li>
 </ul></p>
 </paragraphs>
 
