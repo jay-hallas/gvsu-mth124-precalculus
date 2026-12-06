@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="fr-lt8">
+<title>LT8: Exponential Functions</title>
+<introduction>
+<p>On the final, this learning target is one question. You find an exponential formula through two points, then work a percent growth or decay problem: explain where the factor <m>b</m> comes from, write the formula, and use it.</p>
+<p><m>f(x) = a \cdot b^x</m>, with initial value <m>a</m> and growth factor <m>b</m>. Growth by <m>r\%</m>: <m>b = 1 + r</m>. Decay by <m>r\%</m>: <m>b = 1 - r</m> (with <m>r</m> as a decimal). With two points, plug both in, then divide one equation by the other to cancel <m>a</m>.</p>
+</introduction>
+
+<page>
+<!-- LT8: two points, no starting value (cube) -->
+<exercise xml:id="fr-lt8-points-1">
+<introduction>
+<p>Find a formula for the exponential function <m>f(x) = a \cdot b^x</m> whose graph passes through the points <m>(1, 18)</m> and <m>(4, 486)</m>.</p>
+</introduction>
+
+<task workspace="0.6in">
+<statement>
+<p>Substitute each point into <m>f(x) = a \cdot b^x</m> to write two equations.</p>
+</statement>
+<answer>
+<p><m>18 = ab</m> and <m>486 = ab^4</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>Use your two equations to find <m>b</m>. Show the division you use to cancel <m>a</m>.</p>
+</statement>
+<answer>
+<p><md>
+<mrow>\frac{ab^4}{ab} \amp= \frac{486}{18}</mrow>
+<mrow>b^3 \amp= 27</mrow>
+<mrow>b \amp= 3</mrow>
+</md></p>
+<p>Watch for <m>b = 27</m>; take the cube root.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find <m>a</m> and write a formula for <m>f(x)</m>. Check that it gives <m>f(4) = 486</m>.</p>
+</statement>
+<answer>
+<p><m>18 = a(3)</m>, so <m>a = 6</m> and <m>f(x) = 6 \cdot 3^x</m>. Check: <m>6 \cdot 81 = 486</m>. Watch for <m>a = 18</m>; the point <m>(1, 18)</m> is not the vertical intercept.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT8: more pairs of points (square root, decay, starting value) -->
+<exercise xml:id="fr-lt8-points-2">
+<introduction>
+<p>Find a formula <m>f(x) = a \cdot b^x</m> for the exponential function through each pair of points.</p>
+</introduction>
+
+<task workspace="1.25in">
+<statement>
+<p><m>(2, 80)</m> and <m>(4, 1280)</m></p>
+</statement>
+<answer>
+<p><m>\dfrac{ab^4}{ab^2} = \dfrac{1280}{80}</m>, so <m>b^2 = 16</m> and <m>b = 4</m>. Then <m>80 = a(16)</m>, so <m>a = 5</m> and <m>f(x) = 5 \cdot 4^x</m>. Check: <m>5 \cdot 256 = 1280</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>(1, 240)</m> and <m>(3, 60)</m></p>
+</statement>
+<answer>
+<p><m>\dfrac{ab^3}{ab} = \dfrac{60}{240}</m>, so <m>b^2 = \frac{1}{4}</m> and <m>b = \frac{1}{2}</m>. Then <m>240 = a\left(\frac{1}{2}\right)</m>, so <m>a = 480</m> and <m>f(x) = 480\left(\frac{1}{2}\right)^x</m>. This is decay, since <m>b</m> is less than 1.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>(0, 2500)</m> and <m>(2, 1600)</m>. By what percent does the output change each time <m>x</m> goes up by 1?</p>
+</statement>
+<answer>
+<p>The point <m>(0, 2500)</m> gives <m>a = 2500</m> right away. Then <m>1600 = 2500b^2</m>, so <m>b^2 = 0.64</m> and <m>b = 0.8</m>. <m>f(x) = 2500(0.8)^x</m>. Since <m>b = 1 - 0.2</m>, the output decreases by 20% each time <m>x</m> goes up by 1.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT8: is the table exponential? -->
+<exercise xml:id="fr-lt8-tables">
+<introduction>
+<p>For each table, decide whether it could come from an exponential function. Show the ratios you compute. If the table is exponential, write a formula <m>f(x) = a \cdot b^x</m>. If it is not, explain how you know.</p>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<tabular halign="center">
+<col right="major"/>
+<col/>
+<col/>
+<col/>
+<col/>
+<row bottom="minor">
+<cell><m>x</m></cell>
+<cell><m>0</m></cell>
+<cell><m>1</m></cell>
+<cell><m>2</m></cell>
+<cell><m>3</m></cell>
+</row>
+<row>
+<cell><m>y</m></cell>
+<cell><m>5</m></cell>
+<cell><m>15</m></cell>
+<cell><m>45</m></cell>
+<cell><m>135</m></cell>
+</row>
+</tabular>
+</statement>
+<answer>
+<p><m>\frac{15}{5} = \frac{45}{15} = \frac{135}{45} = 3</m>. The ratio is constant, so the table is exponential: <m>f(x) = 5 \cdot 3^x</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<tabular halign="center">
+<col right="major"/>
+<col/>
+<col/>
+<col/>
+<col/>
+<row bottom="minor">
+<cell><m>x</m></cell>
+<cell><m>0</m></cell>
+<cell><m>1</m></cell>
+<cell><m>2</m></cell>
+<cell><m>3</m></cell>
+</row>
+<row>
+<cell><m>y</m></cell>
+<cell><m>64</m></cell>
+<cell><m>48</m></cell>
+<cell><m>36</m></cell>
+<cell><m>30</m></cell>
+</row>
+</tabular>
+</statement>
+<answer>
+<p><m>\frac{48}{64} = 0.75</m> and <m>\frac{36}{48} = 0.75</m>, but <m>\frac{30}{36} \approx 0.83</m>. The ratios are not all the same, so the table is not exponential. Check every ratio, not just the first two.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<tabular halign="center">
+<col right="major"/>
+<col/>
+<col/>
+<col/>
+<col/>
+<row bottom="minor">
+<cell><m>x</m></cell>
+<cell><m>0</m></cell>
+<cell><m>1</m></cell>
+<cell><m>2</m></cell>
+<cell><m>3</m></cell>
+</row>
+<row>
+<cell><m>y</m></cell>
+<cell><m>10</m></cell>
+<cell><m>20</m></cell>
+<cell><m>30</m></cell>
+<cell><m>40</m></cell>
+</row>
+</tabular>
+</statement>
+<answer>
+<p>The ratios are <m>2</m>, <m>1.5</m>, and <m>\frac{4}{3}</m>, so it is not exponential. The outputs go up by the same amount, 10, each time, so this table is linear.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT8: percent growth (town population) -->
+<exercise xml:id="fr-lt8-growth">
+<introduction>
+<p>A town has a population of 12,500 people, and its population grows by 3% each year. Let <m>N(x)</m> be the population of the town <m>x</m> years from now.</p>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>What is the growth factor <m>b</m>? Explain in a complete sentence where it comes from.</p>
+</statement>
+<answer>
+<p><m>b = 1 + 0.03 = 1.03</m>. Each year the town keeps all of its people and adds another 3%, so the population is multiplied by 1.03.</p>
+</answer>
+</task>
+
+<task workspace="0.6in">
+<statement>
+<p>Write a formula for <m>N(x)</m>.</p>
+</statement>
+<answer>
+<p><m>N(x) = 12500(1.03)^x</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Find the population 6 years from now, rounded to the nearest person.</p>
+</statement>
+<answer>
+<p><m>N(6) = 12500(1.03)^6 \approx 14925.65</m>, so about 14,926 people. Watch for <m>b = 0.03</m>, <m>b = 1.3</m>, and <m>12500(1 + 0.03 \cdot 6)</m>, which treats the growth as linear.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT8: percent decay (used car) -->
+<exercise xml:id="fr-lt8-decay">
+<introduction>
+<p>A used car is bought for $15,000, and it loses 11% of its value each year. Let <m>V(x)</m> be the value of the car, in dollars, <m>x</m> years after it is bought.</p>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>What is the decay factor <m>b</m>? Explain in a complete sentence where it comes from.</p>
+</statement>
+<answer>
+<p><m>b = 1 - 0.11 = 0.89</m>. Each year the car loses 11% of its value, so it keeps 89% of the value it had the year before.</p>
+</answer>
+</task>
+
+<task workspace="0.6in">
+<statement>
+<p>Write a formula for <m>V(x)</m>.</p>
+</statement>
+<answer>
+<p><m>V(x) = 15000(0.89)^x</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Find the value of the car 4 years after it is bought.</p>
+</statement>
+<answer>
+<p><m>V(4) = 15000(0.89)^4 \approx 9411.34</m>, so about $9,411.34. Watch for <m>b = 0.11</m> and <m>b = 1.11</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT8: doubling over a non-unit interval -->
+<exercise xml:id="fr-lt8-doubling">
+<introduction>
+<p>An investment of $4,000 doubles in value every 9 years. Let <m>A(x)</m> be the value of the investment, in dollars, <m>x</m> years after it is made.</p>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>Write a formula for <m>A(x)</m>. Explain why the exponent is not just <m>x</m>.</p>
+</statement>
+<answer>
+<p><m>A(x) = 4000 \cdot 2^{x/9}</m>. The value doubles once every 9 years, so after <m>x</m> years it has doubled <m>\frac{x}{9}</m> times.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>What is the investment worth 18 years after it is made?</p>
+</statement>
+<answer>
+<p>18 years is two doublings: <m>A(18) = 4000 \cdot 2^2 = 16000</m> dollars.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>What is the investment worth 12 years after it is made? Round to the nearest cent.</p>
+</statement>
+<answer>
+<p><m>A(12) = 4000 \cdot 2^{12/9} \approx 10079.37</m> dollars. This is between one doubling ($8,000 at 9 years) and two doublings ($16,000 at 18 years), which makes sense.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+</worksheet>

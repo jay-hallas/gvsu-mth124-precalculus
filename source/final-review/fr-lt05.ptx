@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="fr-lt5">
+<title>LT5: Inverses</title>
+<introduction>
+<p>On the final, this learning target is one question. You decide which of two functions in a table has an inverse and explain how you know, evaluate that inverse at two outputs, and find a formula for the inverse of a linear function.</p>
+<p>A function has an inverse when no two different inputs share an output. <m>f^{-1}(b) = a</m> means <m>f(a) = b</m>, so to find <m>f^{-1}(b)</m> in a table, look for <m>b</m> in the output row.</p>
+</introduction>
+
+<page>
+<!-- LT5: which function has an inverse; evaluate it -->
+<exercise xml:id="fr-lt5-table-1">
+<introduction>
+<p>The table gives some values of <m>p</m> and <m>q</m>.</p>
+<tabular halign="center">
+<col right="major"/>
+<col/>
+<col/>
+<col/>
+<col/>
+<col/>
+<col/>
+<row bottom="minor">
+<cell><m>x</m></cell>
+<cell><m>-2</m></cell>
+<cell><m>-1</m></cell>
+<cell><m>0</m></cell>
+<cell><m>1</m></cell>
+<cell><m>2</m></cell>
+<cell><m>3</m></cell>
+</row>
+<row>
+<cell><m>p(x)</m></cell>
+<cell><m>1</m></cell>
+<cell><m>-2</m></cell>
+<cell><m>3</m></cell>
+<cell><m>0</m></cell>
+<cell><m>4</m></cell>
+<cell><m>2</m></cell>
+</row>
+<row>
+<cell><m>q(x)</m></cell>
+<cell><m>2</m></cell>
+<cell><m>0</m></cell>
+<cell><m>-1</m></cell>
+<cell><m>2</m></cell>
+<cell><m>3</m></cell>
+<cell><m>-2</m></cell>
+</row>
+</tabular>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>Which of <m>p</m> or <m>q</m> has an inverse? Explain how you know.</p>
+</statement>
+<answer>
+<p><m>p</m> has an inverse, because every input has a different output. <m>q</m> does not, since <m>q(-2) = 2</m> and <m>q(1) = 2</m>; two different inputs give the same output.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find <m>p^{-1}(0)</m> and <m>p^{-1}(4)</m>.</p>
+</statement>
+<answer>
+<p>Since <m>p(1) = 0</m>, <m>p^{-1}(0) = 1</m>. Since <m>p(2) = 4</m>, <m>p^{-1}(4) = 2</m>.</p>
+<p>Watch for reading <m>p^{-1}(0)</m> from the <m>x = 0</m> column, which gives <m>3</m>. The <m>0</m> has to be found in the output row.</p>
+</answer>
+</task>
+
+<task workspace="0.6in">
+<statement>
+<p>Solve <m>p(x) = -2</m>.</p>
+</statement>
+<answer>
+<p><m>x = -1</m>. This is the same as finding <m>p^{-1}(-2)</m>.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT5: three tables, decide which have inverses -->
+<exercise xml:id="fr-lt5-three-tables">
+<introduction>
+<p>Each table defines a function. Decide whether the function has an inverse, and justify your answer.</p>
+</introduction>
+
+<task workspace="0.6in">
+<statement>
+<tabular halign="center">
+<col right="major"/>
+<col/>
+<col/>
+<col/>
+<col/>
+<col/>
+<row bottom="minor">
+<cell><m>x</m></cell>
+<cell><m>1</m></cell>
+<cell><m>2</m></cell>
+<cell><m>3</m></cell>
+<cell><m>4</m></cell>
+<cell><m>5</m></cell>
+</row>
+<row>
+<cell><m>f(x)</m></cell>
+<cell><m>6</m></cell>
+<cell><m>3</m></cell>
+<cell><m>9</m></cell>
+<cell><m>5</m></cell>
+<cell><m>2</m></cell>
+</row>
+</tabular>
+</statement>
+<answer>
+<p>Yes. The outputs <m>6, 3, 9, 5, 2</m> are all different, so no two inputs share an output.</p>
+</answer>
+</task>
+
+<task workspace="0.6in">
+<statement>
+<tabular halign="center">
+<col right="major"/>
+<col/>
+<col/>
+<col/>
+<col/>
+<col/>
+<row bottom="minor">
+<cell><m>x</m></cell>
+<cell><m>0</m></cell>
+<cell><m>1</m></cell>
+<cell><m>2</m></cell>
+<cell><m>3</m></cell>
+<cell><m>4</m></cell>
+</row>
+<row>
+<cell><m>g(x)</m></cell>
+<cell><m>5</m></cell>
+<cell><m>1</m></cell>
+<cell><m>5</m></cell>
+<cell><m>3</m></cell>
+<cell><m>8</m></cell>
+</row>
+</tabular>
+</statement>
+<answer>
+<p>No. <m>g(0) = 5</m> and <m>g(2) = 5</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.6in">
+<statement>
+<tabular halign="center">
+<col right="major"/>
+<col/>
+<col/>
+<col/>
+<col/>
+<col/>
+<row bottom="minor">
+<cell><m>x</m></cell>
+<cell><m>-2</m></cell>
+<cell><m>-1</m></cell>
+<cell><m>0</m></cell>
+<cell><m>1</m></cell>
+<cell><m>2</m></cell>
+</row>
+<row>
+<cell><m>h(x)</m></cell>
+<cell><m>7</m></cell>
+<cell><m>2</m></cell>
+<cell><m>-1</m></cell>
+<cell><m>2</m></cell>
+<cell><m>7</m></cell>
+</row>
+</tabular>
+</statement>
+<answer>
+<p>No. For example, <m>h(-1) = 2</m> and <m>h(1) = 2</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>For the function above that has an inverse, find <m>f^{-1}(9)</m>, <m>f^{-1}(5)</m>, and <m>f^{-1}(2)</m>.</p>
+</statement>
+<answer>
+<p><m>f^{-1}(9) = 3</m>, <m>f^{-1}(5) = 4</m>, and <m>f^{-1}(2) = 5</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT5: functions and inverses from four graphs -->
+<exercise xml:id="fr-lt5-graphs">
+<introduction>
+<p>Use the four graphs below.</p>
+<sbsgroup widths="45% 45%">
+<sidebyside>
+<image>
+<shortdescription>Graph (a): an S-shaped curve that always rises.</shortdescription>
+<description><p>The curve y = x cubed divided by 4. It rises from the lower left, flattens as it passes through the origin, and keeps rising to the upper right.</p></description>
+<prefigure xmlns="https://prefigure.org" label="fr-lt5-graph-a">
+<diagram dimensions="(268,258)" margins="(30,25,30,25)">
+<definition>a(x) = x^3/4</definition>
+<coordinates bbox="(-4,-4,4,4)">
+<grid spacings="((-4,1,4),(-4,1,4))" stroke="#999"/>
+<axes xlabel="x" ylabel="y" hlabels="(-2,2,2)" vlabels="(-2,2,2)" arrows="1" clear-background="yes"/>
+<graph function="a" domain="(-2.5,2.5)" stroke="#0072CE" thickness="3" arrows="2"/>
+<label anchor="(-3.3,3.3)">(a)</label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+<image>
+<shortdescription>Graph (b): a parabola that opens down.</shortdescription>
+<description><p>A downward opening parabola with its highest point at (0, 3). It passes through (-2, 1) and (2, 1).</p></description>
+<prefigure xmlns="https://prefigure.org" label="fr-lt5-graph-b">
+<diagram dimensions="(268,258)" margins="(30,25,30,25)">
+<definition>b(x) = 3 - x^2/2</definition>
+<coordinates bbox="(-4,-4,4,4)">
+<grid spacings="((-4,1,4),(-4,1,4))" stroke="#999"/>
+<axes xlabel="x" ylabel="y" hlabels="(-2,2,2)" vlabels="(-2,2,2)" arrows="1" clear-background="yes"/>
+<graph function="b" domain="(-3.5,3.5)" stroke="#0072CE" thickness="3" arrows="2"/>
+<label anchor="(-3.3,3.3)">(b)</label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</sidebyside>
+<sidebyside>
+<image>
+<shortdescription>Graph (c): a parabola that opens to the left.</shortdescription>
+<description><p>A parabola opening to the left with its vertex at (2, 0). It passes through (1, 1) and (1, -1).</p></description>
+<prefigure xmlns="https://prefigure.org" label="fr-lt5-graph-c">
+<diagram dimensions="(268,258)" margins="(30,25,30,25)">
+<definition>k(t) = (2 - t^2, t)</definition>
+<coordinates bbox="(-4,-4,4,4)">
+<grid spacings="((-4,1,4),(-4,1,4))" stroke="#999"/>
+<axes xlabel="x" ylabel="y" hlabels="(-2,2,2)" vlabels="(-2,2,2)" arrows="1" clear-background="yes"/>
+<parametric-curve function="k" domain="(-2.4,2.4)" stroke="#0072CE" thickness="3" arrows="2"/>
+<label anchor="(-3.3,3.3)">(c)</label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+<image>
+<shortdescription>Graph (d): a curve that starts at a dot and falls to the right.</shortdescription>
+<description><p>The curve starts at a filled dot at (-3, 2) and falls to the right, quickly at first and then more slowly, passing through (1, 0).</p></description>
+<prefigure xmlns="https://prefigure.org" label="fr-lt5-graph-d">
+<diagram dimensions="(268,258)" margins="(30,25,30,25)">
+<definition>d(x) = 2 - sqrt(x + 3)</definition>
+<coordinates bbox="(-4,-4,4,4)">
+<grid spacings="((-4,1,4),(-4,1,4))" stroke="#999"/>
+<axes xlabel="x" ylabel="y" hlabels="(-2,2,2)" vlabels="(-2,2,2)" arrows="1" clear-background="yes"/>
+<graph function="d" domain="(-3,4)" stroke="#0072CE" thickness="3" arrows="1"/>
+<point p="(-3,2)" fill="#0072CE" stroke="#0072CE" size="4"/>
+<label anchor="(-3.3,3.3)">(d)</label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</sidebyside>
+</sbsgroup>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>Which graphs are <em>not</em> functions? Explain how you know.</p>
+</statement>
+<answer>
+<p>Graph (c) is not a function. It fails the vertical line test; the line <m>x = 1</m> crosses it at <m>y = 1</m> and at <m>y = -1</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Which graphs are functions that have an inverse? Explain how you know.</p>
+</statement>
+<answer>
+<p>Graphs (a) and (d). Each passes the vertical line test, so each is a function, and every horizontal line crosses each of them at most once, so each passes the horizontal line test.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Which graphs are functions that do <em>not</em> have an inverse? Explain how you know.</p>
+</statement>
+<answer>
+<p>Graph (b). It is a function, but the horizontal line <m>y = 1</m> crosses it at <m>x = -2</m> and at <m>x = 2</m>, so it fails the horizontal line test.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT5: inverse formulas for linear functions -->
+<exercise xml:id="fr-lt5-formulas">
+<introduction>
+<p>Find a formula for the inverse of each linear function. Then check your formula with one input.</p>
+</introduction>
+
+<task workspace="1.5in">
+<statement>
+<p><m>f(x) = 3x + 12</m></p>
+</statement>
+<answer>
+<p>Write <m>x</m> where <m>f(x)</m> was and <m>y</m> for the input, then solve for <m>y</m>.<md>
+<mrow>x \amp= 3y + 12</mrow>
+<mrow>x - 12 \amp= 3y</mrow>
+<mrow>y \amp= \frac{x - 12}{3} = \frac{1}{3}x - 4</mrow>
+</md></p>
+<p>So <m>f^{-1}(x) = \frac{1}{3}x - 4</m>. Check: <m>f(1) = 15</m> and <m>f^{-1}(15) = 5 - 4 = 1</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p><m>g(x) = 8 - 4x</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>x \amp= 8 - 4y</mrow>
+<mrow>4y \amp= 8 - x</mrow>
+<mrow>y \amp= 2 - \frac{1}{4}x</mrow>
+</md></p>
+<p>So <m>g^{-1}(x) = 2 - \frac{1}{4}x</m>. Check: <m>g(1) = 4</m> and <m>g^{-1}(4) = 2 - 1 = 1</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p><m>h(x) = \frac{3}{4}x - 6</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>x \amp= \frac{3}{4}y - 6</mrow>
+<mrow>x + 6 \amp= \frac{3}{4}y</mrow>
+<mrow>y \amp= \frac{4}{3}(x + 6) = \frac{4}{3}x + 8</mrow>
+</md></p>
+<p>So <m>h^{-1}(x) = \frac{4}{3}x + 8</m>. Check: <m>h(4) = -3</m> and <m>h^{-1}(-3) = -4 + 8 = 4</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p><m>k(x) = 10 - \frac{5}{3}x</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>x \amp= 10 - \frac{5}{3}y</mrow>
+<mrow>\frac{5}{3}y \amp= 10 - x</mrow>
+<mrow>y \amp= \frac{3}{5}(10 - x) = 6 - \frac{3}{5}x</mrow>
+</md></p>
+<p>So <m>k^{-1}(x) = 6 - \frac{3}{5}x</m>. Check: <m>k(3) = 5</m> and <m>k^{-1}(5) = 6 - 3 = 3</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>For <m>f(x) = 3x + 12</m>, what input produces an output of <m>30</m>?</p>
+</statement>
+<answer>
+<p><m>f^{-1}(30) = 10 - 4 = 6</m>. Check: <m>f(6) = 18 + 12 = 30</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT5: a line through two points and its inverse -->
+<exercise xml:id="fr-lt5-line">
+<introduction>
+<p>A linear function <m>f</m> passes through the points <m>(-3, 10)</m> and <m>(6, -2)</m>.</p>
+</introduction>
+
+<task workspace="1.5in">
+<statement>
+<p>Write a formula for <m>f(x)</m> in slope-intercept form.</p>
+</statement>
+<answer>
+<p>The slope is <m>\dfrac{-2 - 10}{6 - (-3)} = \dfrac{-12}{9} = -\dfrac{4}{3}</m>. Using <m>(-3, 10)</m>,<md>
+<mrow>y - 10 \amp= -\frac{4}{3}(x + 3)</mrow>
+<mrow>y \amp= -\frac{4}{3}x - 4 + 10 = -\frac{4}{3}x + 6</mrow>
+</md></p>
+<p>So <m>f(x) = -\frac{4}{3}x + 6</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p>Find a formula for <m>f^{-1}(x)</m>.</p>
+</statement>
+<answer>
+<p><md>
+<mrow>x \amp= -\frac{4}{3}y + 6</mrow>
+<mrow>x - 6 \amp= -\frac{4}{3}y</mrow>
+<mrow>y \amp= -\frac{3}{4}(x - 6) = -\frac{3}{4}x + \frac{9}{2}</mrow>
+</md></p>
+<p>Check: <m>f(6) = -2</m> and <m>f^{-1}(-2) = \frac{3}{2} + \frac{9}{2} = 6</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.6in">
+<statement>
+<p>Without using a formula, find <m>f^{-1}(10)</m>.</p>
+</statement>
+<answer>
+<p><m>f^{-1}(10) = -3</m>, because <m>f(-3) = 10</m> is one of the given points.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT5: an inverse in context (cupcake order) -->
+<exercise xml:id="fr-lt5-context">
+<introduction>
+<p>A bakery charges a $25 order fee plus $3 for each cupcake. The total cost, in dollars, of an order of <m>x</m> cupcakes is <m>C(x) = 3x + 25</m>.</p>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>Find <m>C(40)</m> and explain what it means in a complete sentence.</p>
+</statement>
+<answer>
+<p><m>C(40) = 120 + 25 = 145</m>. An order of 40 cupcakes costs $145.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find a formula for <m>C^{-1}(x)</m>.</p>
+</statement>
+<answer>
+<p><m>x = 3y + 25</m>, so <m>C^{-1}(x) = \dfrac{x - 25}{3}</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>What are the input and the output of <m>C^{-1}</m>? Include units.</p>
+</statement>
+<answer>
+<p>The input is a total cost in dollars, and the output is a number of cupcakes. The inverse undoes <m>C</m>, so it swaps the roles of the input and the output.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Find <m>C^{-1}(100)</m> and explain what it means in a complete sentence.</p>
+</statement>
+<answer>
+<p><m>C^{-1}(100) = \dfrac{75}{3} = 25</m>. An order that costs $100 has 25 cupcakes.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+</worksheet>

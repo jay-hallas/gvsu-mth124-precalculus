@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section xml:id="fr-reference">
+<title>Reference Notes</title>
+<introduction>
+<p>These notes summarize the main facts for each learning target on the final. The final is open note, so these are worth having with you.</p>
+</introduction>
+
+<paragraphs>
+<title>LT1: Function Notation</title>
+<p><ul>
+<li><p><m>f(a)</m> means put <m>a</m> in for <m>x</m>. On a graph, it is the height of the graph at <m>x = a</m>.</p></li>
+<li><p>To solve <m>f(x) = c</m>, find every input with output <m>c</m>. On a graph, look where the height is <m>c</m>; there can be more than one answer.</p></li>
+</ul></p>
+</paragraphs>
+
+<paragraphs>
+<title>LT2: Average Rate of Change</title>
+<p><ul>
+<li><p>On <m>[a, b]</m>: <m>\dfrac{f(b) - f(a)}{b - a}</m>, in output units per input unit.</p></li>
+<li><p>To explain it, give the interval, the average change, and the units.</p></li>
+</ul></p>
+</paragraphs>
+
+<paragraphs>
+<title>LT3: Linear Functions</title>
+<p><ul>
+<li><p>Slope: <m>m = \dfrac{y_2 - y_1}{x_2 - x_1}</m>. Point-slope: <m>y - y_1 = m(x - x_1)</m>. Slope-intercept: <m>y = mx + b</m>.</p></li>
+<li><p>In context, the slope is the rate (output units per input unit), and the vertical intercept is the output when the input is 0.</p></li>
+</ul></p>
+</paragraphs>
+
+<paragraphs>
+<title>LT4: Composition</title>
+<p><ul>
+<li><p><m>(f \circ g)(x) = f(g(x))</m>. Work from the inside out: find <m>g(x)</m> first.</p></li>
+<li><p>With formulas, replace every <m>x</m> in <m>f</m> with <m>g(x)</m> in parentheses, then simplify.</p></li>
+<li><p><m>(x + c)^2 = x^2 + 2cx + c^2</m>, not <m>x^2 + c^2</m>.</p></li>
+</ul></p>
+</paragraphs>
+
+<paragraphs>
+<title>LT5: Inverses</title>
+<p><ul>
+<li><p>A function has an inverse when it is one-to-one: no two different inputs share an output.</p></li>
+<li><p><m>f^{-1}(b) = a</m> means <m>f(a) = b</m>. In a table, find <m>b</m> in the output row.</p></li>
+<li><p>For a formula: write <m>y = f(x)</m>, switch <m>x</m> and <m>y</m>, then solve for <m>y</m>. The result is <m>f^{-1}(x)</m>.</p></li>
+</ul></p>
+</paragraphs>
+
+<paragraphs>
+<title>LT6: Reading a Circular Function Graph</title>
+<p><ul>
+<li><p>Midline <m>y = \dfrac{\max + \min}{2}</m>, amplitude <m>\dfrac{\max - \min}{2}</m>.</p></li>
+<li><p>Period: the horizontal distance from one maximum to the next.</p></li>
+</ul></p>
+</paragraphs>
+
+<paragraphs>
+<title>LT7: Formulas for Circular Functions</title>
+<p><ul>
+<li><p><m>y = A \cdot (\text{base function}) + k</m>, with amplitude <m>A</m> (a positive number), midline <m>y = k</m>, and <m>B = \dfrac{2\pi}{\text{period}}</m>. The maximum is <m>k + A</m> and the minimum is <m>k - A</m>.</p></li>
+<li><p>Base function: start at the maximum, <m>\cos(Bx)</m>. Start at the minimum, <m>-\cos(Bx)</m>. Midline going up, <m>\sin(Bx)</m>. Midline going down, <m>-\sin(Bx)</m>.</p></li>
+<li><p>Use radian mode.</p></li>
+</ul></p>
+</paragraphs>
+
+<paragraphs>
+<title>LT8: Exponential Functions</title>
+<p><ul>
+<li><p><m>f(x) = a \cdot b^x</m>, with initial value <m>a</m> (the output when <m>x = 0</m>) and growth factor <m>b</m>.</p></li>
+<li><p>Write the percent as a decimal <m>r</m>. Growth: <m>b = 1 + r</m>. Decay: <m>b = 1 - r</m>.</p></li>
+<li><p>Two points: plug both in, divide one equation by the other to cancel <m>a</m> and solve for <m>b</m>, then substitute back to find <m>a</m>.</p></li>
+<li><p>If <m>b^n = c</m>, then <m>b = \sqrt[n]{c}</m>.</p></li>
+</ul></p>
+</paragraphs>
+
+<paragraphs>
+<title>LT9: Increasing, Decreasing, and Concavity</title>
+<p><ul>
+<li><p>Read the graph from left to right. Increasing: the graph rises. Decreasing: the graph falls.</p></li>
+<li><p>Write intervals with <m>x</m>-values, from where the graph starts rising (or falling) to where it stops.</p></li>
+<li><p>A turning point is where the graph switches between increasing and decreasing.</p></li>
+<li><p>Concave up: the graph bends upward like a cup, as near a low point. Concave down: it bends downward like a cap, as near a high point.</p></li>
+</ul></p>
+</paragraphs>
+
+<paragraphs>
+<title>LT10: Exponential and Log Equations</title>
+<p><ul>
+<li><p><m>\ln</m> is base <m>e</m> and <m>\log</m> is base 10. <m>\ln(e^x) = x</m> and <m>e^{\ln(x)} = x</m>.</p></li>
+<li><p><m>\ln(x) = c</m> means <m>x = e^c</m>, and <m>\log(x) = c</m> means <m>x = 10^c</m>.</p></li>
+<li><p>Exponent rule: <m>\ln(M^p) = p\ln(M)</m>, so <m>b^x = c</m> gives <m>x = \dfrac{\ln(c)}{\ln(b)}</m>.</p></li>
+<li><p>Get the exponential (or the <m>\ln</m>) alone before undoing it.</p></li>
+<li><p>Heating and cooling: <m>T(x) = ae^{-kx} + c</m>. Here <m>c</m> is the surrounding temperature, and <m>T(0) = a + c</m> is the starting temperature.</p></li>
+</ul></p>
+</paragraphs>
+
+<paragraphs>
+<title>LT11: Right Triangles</title>
+<p><ul>
+<li><p><m>\sin(\theta) = \dfrac{\text{opp}}{\text{hyp}}</m>, <m>\cos(\theta) = \dfrac{\text{adj}}{\text{hyp}}</m>, <m>\tan(\theta) = \dfrac{\text{opp}}{\text{adj}}</m>.</p></li>
+<li><p><m>\csc(\theta) = \dfrac{1}{\sin(\theta)}</m>, <m>\sec(\theta) = \dfrac{1}{\cos(\theta)}</m>, <m>\cot(\theta) = \dfrac{1}{\tan(\theta)}</m>.</p></li>
+<li><p><m>a^2 + b^2 = c^2</m>, where <m>c</m> is the hypotenuse. The two acute angles add to <m>90^\circ</m>.</p></li>
+<li><p>Find an angle from two sides with an inverse, like <m>\sin^{-1}</m>. (<m>\sin^{-1}</m> is not <m>\frac{1}{\sin}</m>; that is <m>\csc</m>.) Use degree mode.</p></li>
+</ul></p>
+</paragraphs>
+
+<paragraphs>
+<title>LT12: Polynomials</title>
+<p><ul>
+<li><p>A factor <m>(x - r)</m> gives a zero at <m>x = r</m>, so <m>(x + 4)</m> gives <m>x = -4</m>. On a graph, zeros are where it meets the <m>x</m>-axis.</p></li>
+<li><p>Degree: the highest power of <m>x</m>. With no repeated factors, count the linear factors.</p></li>
+<li><p>Leading coefficient: the number in front of the highest power when multiplied out.</p></li>
+</ul></p>
+<tabular halign="center">
+<col right="major"/>
+<col right="minor"/>
+<col/>
+<row bottom="major">
+<cell/>
+<cell>Positive leading coefficient</cell>
+<cell>Negative leading coefficient</cell>
+</row>
+<row bottom="minor">
+<cell>Even degree</cell>
+<cell>both ends up</cell>
+<cell>both ends down</cell>
+</row>
+<row>
+<cell>Odd degree</cell>
+<cell>down on the left, up on the right</cell>
+<cell>up on the left, down on the right</cell>
+</row>
+</tabular>
+</paragraphs>
+
+</section>

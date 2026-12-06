@@ -74,6 +74,7 @@
       <!-- Add more xi:include files here to include them in the main course -->
     </chapter>
  <xi:include href="./lt-practice/midterm-practice-fall26.ptx"/>
+    <xi:include href="./final-review/final-review.ptx"/>
     <chapter xml:id="lt-practice">
       <title>Practice Learning Targets</title>
       <xi:include href="./lt-practice/lt1-functions.ptx"/>

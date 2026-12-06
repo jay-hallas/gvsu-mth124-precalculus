@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="fr-lt1">
+<title>LT1: Function Notation</title>
+<introduction>
+<p>On the final, this learning target is one question. You evaluate a formula at an input, read an output from a graph, and solve an equation like <m>g(x) = 0</m> from the graph, giving every solution. The problems here also practice tables and function notation in context.</p>
+</introduction>
+
+<page>
+<!-- LT1: evaluate formulas at negative inputs -->
+<exercise xml:id="fr-lt1-evaluate">
+<introduction>
+<p>Evaluate each function at the given input. Show each step of your simplification.</p>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>Let <m>f(x) = 4x^2 - 3x - 7</m>. Find <m>f(-2)</m>.</p>
+</statement>
+<answer>
+<p><md>
+<mrow>f(-2) \amp= 4(-2)^2 - 3(-2) - 7</mrow>
+<mrow>\amp= 4(4) + 6 - 7</mrow>
+<mrow>\amp= 15</mrow>
+</md></p>
+<p>Square first: <m>(-2)^2 = 4</m>. Also <m>-3(-2) = +6</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Let <m>g(x) = -x^2 + 4x + 2</m>. Find <m>g(-3)</m>.</p>
+</statement>
+<answer>
+<p><md>
+<mrow>g(-3) \amp= -(-3)^2 + 4(-3) + 2</mrow>
+<mrow>\amp= -9 - 12 + 2</mrow>
+<mrow>\amp= -19</mrow>
+</md></p>
+<p>Square first, then apply the negative: <m>-(-3)^2 = -9</m>, not <m>9</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Let <m>h(x) = 5x^2 - 2x - 8</m>. Find <m>h(-1)</m>.</p>
+</statement>
+<answer>
+<p><md>
+<mrow>h(-1) \amp= 5(-1)^2 - 2(-1) - 8</mrow>
+<mrow>\amp= 5 + 2 - 8</mrow>
+<mrow>\amp= -1</mrow>
+</md></p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT1: inputs that are expressions -->
+<exercise xml:id="fr-lt1-expressions">
+<introduction>
+<p>Let <m>q(x) = x^2 + 4x - 1</m>.</p>
+</introduction>
+
+<task workspace="1.5in">
+<statement>
+<p>Find <m>q(x - 2)</m> and simplify.</p>
+</statement>
+<answer>
+<p>Replace every <m>x</m> with <m>(x - 2)</m>, then expand.<md>
+<mrow>q(x - 2) \amp= (x - 2)^2 + 4(x - 2) - 1</mrow>
+<mrow>\amp= x^2 - 4x + 4 + 4x - 8 - 1</mrow>
+<mrow>\amp= x^2 - 5</mrow>
+</md></p>
+<p>As a check, <m>x = 0</m> gives <m>-5</m>, and <m>q(-2) = 4 - 8 - 1 = -5</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find <m>q(2x)</m> and simplify.</p>
+</statement>
+<answer>
+<p><md>
+<mrow>q(2x) \amp= (2x)^2 + 4(2x) - 1</mrow>
+<mrow>\amp= 4x^2 + 8x - 1</mrow>
+</md></p>
+<p>Watch for <m>(2x)^2</m> written as <m>2x^2</m>; the <m>2</m> is squared too.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT1: find the input for a given output -->
+<exercise xml:id="fr-lt1-solve-formula">
+<introduction>
+<p>Find the input that produces the given output.</p>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>Let <m>k(x) = 5 - 2x</m>. Solve <m>k(x) = 11</m>.</p>
+</statement>
+<answer>
+<p><md>
+<mrow>5 - 2x \amp= 11</mrow>
+<mrow>-2x \amp= 6</mrow>
+<mrow>x \amp= -3</mrow>
+</md></p>
+<p>Check: <m>k(-3) = 5 + 6 = 11</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Let <m>w(x) = 3x + 4</m>. Solve <m>w(x) = -8</m>.</p>
+</statement>
+<answer>
+<p><md>
+<mrow>3x + 4 \amp= -8</mrow>
+<mrow>3x \amp= -12</mrow>
+<mrow>x \amp= -4</mrow>
+</md></p>
+<p>Check: <m>w(-4) = -12 + 4 = -8</m>.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT1: a function given by a table -->
+<exercise xml:id="fr-lt1-table">
+<introduction>
+<p>The function <m>h</m> is given by the table below.</p>
+<tabular halign="center">
+<col right="major"/>
+<col/>
+<col/>
+<col/>
+<col/>
+<col/>
+<col/>
+<row bottom="minor">
+<cell><m>x</m></cell>
+<cell><m>-3</m></cell>
+<cell><m>-1</m></cell>
+<cell><m>0</m></cell>
+<cell><m>2</m></cell>
+<cell><m>4</m></cell>
+<cell><m>5</m></cell>
+</row>
+<row>
+<cell><m>h(x)</m></cell>
+<cell><m>6</m></cell>
+<cell><m>-2</m></cell>
+<cell><m>1</m></cell>
+<cell><m>6</m></cell>
+<cell><m>0</m></cell>
+<cell><m>-2</m></cell>
+</row>
+</tabular>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>Find <m>h(0)</m> and <m>h(4)</m>.</p>
+</statement>
+<answer>
+<p><m>h(0) = 1</m> and <m>h(4) = 0</m>. Find the input in the top row and read the output below it.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Solve <m>h(x) = 6</m>. Give every solution.</p>
+</statement>
+<answer>
+<p><m>x = -3</m> and <m>x = 2</m>. Look for <m>6</m> in the output row; it appears twice.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Solve <m>h(x) = 0</m>. Then explain how this question is different from finding <m>h(0)</m>.</p>
+</statement>
+<answer>
+<p><m>x = 4</m>. Finding <m>h(0)</m> starts with the input <m>0</m> and asks for its output, which is <m>1</m>. Solving <m>h(x) = 0</m> starts with the output <m>0</m> and asks which input produces it.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT1: can a table be a function? (one yes, one no) -->
+<exercise xml:id="fr-lt1-is-function">
+<introduction>
+<p>Decide in each case whether the table can represent a function. Explain your reasoning in a complete sentence.</p>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<tabular halign="center">
+<col right="major"/>
+<col/>
+<col/>
+<col/>
+<col/>
+<col/>
+<row bottom="minor">
+<cell><m>x</m></cell>
+<cell><m>2</m></cell>
+<cell><m>5</m></cell>
+<cell><m>-1</m></cell>
+<cell><m>5</m></cell>
+<cell><m>8</m></cell>
+</row>
+<row>
+<cell><m>y</m></cell>
+<cell><m>4</m></cell>
+<cell><m>0</m></cell>
+<cell><m>3</m></cell>
+<cell><m>-6</m></cell>
+<cell><m>4</m></cell>
+</row>
+</tabular>
+</statement>
+<answer>
+<p>No. The input <m>x = 5</m> appears twice and is paired with two different outputs, <m>0</m> and <m>-6</m>. The repeated output <m>4</m> is not a problem.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<tabular halign="center">
+<col right="major"/>
+<col/>
+<col/>
+<col/>
+<col/>
+<col/>
+<row bottom="minor">
+<cell><m>x</m></cell>
+<cell><m>-4</m></cell>
+<cell><m>0</m></cell>
+<cell><m>3</m></cell>
+<cell><m>6</m></cell>
+<cell><m>9</m></cell>
+</row>
+<row>
+<cell><m>y</m></cell>
+<cell><m>7</m></cell>
+<cell><m>2</m></cell>
+<cell><m>7</m></cell>
+<cell><m>2</m></cell>
+<cell><m>-1</m></cell>
+</row>
+</tabular>
+</statement>
+<answer>
+<p>Yes. Every input is paired with exactly one output. It is fine that different inputs share an output, like <m>-4</m> and <m>3</m> both giving <m>7</m>.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT1: function notation in context (gas tank) -->
+<exercise xml:id="fr-lt1-context">
+<introduction>
+<p>Let <m>G = f(x)</m> be the number of gallons of gas in a car's tank <m>x</m> hours after a road trip begins.</p>
+</introduction>
+
+<task workspace="0.5in">
+<statement>
+<p>What are the units of the input and of the output?</p>
+</statement>
+<answer>
+<p>The input is time in hours. The output is gas in gallons.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Explain what <m>f(3) = 9</m> means in a complete sentence that does not use the letters <m>f</m> or <m>x</m>.</p>
+</statement>
+<answer>
+<p>Three hours after the road trip began, the car had 9 gallons of gas in its tank.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Explain what the equation <m>f(x) = 0</m> is asking.</p>
+</statement>
+<answer>
+<p>It asks how many hours after the trip begins the tank has 0 gallons left, that is, when the car runs out of gas.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT1: reading a graph (corners at -4, -1, 1) -->
+<exercise xml:id="fr-lt1-graph-1">
+<introduction>
+<p>The graph of <m>y = g(x)</m> is shown below. The dots mark the ends of the graph.</p>
+<image width="65%">
+<shortdescription>A graph made of four line segments, from x = -6 to x = 4.</shortdescription>
+<description><p>The graph of y = g(x) is made of line segments joining the points (-6, 1), (-4, -3), (-1, 3), (1, 3), and (4, -3). Dots mark the ends of the graph at (-6, 1) and (4, -3).</p></description>
+<prefigure xmlns="https://prefigure.org" label="fr-lt1-graph-g">
+<diagram dimensions="(450,290)" margins="(30,25,30,25)">
+<coordinates bbox="(-7,-4,6,4)">
+<grid spacings="((-7,1,6),(-4,1,4))" stroke="#999"/>
+<axes xlabel="x" ylabel="y" hlabels="(-6,1,5)" vlabels="(-3,1,3)" arrows="1" clear-background="yes"/>
+<line endpoints="((-6,1),(-4,-3))" stroke="#0072CE" thickness="3"/>
+<line endpoints="((-4,-3),(-1,3))" stroke="#0072CE" thickness="3"/>
+<line endpoints="((-1,3),(1,3))" stroke="#0072CE" thickness="3"/>
+<line endpoints="((1,3),(4,-3))" stroke="#0072CE" thickness="3"/>
+<point p="(-6,1)" fill="#0072CE" stroke="#0072CE" size="4"/>
+<point p="(4,-3)" fill="#0072CE" stroke="#0072CE" size="4"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>Find <m>g(-5)</m>, <m>g(0)</m>, and <m>g(3)</m>.</p>
+</statement>
+<answer>
+<p><m>g(-5) = -1</m>, halfway along the segment from <m>(-6, 1)</m> to <m>(-4, -3)</m>. <m>g(0) = 3</m>, on the flat piece. <m>g(3) = -1</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Solve <m>g(x) = 1</m>. Give every solution.</p>
+</statement>
+<answer>
+<p><m>x = -6</m>, <m>x = -2</m>, and <m>x = 2</m>. Picture the horizontal line <m>y = 1</m>. It meets the graph at the left end, on the rising segment, and on the falling segment, so check the whole graph.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Solve <m>g(x) = -3</m>.</p>
+</statement>
+<answer>
+<p><m>x = -4</m> and <m>x = 4</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT1: reading a graph (corners at -2, 1) -->
+<exercise xml:id="fr-lt1-graph-2">
+<introduction>
+<p>The graph of <m>y = f(x)</m> is shown below.</p>
+<image width="55%">
+<shortdescription>A graph made of three line segments, from x = -4 to x = 4.</shortdescription>
+<description><p>The graph of y = f(x) is made of line segments joining the points (-4, 4), (-2, 0), (1, 3), and (4, 0). Dots mark the ends of the graph at (-4, 4) and (4, 0).</p></description>
+<prefigure xmlns="https://prefigure.org" label="fr-lt1-graph-f">
+<diagram dimensions="(360,260)" margins="(30,25,30,25)">
+<coordinates bbox="(-5,-2,5,5)">
+<grid spacings="((-5,1,5),(-2,1,5))" stroke="#999"/>
+<axes xlabel="x" ylabel="y" hlabels="(-4,1,4)" vlabels="(-1,1,4)" arrows="1" clear-background="yes"/>
+<line endpoints="((-4,4),(-2,0))" stroke="#0072CE" thickness="3"/>
+<line endpoints="((-2,0),(1,3))" stroke="#0072CE" thickness="3"/>
+<line endpoints="((1,3),(4,0))" stroke="#0072CE" thickness="3"/>
+<point p="(-4,4)" fill="#0072CE" stroke="#0072CE" size="4"/>
+<point p="(4,0)" fill="#0072CE" stroke="#0072CE" size="4"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>Find <m>f(-4)</m> and <m>f(3)</m>.</p>
+</statement>
+<answer>
+<p><m>f(-4) = 4</m> and <m>f(3) = 1</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Solve <m>f(x) = 2</m>. Give every solution.</p>
+</statement>
+<answer>
+<p><m>x = -3</m>, <m>x = 0</m>, and <m>x = 2</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Solve <m>f(x) = 0</m>. Give every solution.</p>
+</statement>
+<answer>
+<p><m>x = -2</m> and <m>x = 4</m>. These are the places where the graph touches the <m>x</m>-axis.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+</worksheet>

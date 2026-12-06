@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="fr-lt4">
+<title>LT4: Composition</title>
+<introduction>
+<p>On the final, this learning target is one question. You find three compositions from a table, then find and simplify <m>f(g(x))</m> from two formulas.</p>
+<p><m>(f \circ g)(x) = f(g(x))</m>. Work from the inside out: find <m>g(x)</m> first, then put that output into <m>f</m>.</p>
+</introduction>
+
+<page>
+<!-- LT4: compositions from a table (x from -2 to 3) -->
+<exercise xml:id="fr-lt4-table-1">
+<introduction>
+<p>The table gives some values of <m>f</m> and <m>g</m>.</p>
+<tabular halign="center">
+<col right="major"/>
+<col/>
+<col/>
+<col/>
+<col/>
+<col/>
+<col/>
+<row bottom="minor">
+<cell><m>x</m></cell>
+<cell><m>-2</m></cell>
+<cell><m>-1</m></cell>
+<cell><m>0</m></cell>
+<cell><m>1</m></cell>
+<cell><m>2</m></cell>
+<cell><m>3</m></cell>
+</row>
+<row>
+<cell><m>f(x)</m></cell>
+<cell><m>3</m></cell>
+<cell><m>1</m></cell>
+<cell><m>0</m></cell>
+<cell><m>-2</m></cell>
+<cell><m>-1</m></cell>
+<cell><m>2</m></cell>
+</row>
+<row>
+<cell><m>g(x)</m></cell>
+<cell><m>-1</m></cell>
+<cell><m>2</m></cell>
+<cell><m>3</m></cell>
+<cell><m>0</m></cell>
+<cell><m>-2</m></cell>
+<cell><m>1</m></cell>
+</row>
+</tabular>
+</introduction>
+
+<task workspace="0.6in">
+<statement>
+<p>Find <m>(f \circ g)(2)</m>.</p>
+</statement>
+<answer>
+<p><m>(f \circ g)(2) = f(g(2)) = f(-2) = 3</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.6in">
+<statement>
+<p>Find <m>g(f(0))</m>.</p>
+</statement>
+<answer>
+<p><m>g(f(0)) = g(0) = 3</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.6in">
+<statement>
+<p>Find <m>f(f(3))</m>.</p>
+</statement>
+<answer>
+<p><m>f(f(3)) = f(2) = -1</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.6in">
+<statement>
+<p>Find <m>(g \circ g)(-2)</m>.</p>
+</statement>
+<answer>
+<p><m>(g \circ g)(-2) = g(g(-2)) = g(-1) = 2</m>.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT4: compositions from a table, order and working backward -->
+<exercise xml:id="fr-lt4-table-2">
+<introduction>
+<p>The table gives values of <m>f</m> and <m>g</m>.</p>
+<tabular halign="center">
+<col right="major"/>
+<col/>
+<col/>
+<col/>
+<col/>
+<col/>
+<row bottom="minor">
+<cell><m>x</m></cell>
+<cell><m>1</m></cell>
+<cell><m>2</m></cell>
+<cell><m>3</m></cell>
+<cell><m>4</m></cell>
+<cell><m>5</m></cell>
+</row>
+<row>
+<cell><m>f(x)</m></cell>
+<cell><m>3</m></cell>
+<cell><m>5</m></cell>
+<cell><m>4</m></cell>
+<cell><m>1</m></cell>
+<cell><m>2</m></cell>
+</row>
+<row>
+<cell><m>g(x)</m></cell>
+<cell><m>4</m></cell>
+<cell><m>1</m></cell>
+<cell><m>5</m></cell>
+<cell><m>2</m></cell>
+<cell><m>3</m></cell>
+</row>
+</tabular>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>Find <m>f(g(2))</m> and <m>g(f(5))</m>.</p>
+</statement>
+<answer>
+<p><m>g(2) = 1</m> and <m>f(1) = 3</m>, so <m>f(g(2)) = 3</m>. <m>f(5) = 2</m> and <m>g(2) = 1</m>, so <m>g(f(5)) = 1</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.6in">
+<statement>
+<p>Find <m>(f \circ f)(4)</m>.</p>
+</statement>
+<answer>
+<p><m>f(4) = 1</m> and <m>f(1) = 3</m>, so <m>(f \circ f)(4) = 3</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Does <m>f(g(1)) = g(f(1))</m>?</p>
+</statement>
+<answer>
+<p><m>f(g(1)) = f(4) = 1</m> and <m>g(f(1)) = g(3) = 5</m>. They are not equal, so the order of composition matters.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Find the value of <m>x</m> for which <m>g(f(x)) = 4</m>.</p>
+</statement>
+<answer>
+<p>Work backward. <m>g</m> gives 4 when its input is 1, so we need <m>f(x) = 1</m>. That happens at <m>x = 4</m>. Check: <m>g(f(4)) = g(1) = 4</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT4: composition of formulas, both orders -->
+<exercise xml:id="fr-lt4-formula-both">
+<introduction>
+<p>Let <m>f(x) = 2x^2 - 5</m> and <m>g(x) = x + 3</m>.</p>
+</introduction>
+
+<task workspace="1.5in">
+<statement>
+<p>Find <m>f(g(x))</m> and simplify.</p>
+</statement>
+<answer>
+<p>Replace every <m>x</m> in <m>f</m> with <m>(x + 3)</m>.<md>
+<mrow>f(g(x)) \amp= 2(x + 3)^2 - 5</mrow>
+<mrow>\amp= 2(x^2 + 6x + 9) - 5</mrow>
+<mrow>\amp= 2x^2 + 12x + 13</mrow>
+</md></p>
+<p>Watch for <m>(x + 3)^2</m> written as <m>x^2 + 9</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Find <m>g(f(x))</m> and simplify.</p>
+</statement>
+<answer>
+<p><m>g(f(x)) = (2x^2 - 5) + 3 = 2x^2 - 2</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Check both formulas using <m>x = 1</m>.</p>
+</statement>
+<answer>
+<p><m>g(1) = 4</m> and <m>f(4) = 27</m>; the formula gives <m>2 + 12 + 13 = 27</m>. <m>f(1) = -3</m> and <m>g(-3) = 0</m>; the formula gives <m>2 - 2 = 0</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT4: f(g(x)) with a quadratic f -->
+<exercise xml:id="fr-lt4-formula-more">
+<introduction>
+<p>Find <m>f(g(x))</m> and simplify. Then check your answer using <m>x = 0</m>.</p>
+</introduction>
+
+<task workspace="1.75in">
+<statement>
+<p><m>f(x) = x^2 - 4x + 1</m> and <m>g(x) = x + 5</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>f(g(x)) \amp= (x + 5)^2 - 4(x + 5) + 1</mrow>
+<mrow>\amp= x^2 + 10x + 25 - 4x - 20 + 1</mrow>
+<mrow>\amp= x^2 + 6x + 6</mrow>
+</md></p>
+<p>Check: the formula gives <m>6</m> at <m>x = 0</m>, and <m>f(g(0)) = f(5) = 25 - 20 + 1 = 6</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.75in">
+<statement>
+<p><m>f(x) = 3x^2 + 2x - 4</m> and <m>g(x) = x - 1</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>f(g(x)) \amp= 3(x - 1)^2 + 2(x - 1) - 4</mrow>
+<mrow>\amp= 3x^2 - 6x + 3 + 2x - 2 - 4</mrow>
+<mrow>\amp= 3x^2 - 4x - 3</mrow>
+</md></p>
+<p>Check: the formula gives <m>-3</m> at <m>x = 0</m>, and <m>f(g(0)) = f(-1) = 3 - 2 - 4 = -3</m>. Square <m>(x - 1)</m> before multiplying by 3.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT4: composition from two graphs -->
+<exercise xml:id="fr-lt4-graphs">
+<introduction>
+<p>The graph of <m>f</m> is on the left and the graph of <m>g</m> is on the right.</p>
+<sidebyside widths="47% 47%" margins="0%">
+<image>
+<shortdescription>Graph of f, a V shape with its lowest point at (0, -1).</shortdescription>
+<description><p>The graph of y = f(x) is made of two line segments, from (-3, 2) down to (0, -1) and from (0, -1) up to (3, 2).</p></description>
+<prefigure xmlns="https://prefigure.org" label="fr-lt4-graph-f">
+<diagram dimensions="(268,232)" margins="(30,25,30,25)">
+<coordinates bbox="(-4,-3,4,4)">
+<grid spacings="((-4,1,4),(-3,1,4))" stroke="#999"/>
+<axes xlabel="x" ylabel="y" hlabels="(-3,1,3)" vlabels="(-2,1,3)" arrows="1" clear-background="yes"/>
+<line endpoints="((-3,2),(0,-1))" stroke="#0072CE" thickness="3"/>
+<line endpoints="((0,-1),(3,2))" stroke="#0072CE" thickness="3"/>
+<point p="(-3,2)" fill="#0072CE" stroke="#0072CE" size="4"/>
+<point p="(3,2)" fill="#0072CE" stroke="#0072CE" size="4"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+<image>
+<shortdescription>Graph of g, rising to a peak at (-1, 2) and then falling.</shortdescription>
+<description><p>The graph of y = g(x) is made of two line segments, from (-3, -2) up to (-1, 2) and from (-1, 2) down to (3, 0).</p></description>
+<prefigure xmlns="https://prefigure.org" label="fr-lt4-graph-g">
+<diagram dimensions="(268,232)" margins="(30,25,30,25)">
+<coordinates bbox="(-4,-3,4,4)">
+<grid spacings="((-4,1,4),(-3,1,4))" stroke="#999"/>
+<axes xlabel="x" ylabel="y" hlabels="(-3,1,3)" vlabels="(-2,1,3)" arrows="1" clear-background="yes"/>
+<line endpoints="((-3,-2),(-1,2))" stroke="#0072CE" thickness="3"/>
+<line endpoints="((-1,2),(3,0))" stroke="#0072CE" thickness="3"/>
+<point p="(-3,-2)" fill="#0072CE" stroke="#0072CE" size="4"/>
+<point p="(3,0)" fill="#0072CE" stroke="#0072CE" size="4"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</sidebyside>
+</introduction>
+
+<task workspace="0.6in">
+<statement>
+<p>Find <m>f(g(-1))</m>.</p>
+</statement>
+<answer>
+<p>Read <m>g</m> first: <m>g(-1) = 2</m>. Then <m>f(2) = 1</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.6in">
+<statement>
+<p>Find <m>g(f(-2))</m>.</p>
+</statement>
+<answer>
+<p>Read <m>f</m> first: <m>f(-2) = 1</m>. Then <m>g(1) = 1</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.6in">
+<statement>
+<p>Find <m>f(f(0))</m>.</p>
+</statement>
+<answer>
+<p><m>f(0) = -1</m>, then <m>f(-1) = 0</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.6in">
+<statement>
+<p>Find <m>g(g(-3))</m>.</p>
+</statement>
+<answer>
+<p><m>g(-3) = -2</m>, then <m>g(-2) = 0</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+</worksheet>

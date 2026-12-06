@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Final exam review: one worksheet per learning target, plus reference notes. -->
+<chapter xml:id="final-review" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Final Exam Review</title>
+
+<introduction>
+<p>This review has practice for every learning target on the final exam. Each section below matches one question on the final, and most sections have several versions of each kind of problem, including the kinds from the group quiz reviews and the midterm review.</p>
+<p>Try each problem on paper before you open its answer. The answers show the work, so if yours does not match, compare your steps to find where they went a different way.</p>
+<p>The final is open note. Your in-class final practice, its reference sheet, and your work from this review make a good set of notes to bring. Use radian mode for circular functions (LT6 and LT7) and degree mode for right triangles (LT11).</p>
+</introduction>
+
+<xi:include href="./fr-reference.ptx"/>
+<xi:include href="./fr-lt01.ptx"/>
+<xi:include href="./fr-lt02.ptx"/>
+<xi:include href="./fr-lt03.ptx"/>
+<xi:include href="./fr-lt04.ptx"/>
+<xi:include href="./fr-lt05.ptx"/>
+<xi:include href="./fr-lt06.ptx"/>
+<xi:include href="./fr-lt07.ptx"/>
+<xi:include href="./fr-lt08.ptx"/>
+<xi:include href="./fr-lt09.ptx"/>
+<xi:include href="./fr-lt10.ptx"/>
+<xi:include href="./fr-lt11.ptx"/>
+<xi:include href="./fr-lt12.ptx"/>
+
+</chapter>
