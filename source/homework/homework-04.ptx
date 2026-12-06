@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="mth124-writing-assignment-4">
+<title>Writing Assignment 4: Heating Models and Right Triangles</title>
+<introduction>
+<p>This assignment covers Learning Targets 10 and 11.</p>
+<p><ul><li><p>Be as detailed as possible when writing up a solution, and show all of your work.</p></li><li><p>You may use any resource, but do not directly copy work that is not your own.</p></li><li><p>You may work with a partner, but it is not required. <alert>If you work with a partner, each of you should write at least two parts, and initial each part you write.</alert></p></li><li><p>Every answer that asks for an explanation should be written in complete sentences.</p></li><li><p>Submit your final solutions on these pages, and upload a clear, high-quality scan of both sides to Blackboard.</p></li></ul></p>
+</introduction>
+
+<!-- ===== PAGE 1: Soda warming on the counter (LT10) ===== -->
+<page>
+<exercise xml:id="wa4-124-soda">
+<introduction>
+<p>A can of soda is taken out of a refrigerator and set on the kitchen counter. The soda is <m>38^\circ</m>F when it comes out of the refrigerator, and the kitchen is <m>70^\circ</m>F. Twenty minutes after it is taken out of the refrigerator, the soda is <m>50^\circ</m>F. The temperature of the soda, in <m>^\circ</m>F, <m>x</m> minutes after it is taken out of the refrigerator can be modeled by
+<md>
+<mrow>T(x) = ae^{-kx} + c</mrow>
+</md>.</p>
+</introduction>
+<task workspace="0.7in">
+<statement>
+<p>Find the values of <m>a</m> and <m>c</m>.</p>
+<p><em>Hint: <m>c</m> is the temperature the soda gets closer and closer to in the long run. Since <m>e^0 = 1</m>, <m>T(0) = a + c</m>.</em></p>
+</statement>
+</task>
+<task workspace="1.3in">
+<statement>
+<p>Find the exact value of <m>k</m>, then round to four decimal places. Then write your model.</p>
+<p><em>Hint: Substitute <m>x = 20</m> and <m>T(x) = 50</m>. Get <m>e^{-20k}</m> by itself, then take the natural log of both sides.</em></p>
+</statement>
+</task>
+<task workspace="0.9in">
+<statement>
+<p>What is the temperature of the soda one hour after it is taken out of the refrigerator? Round to two decimal places.</p>
+</statement>
+</task>
+<task workspace="1.4in">
+<statement>
+<p>How long after it is taken out of the refrigerator will the soda reach <m>60^\circ</m>F? Solve using logarithms. Give an exact answer, then round to two decimal places.</p>
+</statement>
+</task>
+<task workspace="1in">
+<statement>
+<p>The soda warmed up <m>12</m> degrees in the first <m>20</m> minutes. Your friend says, <q>It will keep warming <m>12</m> degrees every <m>20</m> minutes, so one hour after it comes out of the refrigerator it will be <m>74^\circ</m>F.</q> Explain why your friend is wrong. Use your model and the value of <m>c</m> in your explanation.</p>
+</statement>
+</task>
+</exercise>
+</page>
+
+<!-- ===== PAGE 2: Kite on a string (LT11) ===== -->
+<page>
+<exercise xml:id="wa4-124-kite">
+<introduction>
+<p>A kite is tied to a stake in the ground with <m>150</m> feet of string. The string is pulled straight and makes a <m>38^\circ</m> angle with the ground, as shown in the picture. Keep your calculator in <term>degree</term> mode, and round answers to two decimal places.</p>
+<image width="50%">
+<shortdescription>A kite on a 150 foot string that makes a 38 degree angle with the ground, with a dashed vertical line from the kite down to the ground.</shortdescription>
+<description><p>The ground is a horizontal line with the stake at the left. A straight string labeled 150 ft runs up and to the right from the stake to a diamond-shaped kite. The angle between the string and the ground at the stake is marked 38 degrees. A dashed vertical line runs from the kite straight down to the ground, and a small square marks the right angle where it meets the ground.</p></description>
+<prefigure xmlns="https://prefigure.org" label="wa4-124-kite">
+<diagram dimensions="(340,300)" margins="5">
+<coordinates bbox="(-16,-14,140,124)">
+<line endpoints="((-10,0),(135,0))" stroke="black" thickness="2"/>
+<line endpoints="((0,0),(0,-5))" stroke="black" thickness="3"/>
+<label anchor="(0,-10)">stake</label>
+<line endpoints="((0,0),(118.2,92.35))" stroke="#0072CE" thickness="3"/>
+<label anchor="(50,52)" color="#0072CE">150 ft</label>
+<line endpoints="((118.2,0),(118.2,92.35))" stroke="black" dash="6 6"/>
+<line endpoints="((112.2,0),(112.2,6))" stroke="black"/>
+<line endpoints="((112.2,6),(118.2,6))" stroke="black"/>
+<angle-marker points="((20,0),(0,0),(118.2,92.35))" radius="28"/>
+<label anchor="(30,9)"><m>38^\circ</m></label>
+<polygon points="((118.2,92.35),(126.2,105.35),(118.2,118.35),(110.2,105.35))" closed="yes" stroke="#002967" thickness="2"/>
+<line endpoints="((118.2,92.35),(118.2,118.35))" stroke="#002967"/>
+<line endpoints="((110.2,105.35),(126.2,105.35))" stroke="#002967"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+<task workspace="1in">
+<statement>
+<p>How high above the ground is the kite?</p>
+</statement>
+</task>
+<task workspace="1in">
+<statement>
+<p>How far is the stake from the point on the ground directly below the kite?</p>
+</statement>
+</task>
+<task workspace="1.3in">
+<statement>
+<p>Later, the wind picks up and the kite rises until it is <m>120</m> feet above the ground. The string is still <m>150</m> feet long and pulled straight. Draw a new picture, then find the angle the string makes with the ground now.</p>
+<p><em>Hint: You know the side opposite the angle and the hypotenuse. Which trig ratio uses those two sides?</em></p>
+</statement>
+</task>
+<task workspace="1in">
+<statement>
+<p>In the new position from the previous part, how far is the stake from the point on the ground directly below the kite? Use the Pythagorean theorem.</p>
+</statement>
+</task>
+<task workspace="1in">
+<statement>
+<p>Your friend says, <q>If the string were steep enough, the kite could fly <m>160</m> feet above the ground on this same <m>150</m> feet of string.</q> Explain why your friend is wrong. Use sine in your explanation.</p>
+</statement>
+</task>
+</exercise>
+</page>
+
+<!-- =====================================================
+     INSTRUCTOR KEY (not rendered)
+
+     Soda
+     (a) c = 70 (room temperature). T(0) = a + c = 38, so a = -32.
+     (b) -32e^(-20k) + 70 = 50, so e^(-20k) = 0.625 and k = ln(0.625)/(-20) = 0.0235.
+         T(x) = -32e^(-0.0235x) + 70.
+     (c) T(60) = -32e^(-1.41) + 70 = 62.19 degrees F. (Common error: x = 1 gives 38.74.)
+     (d) e^(-kx) = 10/32 = 0.3125, x = ln(0.3125)/(-k) = 49.50 minutes.
+     (e) The change is not linear; the soda warms more and more slowly as it nears
+         room temperature. The model gives about 62.19 degrees after an hour, and
+         c = 70 means it can never get warmer than the 70 degree kitchen, so 74 is
+         impossible.
+
+     Kite
+     (a) 150 sin(38) = 92.35 ft
+     (b) 150 cos(38) = 118.20 ft
+     (c) sin(theta) = 120/150 = 0.8, theta = 53.13 degrees
+     (d) 120^2 + d^2 = 150^2, d = 90 ft
+     (e) Height/150 = sin(theta), so a 160 ft height needs sin(theta) = 160/150 > 1.
+         Sine in a right triangle is always less than 1 (the hypotenuse is the
+         longest side), so no angle works.
+     ===================================================== -->
+</worksheet>
