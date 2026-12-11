@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="xr124-lt2">
+<title>LT2: Average Rate of Change</title>
+<introduction>
+<p>On the final, this learning target is one question. You find the average rate of change of a formula on an interval, then find an average rate of change from a table in context, with units, and explain what it means. On <m>[a, b]</m>, the average rate of change is <m>\dfrac{f(b) - f(a)}{b - a}</m>, in output units per input unit. To explain it, give the interval, the average change, and the units.</p>
+</introduction>
+
+<page>
+<!-- LT2: from a formula -->
+<exercise xml:id="xr124-lt2-formula">
+<introduction>
+<p>Find the average rate of change of each function on the given interval. Show the two function values you use.</p>
+</introduction>
+
+<task workspace="1.25in">
+<statement>
+<p><m>k(x) = x^2 + 2x - 5</m> on <m>[-4, 1]</m></p>
+</statement>
+<answer>
+<p><m>k(-4) = 16 - 8 - 5 = 3</m> and <m>k(1) = 1 + 2 - 5 = -2</m>.<md>
+<mrow>\frac{k(1) - k(-4)}{1 - (-4)} = \frac{-2 - 3}{5} = \frac{-5}{5} = -1</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>m(x) = 2x^2 - 3x</m> on <m>[1, 4]</m></p>
+</statement>
+<answer>
+<p><m>m(1) = 2 - 3 = -1</m> and <m>m(4) = 32 - 12 = 20</m>.<md>
+<mrow>\frac{m(4) - m(1)}{4 - 1} = \frac{20 - (-1)}{3} = \frac{21}{3} = 7</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>n(x) = -x^2 + 6</m> on <m>[-3, 2]</m></p>
+</statement>
+<answer>
+<p><m>n(-3) = -9 + 6 = -3</m> and <m>n(2) = -4 + 6 = 2</m>.<md>
+<mrow>\frac{n(2) - n(-3)}{2 - (-3)} = \frac{2 - (-3)}{5} = \frac{5}{5} = 1</mrow>
+</md></p>
+<p>Watch for <m>-(-3)^2 = 9</m>. The square happens first, so <m>-(-3)^2 = -9</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT2: from a table in context -->
+<exercise xml:id="xr124-lt2-oven">
+<introduction>
+<p>An oven is turned on to preheat. The table shows the temperature <m>T(x)</m> of the oven, in degrees Fahrenheit, <m>x</m> minutes after it is turned on.</p>
+<tabular halign="center">
+<col right="major"/>
+<col/>
+<col/>
+<col/>
+<col/>
+<col/>
+<row bottom="minor">
+<cell><m>x</m> (minutes)</cell>
+<cell><m>0</m></cell>
+<cell><m>3</m></cell>
+<cell><m>8</m></cell>
+<cell><m>12</m></cell>
+<cell><m>15</m></cell>
+</row>
+<row>
+<cell><m>T(x)</m> (°F)</cell>
+<cell><m>70</m></cell>
+<cell><m>160</m></cell>
+<cell><m>290</m></cell>
+<cell><m>350</m></cell>
+<cell><m>350</m></cell>
+</row>
+</tabular>
+</introduction>
+
+<task workspace="1.5in">
+<statement>
+<p>Find the average rate of change of <m>T</m> from <m>x = 0</m> to <m>x = 8</m>. Include units. Then write a sentence explaining what your answer means in this context.</p>
+</statement>
+<answer>
+<p><md>
+<mrow>\frac{T(8) - T(0)}{8 - 0} = \frac{290 - 70}{8} = \frac{220}{8} = 27.5 \text{ degrees per minute}</mrow>
+</md></p>
+<p>During the first <m>8</m> minutes after the oven is turned on, its temperature rises by an average of <m>27.5</m> degrees Fahrenheit per minute.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>Find the average rate of change of <m>T</m> from <m>x = 8</m> to <m>x = 15</m>, and compare it with your answer above. What does the comparison tell you about how the oven heats up?</p>
+</statement>
+<answer>
+<p><md>
+<mrow>\frac{350 - 290}{15 - 8} = \frac{60}{7} \approx 8.57 \text{ degrees per minute}</mrow>
+</md></p>
+<p>The oven heats much faster during the first <m>8</m> minutes than during the next <m>7</m>. From <m>12</m> to <m>15</m> minutes it has reached <m>350</m> degrees and is no longer heating at all.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT2: another table in context -->
+<exercise xml:id="xr124-lt2-downloads">
+<introduction>
+<p>The table shows the total number of downloads <m>N(x)</m> of a new app, in thousands, <m>x</m> weeks after it was released.</p>
+<tabular halign="center">
+<col right="major"/>
+<col/>
+<col/>
+<col/>
+<col/>
+<col/>
+<row bottom="minor">
+<cell><m>x</m> (weeks)</cell>
+<cell><m>0</m></cell>
+<cell><m>2</m></cell>
+<cell><m>5</m></cell>
+<cell><m>9</m></cell>
+<cell><m>12</m></cell>
+</row>
+<row>
+<cell><m>N(x)</m> (thousands)</cell>
+<cell><m>0</m></cell>
+<cell><m>18</m></cell>
+<cell><m>51</m></cell>
+<cell><m>87</m></cell>
+<cell><m>105</m></cell>
+</row>
+</tabular>
+</introduction>
+
+<task workspace="1.5in">
+<statement>
+<p>Find the average rate of change of <m>N</m> from <m>x = 2</m> to <m>x = 9</m>. Include units, and explain what it means.</p>
+</statement>
+<answer>
+<p><md>
+<mrow>\frac{N(9) - N(2)}{9 - 2} = \frac{87 - 18}{7} = \frac{69}{7} \approx 9.86 \text{ thousand downloads per week}</mrow>
+</md></p>
+<p>Between week <m>2</m> and week <m>9</m> after the release, the app gained an average of about <m>9{,}860</m> downloads per week.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find the average rate of change from <m>x = 9</m> to <m>x = 12</m>. Are downloads speeding up or slowing down?</p>
+</statement>
+<answer>
+<p><m>\dfrac{105 - 87}{12 - 9} = \dfrac{18}{3} = 6</m> thousand downloads per week. That is less than the earlier average, so new downloads are slowing down, even though the total is still growing.</p>
+</answer>
+</task>
+</exercise>
+</page>
+</worksheet>

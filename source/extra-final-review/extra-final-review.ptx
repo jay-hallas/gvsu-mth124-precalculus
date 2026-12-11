@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Extra final exam review: one worksheet per learning target on the final.
+     Every problem here is new; none are taken from the final exam versions
+     or from the Final Exam Review chapter. -->
+<chapter xml:id="xr124-final-review" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Extra Final Exam Review</title>
+
+<introduction>
+<p>This review gives you more practice for every learning target on the final exam. Each section below matches one question on the final, and the problems are the same kinds you will see on the exam, with new functions, new numbers, and new situations. If you have already worked through the Final Exam Review, use these as a second round.</p>
+<p>Try each problem on paper before you open its answer. The answers show the work, so if yours does not match, compare your steps to find where they went a different way.</p>
+<p>The final is open note. Use radian mode for circular functions (LT6 and LT7) and degree mode for right triangles (LT11).</p>
+</introduction>
+
+<xi:include href="./xr-lt01.ptx"/>
+<xi:include href="./xr-lt02.ptx"/>
+<xi:include href="./xr-lt03.ptx"/>
+<xi:include href="./xr-lt04.ptx"/>
+<xi:include href="./xr-lt05.ptx"/>
+<xi:include href="./xr-lt06.ptx"/>
+<xi:include href="./xr-lt07.ptx"/>
+<xi:include href="./xr-lt08.ptx"/>
+<xi:include href="./xr-lt09.ptx"/>
+<xi:include href="./xr-lt10.ptx"/>
+<xi:include href="./xr-lt11.ptx"/>
+<xi:include href="./xr-lt12.ptx"/>
+
+</chapter>

@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="xr124-lt10">
+<title>LT10: Exponential and Log Equations</title>
+<introduction>
+<p>On the final, this learning target is one question. You solve an exponential equation and a log equation, giving an exact answer and a rounded one, and then work a heating or cooling model: find <m>a</m> and <m>c</m> and solve for a time. Get the exponential (or the <m>\ln</m>) alone before you undo it. <m>\ln</m> is base <m>e</m> and <m>\log</m> is base <m>10</m>. If <m>b^x = c</m>, then <m>x = \dfrac{\ln(c)}{\ln(b)}</m>. If <m>\ln(x) = c</m>, then <m>x = e^c</m>. In <m>T(x) = ae^{-kx} + c</m>, <m>c</m> is the surrounding temperature and <m>a + c</m> is the starting temperature. Keep values unrounded until the last step.</p>
+</introduction>
+
+<page>
+<!-- LT10: exponential equations -->
+<exercise xml:id="xr124-lt10-exp">
+<introduction>
+<p>Solve each equation. Give an exact answer, then round it to two decimal places.</p>
+</introduction>
+
+<task workspace="1.25in">
+<statement>
+<p><m>5 \cdot 3^x + 2 = 47</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>5 \cdot 3^x \amp= 45</mrow>
+<mrow>3^x \amp= 9</mrow>
+<mrow>x \amp= \frac{\ln(9)}{\ln(3)} = 2</mrow>
+</md></p>
+<p>This one comes out to a whole number, since <m>3^2 = 9</m>. Watch for multiplying <m>5 \cdot 3</m> first to get <m>15^x</m>; the exponent belongs only to the <m>3</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>4 \cdot 6^x - 9 = 31</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>4 \cdot 6^x \amp= 40</mrow>
+<mrow>6^x \amp= 10</mrow>
+<mrow>x \amp= \frac{\ln(10)}{\ln(6)} \approx 1.29</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>2e^x + 3 = 19</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>2e^x \amp= 16</mrow>
+<mrow>e^x \amp= 8</mrow>
+<mrow>x \amp= \ln(8) \approx 2.08</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>300e^{-0.05x} = 120</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>e^{-0.05x} \amp= 0.4</mrow>
+<mrow>-0.05x \amp= \ln(0.4)</mrow>
+<mrow>x \amp= \frac{\ln(0.4)}{-0.05} \approx 18.33</mrow>
+</md></p>
+<p><m>\ln(0.4)</m> is negative, and dividing by <m>-0.05</m> makes the answer positive.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT10: log equations -->
+<exercise xml:id="xr124-lt10-log">
+<introduction>
+<p>Solve each equation. Give an exact answer, then round it to two decimal places when it is not a whole number.</p>
+</introduction>
+
+<task workspace="1.25in">
+<statement>
+<p><m>1 + 3\ln(x + 1) = 7</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>3\ln(x + 1) \amp= 6</mrow>
+<mrow>\ln(x + 1) \amp= 2</mrow>
+<mrow>x + 1 \amp= e^2</mrow>
+<mrow>x \amp= e^2 - 1 \approx 6.39</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>2\log(x) - 1 = 5</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>2\log(x) \amp= 6</mrow>
+<mrow>\log(x) \amp= 3</mrow>
+<mrow>x \amp= 10^3 = 1000</mrow>
+</md></p>
+<p><m>\log</m> is base <m>10</m>, so undo it with <m>10</m>, not <m>e</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>5\ln(2x) = 10</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>\ln(2x) \amp= 2</mrow>
+<mrow>2x \amp= e^2</mrow>
+<mrow>x \amp= \frac{e^2}{2} \approx 3.69</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>4 + \ln(x - 3) = 6.5</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>\ln(x - 3) \amp= 2.5</mrow>
+<mrow>x - 3 \amp= e^{2.5}</mrow>
+<mrow>x \amp= e^{2.5} + 3 \approx 15.18</mrow>
+</md></p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT10: cooling -->
+<exercise xml:id="xr124-lt10-cocoa">
+<introduction>
+<p>A mug of hot cocoa is <m>180^\circ</m>F when it is poured, and it sits on a table in a room that stays at <m>68^\circ</m>F. The temperature of the cocoa, in degrees Fahrenheit, <m>x</m> minutes after it is poured can be modeled by<md>
+<mrow>T(x) = ae^{-0.06x} + c.</mrow>
+</md></p>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>Find <m>a</m> and <m>c</m>, then write the model.</p>
+</statement>
+<answer>
+<p><m>c = 68</m>, the room temperature that the cocoa cools toward. The starting temperature is <m>T(0) = a + c = 180</m>, so <m>a = 180 - 68 = 112</m>.<md>
+<mrow>T(x) = 112e^{-0.06x} + 68</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p>How many minutes after it is poured is the cocoa <m>120^\circ</m>F? Set up an equation and solve it. Give an exact answer, then round it to two decimal places.</p>
+</statement>
+<answer>
+<p><md>
+<mrow>112e^{-0.06x} + 68 \amp= 120</mrow>
+<mrow>112e^{-0.06x} \amp= 52</mrow>
+<mrow>e^{-0.06x} \amp= \frac{52}{112}</mrow>
+<mrow>x \amp= \frac{\ln(52/112)}{-0.06} \approx 12.79</mrow>
+</md></p>
+<p>The cocoa is <m>120^\circ</m>F about <m>12.79</m> minutes after it is poured.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Will the cocoa ever cool to <m>60^\circ</m>F? Explain using the model.</p>
+</statement>
+<answer>
+<p>No. <m>112e^{-0.06x}</m> is always positive, so <m>T(x)</m> is always above <m>68</m>. The cocoa gets closer and closer to room temperature but never goes below it.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT10: warming -->
+<exercise xml:id="xr124-lt10-butter">
+<introduction>
+<p>A stick of butter is taken out of the refrigerator at <m>38^\circ</m>F and set on the counter in a kitchen that stays at <m>70^\circ</m>F. The temperature of the butter, in degrees Fahrenheit, <m>x</m> minutes after it comes out of the refrigerator can be modeled by<md>
+<mrow>T(x) = ae^{-0.03x} + c.</mrow>
+</md></p>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>Find <m>a</m> and <m>c</m>, then write the model.</p>
+</statement>
+<answer>
+<p><m>c = 70</m>, the kitchen temperature. <m>a + 70 = 38</m>, so <m>a = -32</m>.<md>
+<mrow>T(x) = -32e^{-0.03x} + 70</mrow>
+</md></p>
+<p>When an object warms up, <m>a</m> is negative, because it starts below the surrounding temperature.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p>The butter is soft enough to spread at <m>60^\circ</m>F. How many minutes after it comes out of the refrigerator does that happen? Give an exact answer, then round it to two decimal places.</p>
+</statement>
+<answer>
+<p><md>
+<mrow>-32e^{-0.03x} + 70 \amp= 60</mrow>
+<mrow>-32e^{-0.03x} \amp= -10</mrow>
+<mrow>e^{-0.03x} \amp= \frac{10}{32}</mrow>
+<mrow>x \amp= \frac{\ln(10/32)}{-0.03} \approx 38.77</mrow>
+</md></p>
+<p>The butter reaches <m>60^\circ</m>F about <m>38.77</m> minutes after it comes out of the refrigerator.</p>
+</answer>
+</task>
+</exercise>
+</page>
+</worksheet>

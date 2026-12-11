@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="xr124-lt3">
+<title>LT3: Linear Functions</title>
+<introduction>
+<p>On the final, this learning target is one question. You write the equation of a line through two points in point-slope form and in slope-intercept form, then build a linear formula from two facts in a context and explain what its slope and vertical intercept mean. Slope: <m>m = \dfrac{y_2 - y_1}{x_2 - x_1}</m>. Point-slope: <m>y - y_1 = m(x - x_1)</m>. Slope-intercept: <m>y = mx + b</m>.</p>
+</introduction>
+
+<page>
+<!-- LT3: line through two points -->
+<exercise xml:id="xr124-lt3-points">
+<introduction>
+<p>Find an equation of the line through each pair of points. Give your answer in point-slope form and in slope-intercept form.</p>
+</introduction>
+
+<task workspace="1.5in">
+<statement>
+<p><m>(-5, -1)</m> and <m>(5, 5)</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>m = \frac{5 - (-1)}{5 - (-5)} = \frac{6}{10} = \frac{3}{5}</mrow>
+</md></p>
+<p>Point-slope, using <m>(-5, -1)</m>: <m>y + 1 = \frac{3}{5}(x + 5)</m>.</p>
+<p>Slope-intercept: <m>y + 1 = \frac{3}{5}x + 3</m>, so <m>y = \frac{3}{5}x + 2</m>.</p>
+<p>Check with the other point: <m>\frac{3}{5}(5) + 2 = 5</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p><m>(4, -3)</m> and <m>(10, -12)</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>m = \frac{-12 - (-3)}{10 - 4} = \frac{-9}{6} = -\frac{3}{2}</mrow>
+</md></p>
+<p>Point-slope, using <m>(4, -3)</m>: <m>y + 3 = -\frac{3}{2}(x - 4)</m>.</p>
+<p>Slope-intercept: <m>y + 3 = -\frac{3}{2}x + 6</m>, so <m>y = -\frac{3}{2}x + 3</m>.</p>
+<p>Check: <m>-\frac{3}{2}(10) + 3 = -12</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p><m>(-3, 4)</m> and <m>(5, 4)</m></p>
+</statement>
+<answer>
+<p><m>m = \dfrac{4 - 4}{5 - (-3)} = \dfrac{0}{8} = 0</m>, so the line is horizontal.</p>
+<p>Point-slope: <m>y - 4 = 0(x + 3)</m>. Slope-intercept: <m>y = 4</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT3: increasing context from two facts -->
+<exercise xml:id="xr124-lt3-venue">
+<introduction>
+<p>An event hall charges a flat cleaning fee plus the same amount for each hour the hall is rented. A <m>3</m>-hour event costs <m>\$640</m> in total, and an <m>8</m>-hour event costs <m>\$1{,}415</m> in total. Let <m>C(x)</m> be the total cost, in dollars, of renting the hall for <m>x</m> hours.</p>
+</introduction>
+
+<task workspace="1.75in">
+<statement>
+<p>Find a formula for <m>C(x)</m>.</p>
+</statement>
+<answer>
+<p>The two facts are the points <m>(3, 640)</m> and <m>(8, 1415)</m>.<md>
+<mrow>m = \frac{1415 - 640}{8 - 3} = \frac{775}{5} = 155</mrow>
+</md></p>
+<p>Point-slope: <m>C - 640 = 155(x - 3)</m>, so <m>C = 155x - 465 + 640</m>, which gives<md>
+<mrow>C(x) = 155x + 175</mrow>
+</md></p>
+<p>Check: <m>C(8) = 1240 + 175 = 1415</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Write a sentence explaining what the slope of <m>C</m> means in this context. Include units.</p>
+</statement>
+<answer>
+<p>Each additional hour of renting the hall adds <m>\$155</m> to the total cost.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>What does the vertical intercept of <m>C</m> mean in this context?</p>
+</statement>
+<answer>
+<p>The vertical intercept, <m>\$175</m>, is the cleaning fee: the cost before any hours are added.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT3: decreasing context from two facts -->
+<exercise xml:id="xr124-lt3-propane">
+<introduction>
+<p>A farm uses propane from a large tank at a steady rate. Six days after the tank is refilled, it holds <m>382</m> gallons. Twenty days after it is refilled, it holds <m>158</m> gallons. Let <m>G(x)</m> be the amount of propane in the tank, in gallons, <m>x</m> days after it is refilled.</p>
+</introduction>
+
+<task workspace="1.75in">
+<statement>
+<p>Find a formula for <m>G(x)</m>.</p>
+</statement>
+<answer>
+<p>Use the points <m>(6, 382)</m> and <m>(20, 158)</m>.<md>
+<mrow>m = \frac{158 - 382}{20 - 6} = \frac{-224}{14} = -16</mrow>
+</md></p>
+<p><m>G - 382 = -16(x - 6)</m>, so <m>G = -16x + 96 + 382</m>, which gives<md>
+<mrow>G(x) = -16x + 478</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Explain what the slope and the vertical intercept of <m>G</m> mean in this context. Include units.</p>
+</statement>
+<answer>
+<p>Slope: the farm uses <m>16</m> gallons of propane each day. Vertical intercept: right after it is refilled, the tank holds <m>478</m> gallons.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>How many days after it is refilled will the tank be empty?</p>
+</statement>
+<answer>
+<p><m>-16x + 478 = 0</m> gives <m>x = \frac{478}{16} \approx 29.9</m>. The tank will be empty a little less than <m>30</m> days after it is refilled.</p>
+</answer>
+</task>
+</exercise>
+</page>
+</worksheet>

@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="xr124-lt11">
+<title>LT11: Right Triangles</title>
+<introduction>
+<p>On the final, this learning target is one question. You use two sides of a right triangle to find the third side, several trig values as fractions, and both acute angles, and then you solve one application problem. Use degree mode. <m>\sin(\theta) = \frac{\text{opp}}{\text{hyp}}</m>, <m>\cos(\theta) = \frac{\text{adj}}{\text{hyp}}</m>, <m>\tan(\theta) = \frac{\text{opp}}{\text{adj}}</m>, and <m>\csc</m>, <m>\sec</m>, and <m>\cot</m> are their reciprocals. <m>a^2 + b^2 = c^2</m>, where <m>c</m> is the hypotenuse, and the two acute angles add to <m>90^\circ</m>.</p>
+</introduction>
+
+<page>
+<!-- LT11: missing leg -->
+<exercise xml:id="xr124-lt11-tri-1">
+<introduction>
+<p>In the right triangle below, the right angle is at <m>C</m>.</p>
+<image width="40%">
+<shortdescription>A right triangle with legs 28 and b and hypotenuse 53.</shortdescription>
+<description>
+<p>Right triangle with the right angle at C in the lower left, A at the lower right, and B at the top. The vertical leg from C to B has length 28, the horizontal leg from C to A is labeled b, and the hypotenuse from A to B has length 53.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr124-lt11-tri-1">
+<diagram dimensions="(360,250)" margins="5">
+<coordinates bbox="(-5.4,-5.4,50.4,33.4)">
+<line endpoints="((0,0),(45,0))" stroke="black" thickness="2"/>
+<line endpoints="((0,0),(0,28))" stroke="black" thickness="2"/>
+<line endpoints="((0,28),(45,0))" stroke="#0072CE" thickness="2"/>
+<line endpoints="((2.7,0),(2.7,2.7))" stroke="black"/>
+<line endpoints="((0,2.7),(2.7,2.7))" stroke="black"/>
+<label anchor="(47.475,-2.475)"><m>A</m></label>
+<label anchor="(-2.475,30.475)"><m>B</m></label>
+<label anchor="(-2.475,-2.475)"><m>C</m></label>
+<label anchor="(-2.97,14)"><m>28</m></label>
+<label anchor="(22.5,-2.97)"><m>b</m></label>
+<label anchor="(24.975,16.475)"><m>53</m></label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>Find <m>b</m>.</p>
+</statement>
+<answer>
+<p><md>
+<mrow>28^2 + b^2 \amp= 53^2</mrow>
+<mrow>784 + b^2 \amp= 2809</mrow>
+<mrow>b^2 \amp= 2025</mrow>
+<mrow>b \amp= 45</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find <m>\sin(A)</m>, <m>\sec(A)</m>, <m>\tan(B)</m>, and <m>\cot(B)</m> as fractions.</p>
+</statement>
+<answer>
+<p>From <m>A</m>, the opposite side is <m>28</m> and the adjacent side is <m>45</m>. From <m>B</m>, the opposite side is <m>45</m> and the adjacent side is <m>28</m>.</p>
+<p><m>\sin(A) = \frac{28}{53}</m>, <m>\sec(A) = \frac{53}{45}</m>, <m>\tan(B) = \frac{45}{28}</m>, <m>\cot(B) = \frac{28}{45}</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find angles <m>A</m> and <m>B</m> in degrees, rounded to two decimal places.</p>
+</statement>
+<answer>
+<p><m>A = \sin^{-1}\left(\frac{28}{53}\right) \approx 31.89^\circ</m>, and <m>B = 90^\circ - A \approx 58.11^\circ</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT11: missing hypotenuse -->
+<exercise xml:id="xr124-lt11-tri-2">
+<introduction>
+<p>In the right triangle below, the right angle is at <m>C</m>.</p>
+<image width="45%">
+<shortdescription>A right triangle with legs 12 and 35 and hypotenuse c.</shortdescription>
+<description>
+<p>Right triangle with the right angle at C in the lower left, A at the lower right, and B at the top. The vertical leg from C to B has length 12, the horizontal leg from C to A has length 35, and the hypotenuse from A to B is labeled c.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr124-lt11-tri-2">
+<diagram dimensions="(360,169)" margins="5">
+<coordinates bbox="(-4.2,-4.2,39.2,16.2)">
+<line endpoints="((0,0),(35,0))" stroke="black" thickness="2"/>
+<line endpoints="((0,0),(0,12))" stroke="black" thickness="2"/>
+<line endpoints="((0,12),(35,0))" stroke="#0072CE" thickness="2"/>
+<line endpoints="((2.1,0),(2.1,2.1))" stroke="black"/>
+<line endpoints="((0,2.1),(2.1,2.1))" stroke="black"/>
+<label anchor="(36.925,-1.925)"><m>A</m></label>
+<label anchor="(-1.925,13.925)"><m>B</m></label>
+<label anchor="(-1.925,-1.925)"><m>C</m></label>
+<label anchor="(-2.31,6)"><m>12</m></label>
+<label anchor="(17.5,-2.31)"><m>35</m></label>
+<label anchor="(19.425,7.925)"><m>c</m></label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>Find <m>c</m>.</p>
+</statement>
+<answer>
+<p><m>c^2 = 12^2 + 35^2 = 144 + 1225 = 1369</m>, so <m>c = 37</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find <m>\cos(A)</m>, <m>\csc(A)</m>, <m>\sin(B)</m>, and <m>\cot(B)</m> as fractions.</p>
+</statement>
+<answer>
+<p><m>\cos(A) = \frac{35}{37}</m>, <m>\csc(A) = \frac{37}{12}</m>, <m>\sin(B) = \frac{35}{37}</m>, <m>\cot(B) = \frac{12}{35}</m>.</p>
+<p>Notice that <m>\cos(A) = \sin(B)</m>. The side adjacent to <m>A</m> is the side opposite <m>B</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find angles <m>A</m> and <m>B</m> in degrees, rounded to two decimal places.</p>
+</statement>
+<answer>
+<p><m>A = \tan^{-1}\left(\frac{12}{35}\right) \approx 18.92^\circ</m>, and <m>B \approx 90^\circ - 18.92^\circ = 71.08^\circ</m>.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT11: one angle and the hypotenuse -->
+<exercise xml:id="xr124-lt11-tri-3">
+<introduction>
+<p>In the right triangle below, the right angle is at <m>C</m>, angle <m>A</m> is <m>52^\circ</m>, and the hypotenuse is <m>18</m>.</p>
+<image width="40%">
+<shortdescription>A right triangle with a 52 degree angle at A, hypotenuse 18, and legs a and b.</shortdescription>
+<description>
+<p>Right triangle with the right angle at C in the lower left, A at the lower right, and B at the top. The angle at A is marked 52 degrees. The vertical leg from C to B is labeled a, the horizontal leg from C to A is labeled b, and the hypotenuse has length 18.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr124-lt11-tri-3">
+<diagram dimensions="(360,437)" margins="5">
+<coordinates bbox="(-1.7021,-1.7021,12.784,15.8863)">
+<line endpoints="((0,0),(11.0819,0))" stroke="black" thickness="2"/>
+<line endpoints="((0,0),(0,14.1842))" stroke="black" thickness="2"/>
+<line endpoints="((0,14.1842),(11.0819,0))" stroke="#0072CE" thickness="2"/>
+<line endpoints="((0.851052,0),(0.851052,0.851052))" stroke="black"/>
+<line endpoints="((0,0.851052),(0.851052,0.851052))" stroke="black"/>
+<label anchor="(11.862,-0.780131)"><m>A</m></label>
+<label anchor="(-0.780131,14.9643)"><m>B</m></label>
+<label anchor="(-0.780131,-0.780131)"><m>C</m></label>
+<label anchor="(-0.936157,7.0921)"><m>a</m></label>
+<label anchor="(5.54095,-0.936157)"><m>b</m></label>
+<label anchor="(6.32108,7.87223)"><m>18</m></label>
+<label anchor="(8.48191,0.9)"><m>52^\circ</m></label>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+
+<task workspace="1.25in">
+<statement>
+<p>Find <m>a</m>, <m>b</m>, and angle <m>B</m>. Round to two decimal places.</p>
+</statement>
+<answer>
+<p><m>a</m> is opposite <m>A</m>: <m>\sin(52^\circ) = \frac{a}{18}</m>, so <m>a = 18\sin(52^\circ) \approx 14.18</m>.</p>
+<p><m>b</m> is adjacent to <m>A</m>: <m>\cos(52^\circ) = \frac{b}{18}</m>, so <m>b = 18\cos(52^\circ) \approx 11.08</m>.</p>
+<p><m>B = 90^\circ - 52^\circ = 38^\circ</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT11: applications -->
+<exercise xml:id="xr124-lt11-apps">
+<introduction>
+<p>Draw a picture for each problem. Round each answer to two decimal places.</p>
+</introduction>
+
+<task workspace="1.5in">
+<statement>
+<p>A <m>24</m>-foot ladder leans against a wall and makes a <m>71^\circ</m> angle with the level ground. How high up the wall does the ladder reach?</p>
+</statement>
+<answer>
+<p>The ladder is the hypotenuse, and the height on the wall is opposite the <m>71^\circ</m> angle.<md>
+<mrow>\sin(71^\circ) \amp= \frac{h}{24}</mrow>
+<mrow>h \amp= 24\sin(71^\circ) \approx 22.69 \text{ feet}</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p>A wheelchair ramp rises <m>2.5</m> feet over a horizontal distance of <m>30</m> feet. What angle does the ramp make with the ground?</p>
+</statement>
+<answer>
+<p>The rise is opposite the angle and the horizontal distance is adjacent to it.<md>
+<mrow>\theta = \tan^{-1}\left(\frac{2.5}{30}\right) \approx 4.76^\circ</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p>From a point on level ground <m>120</m> feet from the base of a building, the angle of elevation to the top of the building is <m>38^\circ</m>. How tall is the building?</p>
+</statement>
+<answer>
+<p>The height is opposite the angle and the <m>120</m> feet is adjacent to it.<md>
+<mrow>\tan(38^\circ) \amp= \frac{h}{120}</mrow>
+<mrow>h \amp= 120\tan(38^\circ) \approx 93.75 \text{ feet}</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p>A zip line cable is <m>250</m> feet long and drops <m>40</m> feet from start to finish. What angle does the cable make with the horizontal?</p>
+</statement>
+<answer>
+<p>The cable is the hypotenuse and the drop is opposite the angle.<md>
+<mrow>\theta = \sin^{-1}\left(\frac{40}{250}\right) \approx 9.21^\circ</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p>A <m>9</m>-foot rope runs from the top of a tent pole to a stake in the ground <m>4</m> feet from the base of the pole. What angle does the rope make with the ground?</p>
+</statement>
+<answer>
+<p>The rope is the hypotenuse and the <m>4</m> feet along the ground is adjacent to the angle.<md>
+<mrow>\theta = \cos^{-1}\left(\frac{4}{9}\right) \approx 63.61^\circ</mrow>
+</md></p>
+</answer>
+</task>
+</exercise>
+</page>
+</worksheet>

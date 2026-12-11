@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="xr124-lt5">
+<title>LT5: Inverses</title>
+<introduction>
+<p>On the final, this learning target is one question. You decide which of two functions in a table has an inverse and explain how you know, evaluate that inverse at two outputs, and find a formula for the inverse of a linear function. A function has an inverse when no two different inputs share an output. <m>f^{-1}(b) = a</m> means <m>f(a) = b</m>, so in a table, look for <m>b</m> in the output row. For a formula, write <m>y = f(x)</m>, switch <m>x</m> and <m>y</m>, and solve for <m>y</m>.</p>
+</introduction>
+
+<page>
+<!-- LT5: inverses from a table -->
+<exercise xml:id="xr124-lt5-table">
+<introduction>
+<p>The table gives some values of <m>p</m> and <m>q</m>.</p>
+<tabular halign="center">
+<col right="major"/>
+<col/>
+<col/>
+<col/>
+<col/>
+<col/>
+<col/>
+<row bottom="minor">
+<cell><m>x</m></cell>
+<cell><m>-2</m></cell>
+<cell><m>-1</m></cell>
+<cell><m>0</m></cell>
+<cell><m>1</m></cell>
+<cell><m>2</m></cell>
+<cell><m>3</m></cell>
+</row>
+<row bottom="minor">
+<cell><m>p(x)</m></cell>
+<cell><m>4</m></cell>
+<cell><m>-3</m></cell>
+<cell><m>2</m></cell>
+<cell><m>0</m></cell>
+<cell><m>-1</m></cell>
+<cell><m>4</m></cell>
+</row>
+<row>
+<cell><m>q(x)</m></cell>
+<cell><m>3</m></cell>
+<cell><m>0</m></cell>
+<cell><m>-4</m></cell>
+<cell><m>1</m></cell>
+<cell><m>6</m></cell>
+<cell><m>-2</m></cell>
+</row>
+</tabular>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>Which of <m>p</m> or <m>q</m> has an inverse? Explain how you know.</p>
+</statement>
+<answer>
+<p><m>q</m> has an inverse. Every output of <m>q</m> comes from exactly one input.</p>
+<p><m>p</m> does not, because <m>p(-2) = 4</m> and <m>p(3) = 4</m>. Two different inputs share the output <m>4</m>, so the inverse would not know whether to send <m>4</m> back to <m>-2</m> or to <m>3</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>For the function that has an inverse, find its inverse evaluated at <m>6</m>.</p>
+</statement>
+<answer>
+<p>Find <m>6</m> in the <m>q</m> row: <m>q(2) = 6</m>, so <m>q^{-1}(6) = 2</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>For the same function, find its inverse evaluated at <m>-4</m>.</p>
+</statement>
+<answer>
+<p><m>q(0) = -4</m>, so <m>q^{-1}(-4) = 0</m>.</p>
+<p>Watch for looking up <m>-4</m> in the <m>x</m> row. The inverse takes an output of <m>q</m> as its input.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Find <m>q^{-1}(3)</m> and <m>q(q^{-1}(1))</m>.</p>
+</statement>
+<answer>
+<p><m>q(-2) = 3</m>, so <m>q^{-1}(3) = -2</m>.</p>
+<p><m>q^{-1}(1) = 1</m>, since <m>q(1) = 1</m>, and then <m>q(1) = 1</m>. A function undoes its inverse, so <m>q(q^{-1}(1))</m> is always <m>1</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT5: inverse formulas -->
+<exercise xml:id="xr124-lt5-formulas">
+<introduction>
+<p>Find a formula for the inverse of each linear function. Check your answer.</p>
+</introduction>
+
+<task workspace="1.5in">
+<statement>
+<p><m>r(x) = \frac{3}{4}x - 6</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>y \amp= \tfrac{3}{4}x - 6</mrow>
+<mrow>x \amp= \tfrac{3}{4}y - 6 \amp\amp \text{switch } x \text{ and } y</mrow>
+<mrow>x + 6 \amp= \tfrac{3}{4}y</mrow>
+<mrow>\tfrac{4}{3}(x + 6) \amp= y</mrow>
+</md></p>
+<p><m>r^{-1}(x) = \frac{4}{3}x + 8</m>. Check: <m>r(r^{-1}(x)) = \frac{3}{4}\left(\frac{4}{3}x + 8\right) - 6 = x + 6 - 6 = x</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.5in">
+<statement>
+<p><m>h(x) = -2x + 9</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>x \amp= -2y + 9 \amp\amp \text{switch } x \text{ and } y</mrow>
+<mrow>x - 9 \amp= -2y</mrow>
+<mrow>\frac{x - 9}{-2} \amp= y</mrow>
+</md></p>
+<p><m>h^{-1}(x) = -\frac{1}{2}x + \frac{9}{2}</m>. Check with a number: <m>h(1) = 7</m>, and <m>h^{-1}(7) = -\frac{7}{2} + \frac{9}{2} = 1</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>k(x) = \dfrac{x + 5}{3}</m></p>
+</statement>
+<answer>
+<p><md>
+<mrow>x \amp= \frac{y + 5}{3} \amp\amp \text{switch } x \text{ and } y</mrow>
+<mrow>3x \amp= y + 5</mrow>
+<mrow>3x - 5 \amp= y</mrow>
+</md></p>
+<p><m>k^{-1}(x) = 3x - 5</m>. The inverse undoes the steps of <m>k</m> in reverse order: <m>k</m> adds <m>5</m> and then divides by <m>3</m>, so the inverse multiplies by <m>3</m> and then subtracts <m>5</m>.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT5: inverse in context -->
+<exercise xml:id="xr124-lt5-temperature">
+<introduction>
+<p>The function <m>F(x) = 1.8x + 32</m> converts a temperature of <m>x</m> degrees Celsius to degrees Fahrenheit.</p>
+</introduction>
+
+<task workspace="1.25in">
+<statement>
+<p>Find a formula for <m>F^{-1}(x)</m>. What does the inverse do?</p>
+</statement>
+<answer>
+<p>Switch and solve: <m>x = 1.8y + 32</m>, so <m>y = \dfrac{x - 32}{1.8}</m>. The inverse is <m>F^{-1}(x) = \dfrac{x - 32}{1.8}</m>.</p>
+<p>It converts a temperature in degrees Fahrenheit back to degrees Celsius.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find <m>F^{-1}(77)</m> and explain what it means.</p>
+</statement>
+<answer>
+<p><m>F^{-1}(77) = \dfrac{77 - 32}{1.8} = \dfrac{45}{1.8} = 25</m>. A temperature of <m>77</m> degrees Fahrenheit is <m>25</m> degrees Celsius.</p>
+</answer>
+</task>
+</exercise>
+</page>
+</worksheet>

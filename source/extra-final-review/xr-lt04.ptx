@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="xr124-lt4">
+<title>LT4: Composition</title>
+<introduction>
+<p>On the final, this learning target is one question. You evaluate compositions from a table, then find <m>f(g(x))</m> from formulas and simplify. <m>(f \circ g)(x) = f(g(x))</m>: work from the inside out, finding <m>g(x)</m> first. With formulas, replace every <m>x</m> in <m>f</m> with <m>g(x)</m> in parentheses, then simplify. Remember that <m>(x + c)^2 = x^2 + 2cx + c^2</m>.</p>
+</introduction>
+
+<page>
+<!-- LT4: composition from a table -->
+<exercise xml:id="xr124-lt4-table">
+<introduction>
+<p>The table gives some values of <m>f</m> and <m>g</m>.</p>
+<tabular halign="center">
+<col right="major"/>
+<col/>
+<col/>
+<col/>
+<col/>
+<col/>
+<col/>
+<row bottom="minor">
+<cell><m>x</m></cell>
+<cell><m>-2</m></cell>
+<cell><m>-1</m></cell>
+<cell><m>0</m></cell>
+<cell><m>1</m></cell>
+<cell><m>2</m></cell>
+<cell><m>3</m></cell>
+</row>
+<row bottom="minor">
+<cell><m>f(x)</m></cell>
+<cell><m>1</m></cell>
+<cell><m>3</m></cell>
+<cell><m>-2</m></cell>
+<cell><m>0</m></cell>
+<cell><m>-1</m></cell>
+<cell><m>2</m></cell>
+</row>
+<row>
+<cell><m>g(x)</m></cell>
+<cell><m>2</m></cell>
+<cell><m>0</m></cell>
+<cell><m>3</m></cell>
+<cell><m>-2</m></cell>
+<cell><m>1</m></cell>
+<cell><m>-1</m></cell>
+</row>
+</tabular>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>Find <m>(f \circ g)(2)</m>.</p>
+</statement>
+<answer>
+<p>Inside first: <m>g(2) = 1</m>. Then <m>f(1) = 0</m>. So <m>(f \circ g)(2) = 0</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Find <m>g(f(-1))</m>.</p>
+</statement>
+<answer>
+<p><m>f(-1) = 3</m>, then <m>g(3) = -1</m>. So <m>g(f(-1)) = -1</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Find <m>f(f(0))</m>.</p>
+</statement>
+<answer>
+<p><m>f(0) = -2</m>, then <m>f(-2) = 1</m>. So <m>f(f(0)) = 1</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Find <m>(g \circ f)(1)</m> and <m>(f \circ g)(1)</m>. Are they the same?</p>
+</statement>
+<answer>
+<p><m>(g \circ f)(1) = g(f(1)) = g(0) = 3</m>.</p>
+<p><m>(f \circ g)(1) = f(g(1)) = f(-2) = 1</m>.</p>
+<p>They are not the same. The order of a composition matters.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find the value of <m>x</m> that makes <m>f(g(x)) = 3</m>.</p>
+</statement>
+<answer>
+<p>Work from the outside in. In the <m>f</m> row, the output <m>3</m> comes from <m>f(-1)</m>, so <m>g(x)</m> must be <m>-1</m>. In the <m>g</m> row, <m>g(3) = -1</m>, so <m>x = 3</m>.</p>
+<p>Check: <m>f(g(3)) = f(-1) = 3</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT4: composition from formulas -->
+<exercise xml:id="xr124-lt4-formulas">
+<introduction>
+<p>Find each composition and simplify.</p>
+</introduction>
+
+<task workspace="1.75in">
+<statement>
+<p>Let <m>f(x) = 2x^2 - x + 3</m> and <m>g(x) = x + 4</m>. Find <m>f(g(x))</m>.</p>
+</statement>
+<answer>
+<p><md>
+<mrow>f(g(x)) \amp= 2(x + 4)^2 - (x + 4) + 3</mrow>
+<mrow>\amp= 2(x^2 + 8x + 16) - x - 4 + 3</mrow>
+<mrow>\amp= 2x^2 + 16x + 32 - x - 1</mrow>
+<mrow>\amp= 2x^2 + 15x + 31</mrow>
+</md></p>
+<p>Check with <m>x = 0</m>: <m>g(0) = 4</m> and <m>f(4) = 32 - 4 + 3 = 31</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>With the same <m>f</m> and <m>g</m>, find <m>g(f(x))</m>.</p>
+</statement>
+<answer>
+<p><m>g</m> adds <m>4</m> to whatever goes in, so<md>
+<mrow>g(f(x)) = (2x^2 - x + 3) + 4 = 2x^2 - x + 7</mrow>
+</md></p>
+</answer>
+</task>
+
+<task workspace="1.75in">
+<statement>
+<p>Let <m>f(x) = 3x^2 + 2x - 4</m> and <m>g(x) = x - 5</m>. Find <m>f(g(x))</m>.</p>
+</statement>
+<answer>
+<p><md>
+<mrow>f(g(x)) \amp= 3(x - 5)^2 + 2(x - 5) - 4</mrow>
+<mrow>\amp= 3(x^2 - 10x + 25) + 2x - 10 - 4</mrow>
+<mrow>\amp= 3x^2 - 30x + 75 + 2x - 14</mrow>
+<mrow>\amp= 3x^2 - 28x + 61</mrow>
+</md></p>
+<p>Watch for <m>(x - 5)^2 = x^2 + 25</m>. The middle term <m>-10x</m> is easy to lose.</p>
+</answer>
+</task>
+
+<task workspace="1.75in">
+<statement>
+<p>Let <m>f(x) = x^2 + 5x</m> and <m>g(x) = 3x - 1</m>. Find <m>f(g(x))</m>, then use your answer to find <m>(f \circ g)(2)</m>.</p>
+</statement>
+<answer>
+<p><md>
+<mrow>f(g(x)) \amp= (3x - 1)^2 + 5(3x - 1)</mrow>
+<mrow>\amp= 9x^2 - 6x + 1 + 15x - 5</mrow>
+<mrow>\amp= 9x^2 + 9x - 4</mrow>
+</md></p>
+<p><m>(f \circ g)(2) = 9(4) + 9(2) - 4 = 50</m>. Check from the inside out: <m>g(2) = 5</m> and <m>f(5) = 25 + 25 = 50</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+</worksheet>

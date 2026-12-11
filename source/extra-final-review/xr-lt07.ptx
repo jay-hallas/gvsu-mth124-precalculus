@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="xr124-lt7">
+<title>LT7: Formulas for Circular Functions</title>
+<introduction>
+<p>On the final, this learning target is one question about something that turns or repeats, with no picture given. You decide where the model starts, find the maximum, minimum, midline, amplitude, period, and <m>B</m>, and write the formula. Draw a picture before you start. Use <m>y = A \cdot (\text{base function}) + k</m> with amplitude <m>A</m>, midline <m>y = k</m>, and <m>B = \dfrac{2\pi}{\text{period}}</m>. Start at the maximum: <m>\cos(Bx)</m>. Start at the minimum: <m>-\cos(Bx)</m>. On the midline going up: <m>\sin(Bx)</m>. On the midline going down: <m>-\sin(Bx)</m>. Use radian mode.</p>
+</introduction>
+
+<page>
+<!-- LT7: starts at the maximum -->
+<exercise xml:id="xr124-lt7-pinwheel">
+<introduction>
+<p><em>This problem does not include a picture. Draw one before you start.</em></p>
+<p>The center of a pinwheel is <m>30</m> inches above the ground, and the tip of each blade is <m>5</m> inches from the center. The pinwheel spins steadily and makes one full turn every <m>0.5</m> seconds. At <m>x = 0</m>, the tip of one blade points straight up. Let <m>h(x)</m> be the height of that blade tip above the ground, in inches, <m>x</m> seconds after it points straight up.</p>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>At <m>x = 0</m>, where does the model start? Which base function matches?</p>
+</statement>
+<answer>
+<p>Pointing straight up is as high as the tip gets, so the model starts at the maximum. The base function is <m>\cos(Bx)</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find the maximum and minimum heights of the tip. Use them to find the midline and the amplitude.</p>
+</statement>
+<answer>
+<p>Maximum: <m>30 + 5 = 35</m> inches. Minimum: <m>30 - 5 = 25</m> inches.</p>
+<p>Midline: <m>y = 30</m>, the height of the center. Amplitude: <m>5</m>, the length from the center to the tip.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find the period and <m>B</m>, then write a formula for <m>h(x)</m>.</p>
+</statement>
+<answer>
+<p>Period: <m>0.5</m> seconds. <m>B = \dfrac{2\pi}{0.5} = 4\pi</m>.<md>
+<mrow>h(x) = 5\cos(4\pi x) + 30</mrow>
+</md></p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT7: starts at the minimum -->
+<exercise xml:id="xr124-lt7-carousel">
+<introduction>
+<p><em>This problem does not include a picture. Draw one before you start.</em></p>
+<p>On a carousel, a horse moves smoothly up and down as the ride turns. Its saddle is <m>5.5</m> feet above the platform at its highest and <m>2.5</m> feet above the platform at its lowest, and it completes one full up-and-down cycle every <m>6</m> seconds. At <m>x = 0</m>, the saddle is at its lowest point. Let <m>h(x)</m> be the height of the saddle above the platform, in feet, <m>x</m> seconds after it is at its lowest point.</p>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>At <m>x = 0</m>, where does the model start? Which base function matches?</p>
+</statement>
+<answer>
+<p>The model starts at the minimum, so the base function is <m>-\cos(Bx)</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find the midline and the amplitude.</p>
+</statement>
+<answer>
+<p>Midline: <m>y = \frac{5.5 + 2.5}{2} = 4</m>. Amplitude: <m>\frac{5.5 - 2.5}{2} = 1.5</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find the period and <m>B</m>, then write a formula for <m>h(x)</m>.</p>
+</statement>
+<answer>
+<p>Period: <m>6</m> seconds. <m>B = \dfrac{2\pi}{6} = \dfrac{\pi}{3}</m>.<md>
+<mrow>h(x) = -1.5\cos\left(\frac{\pi}{3}x\right) + 4</mrow>
+</md></p>
+<p>Check: <m>h(0) = -1.5 + 4 = 2.5</m>, the lowest height, and <m>h(3) = -1.5\cos(\pi) + 4 = 5.5</m>, the highest, half a period later.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT7: midline going down -->
+<exercise xml:id="xr124-lt7-bike">
+<introduction>
+<p><em>This problem does not include a picture. Draw one before you start.</em></p>
+<p>A bicycle is turned upside down for a repair, and its front wheel is spun at a steady speed. The hub of the wheel is <m>30</m> inches above the floor, and the valve stem is <m>13</m> inches from the hub. The wheel makes one full turn every <m>0.8</m> seconds. At <m>x = 0</m>, the valve stem is level with the hub and moving down. Let <m>h(x)</m> be the height of the valve stem above the floor, in inches, <m>x</m> seconds after that moment.</p>
+</introduction>
+
+<task workspace="0.75in">
+<statement>
+<p>At <m>x = 0</m>, where does the model start? Which base function matches?</p>
+</statement>
+<answer>
+<p>Level with the hub means on the midline, and it is moving down. The base function is <m>-\sin(Bx)</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find the maximum, minimum, midline, and amplitude.</p>
+</statement>
+<answer>
+<p>Maximum: <m>30 + 13 = 43</m> inches. Minimum: <m>30 - 13 = 17</m> inches. Midline: <m>y = 30</m>. Amplitude: <m>13</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Find the period and <m>B</m>, then write a formula for <m>h(x)</m>.</p>
+</statement>
+<answer>
+<p>Period: <m>0.8</m> seconds. <m>B = \dfrac{2\pi}{0.8} = 2.5\pi</m>.<md>
+<mrow>h(x) = -13\sin(2.5\pi x) + 30</mrow>
+</md></p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT7: midline going up, not a wheel -->
+<exercise xml:id="xr124-lt7-temperature">
+<introduction>
+<p>On a spring day, the temperature in a city rises and falls between a low of <m>52</m> degrees Fahrenheit at 3 a.m. and a high of <m>70</m> degrees Fahrenheit at 3 p.m., and the pattern repeats every <m>24</m> hours. Let <m>T(x)</m> be the temperature, in degrees Fahrenheit, <m>x</m> hours after 9 a.m.</p>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>At 9 a.m., where is the temperature in its cycle? Which base function matches?</p>
+</statement>
+<answer>
+<p>9 a.m. is halfway between the low at 3 a.m. and the high at 3 p.m., so the temperature is on the midline and rising. The base function is <m>\sin(Bx)</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p>Write a formula for <m>T(x)</m>.</p>
+</statement>
+<answer>
+<p>Midline: <m>y = \frac{70 + 52}{2} = 61</m>. Amplitude: <m>\frac{70 - 52}{2} = 9</m>. Period: <m>24</m> hours, so <m>B = \frac{2\pi}{24} = \frac{\pi}{12}</m>.<md>
+<mrow>T(x) = 9\sin\left(\frac{\pi}{12}x\right) + 61</mrow>
+</md></p>
+<p>Check: 3 p.m. is <m>x = 6</m>, and <m>T(6) = 9\sin\left(\frac{\pi}{2}\right) + 61 = 70</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.75in">
+<statement>
+<p>Use your formula to find the temperature at 1 p.m.</p>
+</statement>
+<answer>
+<p>1 p.m. is <m>x = 4</m>. <m>T(4) = 9\sin\left(\frac{\pi}{3}\right) + 61 \approx 9(0.866) + 61 \approx 68.79</m> degrees Fahrenheit. Make sure your calculator is in radian mode.</p>
+</answer>
+</task>
+</exercise>
+</page>
+</worksheet>

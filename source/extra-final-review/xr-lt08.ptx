@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="xr124-lt8">
+<title>LT8: Exponential Functions</title>
+<introduction>
+<p>On the final, this learning target is one question. You find an exponential formula <m>f(x) = a \cdot b^x</m> through two points, then work a percent growth or decay problem: explain where the factor <m>b</m> comes from, write the formula, and evaluate it. With two points, plug both in, divide one equation by the other to cancel <m>a</m>, and solve for <m>b</m>. Then substitute back to find <m>a</m>. For a percent written as a decimal <m>r</m>, growth gives <m>b = 1 + r</m> and decay gives <m>b = 1 - r</m>.</p>
+</introduction>
+
+<page>
+<!-- LT8: formula through two points -->
+<exercise xml:id="xr124-lt8-points">
+<introduction>
+<p>Find a formula for the exponential function <m>f(x) = a \cdot b^x</m> whose graph passes through the given points. Show how you find <m>b</m> and how you find <m>a</m>.</p>
+</introduction>
+
+<task workspace="1.75in">
+<statement>
+<p><m>(1, 18)</m> and <m>(3, 162)</m></p>
+</statement>
+<answer>
+<p>The points give <m>ab = 18</m> and <m>ab^3 = 162</m>. Divide the second equation by the first:<md>
+<mrow>\frac{ab^3}{ab} = \frac{162}{18} \quad\Longrightarrow\quad b^2 = 9 \quad\Longrightarrow\quad b = 3</mrow>
+</md></p>
+<p>Then <m>a(3) = 18</m>, so <m>a = 6</m>. The formula is <m>f(x) = 6 \cdot 3^x</m>.</p>
+<p>Check: <m>6 \cdot 3^3 = 162</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.75in">
+<statement>
+<p><m>(2, 400)</m> and <m>(4, 100)</m></p>
+</statement>
+<answer>
+<p>The points give <m>ab^2 = 400</m> and <m>ab^4 = 100</m>. Dividing,<md>
+<mrow>b^2 = \frac{100}{400} = \frac{1}{4} \quad\Longrightarrow\quad b = \frac{1}{2}</mrow>
+</md></p>
+<p>Then <m>a\left(\frac{1}{4}\right) = 400</m>, so <m>a = 1600</m>. The formula is <m>f(x) = 1600(0.5)^x</m>. The outputs are getting smaller, so it makes sense that <m>b</m> is less than <m>1</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.75in">
+<statement>
+<p><m>(-1, 2)</m> and <m>(2, 128)</m></p>
+</statement>
+<answer>
+<p>The points give <m>ab^{-1} = 2</m> and <m>ab^2 = 128</m>. Dividing, the exponents subtract: <m>2 - (-1) = 3</m>.<md>
+<mrow>b^3 = \frac{128}{2} = 64 \quad\Longrightarrow\quad b = \sqrt[3]{64} = 4</mrow>
+</md></p>
+<p>Then <m>\dfrac{a}{4} = 2</m>, so <m>a = 8</m>. The formula is <m>f(x) = 8 \cdot 4^x</m>.</p>
+<p>Check: <m>8 \cdot 4^2 = 128</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT8: reading the factor -->
+<exercise xml:id="xr124-lt8-factors">
+<introduction>
+<p>For each function, decide whether it shows growth or decay, and by what percent each time <m>x</m> goes up by <m>1</m>.</p>
+</introduction>
+
+<task workspace="0.5in">
+<statement>
+<p><m>f(x) = 250(0.92)^x</m></p>
+</statement>
+<answer>
+<p>Decay. <m>1 - 0.92 = 0.08</m>, so it decreases by <m>8\%</m> each time.</p>
+</answer>
+</task>
+
+<task workspace="0.5in">
+<statement>
+<p><m>g(x) = 40(1.15)^x</m></p>
+</statement>
+<answer>
+<p>Growth. <m>1.15 - 1 = 0.15</m>, so it increases by <m>15\%</m> each time.</p>
+</answer>
+</task>
+
+<task workspace="0.5in">
+<statement>
+<p><m>h(x) = 3000(1.004)^x</m></p>
+</statement>
+<answer>
+<p>Growth of <m>0.4\%</m> each time, since <m>1.004 - 1 = 0.004</m>.</p>
+</answer>
+</task>
+
+<task workspace="0.5in">
+<statement>
+<p><m>k(x) = 75(0.6)^x</m></p>
+</statement>
+<answer>
+<p>Decay of <m>40\%</m> each time, since <m>1 - 0.6 = 0.4</m>. Watch for reading this as <m>60\%</m> decay; <m>0.6</m> is the part that remains.</p>
+</answer>
+</task>
+</exercise>
+
+<!-- LT8: percent growth -->
+<exercise xml:id="xr124-lt8-savings">
+<introduction>
+<p>A savings account starts with <m>\$2{,}500</m> and earns <m>4\%</m> interest each year. Let <m>V(x)</m> be the value of the account, in dollars, <m>x</m> years after it is opened.</p>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>What is the growth factor <m>b</m>? Explain in a complete sentence where it comes from.</p>
+</statement>
+<answer>
+<p><m>b = 1.04</m>. Each year the account keeps all of its value, which is <m>100\%</m>, and gains <m>4\%</m> more, so it is multiplied by <m>1 + 0.04 = 1.04</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Write a formula for <m>V(x)</m>, then find the value of the account <m>10</m> years after it is opened.</p>
+</statement>
+<answer>
+<p><m>V(x) = 2500(1.04)^x</m>, and <m>V(10) = 2500(1.04)^{10} \approx \$3{,}700.61</m>.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT8: percent decay -->
+<exercise xml:id="xr124-lt8-caffeine">
+<introduction>
+<p>A cup of coffee has <m>95</m> milligrams of caffeine. After someone drinks it, their body removes <m>13\%</m> of the caffeine that is left each hour. Let <m>A(x)</m> be the amount of caffeine in their body, in milligrams, <m>x</m> hours after they finish the coffee.</p>
+</introduction>
+
+<task workspace="1in">
+<statement>
+<p>What is the decay factor <m>b</m>? Explain in a complete sentence where it comes from.</p>
+</statement>
+<answer>
+<p><m>b = 0.87</m>. Each hour <m>13\%</m> of the caffeine is removed, so <m>100\% - 13\% = 87\%</m> of it remains, and <m>87\%</m> written as a decimal is <m>0.87</m>.</p>
+</answer>
+</task>
+
+<task workspace="1in">
+<statement>
+<p>Write a formula for <m>A(x)</m>, then find the amount of caffeine left <m>4</m> hours after the coffee is finished.</p>
+</statement>
+<answer>
+<p><m>A(x) = 95(0.87)^x</m>, and <m>A(4) = 95(0.87)^4 \approx 54.43</m> milligrams.</p>
+<p>Watch for <m>b = 0.13</m>, which would mean only <m>13\%</m> is left each hour.</p>
+</answer>
+</task>
+</exercise>
+</page>
+</worksheet>

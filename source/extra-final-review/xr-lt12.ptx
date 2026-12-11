@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="xr124-lt12">
+<title>LT12: Polynomials</title>
+<introduction>
+<p>On the final, this learning target is one question. From a factored formula, you find the zeros, the degree, the leading coefficient, and the end behavior. From a graph, you find the zeros, decide whether the degree is even or odd and whether the leading coefficient is positive or negative, and describe the end behavior. A factor <m>(x - r)</m> gives a zero at <m>x = r</m>. With no repeated factors, the degree is the number of linear factors, and the leading coefficient is the number in front when the formula is multiplied out.</p>
+<tabular halign="center" top="minor" bottom="minor" left="minor" right="minor">
+<row header="yes" bottom="minor">
+<cell right="minor"/>
+<cell right="minor">Positive leading coefficient</cell>
+<cell>Negative leading coefficient</cell>
+</row>
+<row bottom="minor">
+<cell right="minor">Even degree</cell>
+<cell right="minor">both ends up</cell>
+<cell>both ends down</cell>
+</row>
+<row>
+<cell right="minor">Odd degree</cell>
+<cell right="minor">down left, up right</cell>
+<cell>up left, down right</cell>
+</row>
+</tabular>
+</introduction>
+
+<page>
+<!-- LT12: from factored formulas -->
+<exercise xml:id="xr124-lt12-formulas">
+<introduction>
+<p>For each polynomial, find all zeros, the degree, the leading coefficient, and the end behavior.</p>
+</introduction>
+
+<task workspace="1.25in">
+<statement>
+<p><m>P(x) = -4(x + 3)(x - 2)(x - 6)</m></p>
+</statement>
+<answer>
+<p>Zeros: <m>x = -3</m>, <m>x = 2</m>, <m>x = 6</m>. Degree: <m>3</m>. Leading coefficient: <m>-4</m>.</p>
+<p>Odd degree with a negative leading coefficient: the graph goes up on the left and down on the right.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>Q(x) = -(x + 5)(x + 1)(x - 2)(x - 4)</m></p>
+</statement>
+<answer>
+<p>Zeros: <m>x = -5</m>, <m>x = -1</m>, <m>x = 2</m>, <m>x = 4</m>. Degree: <m>4</m>. Leading coefficient: <m>-1</m>.</p>
+<p>Even degree with a negative leading coefficient: both ends go down.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>R(x) = 2x(x - 7)(x + 1)(x + 8)</m></p>
+</statement>
+<answer>
+<p>Zeros: <m>x = 0</m>, <m>x = 7</m>, <m>x = -1</m>, <m>x = -8</m>. Degree: <m>4</m>. Leading coefficient: <m>2</m>.</p>
+<p>Even degree with a positive leading coefficient: both ends go up.</p>
+<p>The factor <m>x</m> counts as a linear factor and gives the zero <m>x = 0</m>.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>H(x) = -0.5(x + 2)(x - 3)</m></p>
+</statement>
+<answer>
+<p>Zeros: <m>x = -2</m>, <m>x = 3</m>. Degree: <m>2</m>. Leading coefficient: <m>-0.5</m>.</p>
+<p>Even degree with a negative leading coefficient: both ends go down. This is a parabola that opens downward.</p>
+</answer>
+</task>
+
+<task workspace="1.25in">
+<statement>
+<p><m>K(x) = (2x - 1)(x + 4)(x - 3)</m></p>
+</statement>
+<answer>
+<p>Zeros: <m>2x - 1 = 0</m> gives <m>x = \frac{1}{2}</m>, and the other factors give <m>x = -4</m> and <m>x = 3</m>. Degree: <m>3</m>.</p>
+<p>Leading coefficient: multiplying the <m>x</m> terms of the factors gives <m>2x \cdot x \cdot x = 2x^3</m>, so it is <m>2</m>.</p>
+<p>Odd degree with a positive leading coefficient: the graph goes down on the left and up on the right.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<!-- LT12: from graphs -->
+<exercise xml:id="xr124-lt12-graph-1">
+<introduction>
+<p>The graph of a polynomial <m>y = A(x)</m> is shown below. The arrows show that the graph keeps going in the same direction.</p>
+<image width="55%">
+<shortdescription>A polynomial graph with four zeros whose ends both point up.</shortdescription>
+<description>
+<p>A smooth curve that comes down from the upper left, crosses the x-axis at x = negative 5, dips below the axis, crosses at x = negative 2, rises a little above the axis, crosses at x = 1, dips below the axis again, crosses at x = 4, and rises toward the upper right. Both ends have arrows pointing up.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr124-lt12-poly-1">
+<diagram dimensions="(424,386)" margins="(30,25,30,25)">
+<definition>q(x) = 0.05*(x + 5)*(x + 2)*(x - 1)*(x - 4)</definition>
+<coordinates bbox="(-7,-6,6,6)">
+<grid spacings="((-7,1,6),(-6,1,6))" stroke="#999"/>
+<axes xlabel="x" ylabel="y" hlabels="(-6,1,5)" vlabels="(-5,1,5)" arrows="1" clear-background="yes"/>
+<graph function="q" domain="(-5.542,4.542)" stroke="#0072CE" thickness="3" arrows="2"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+
+<task workspace="1.25in">
+<statement>
+<p>Find all zeros of <m>A</m>. Is the degree even or odd? Is the leading coefficient positive or negative? Describe the end behavior.</p>
+</statement>
+<answer>
+<p>Zeros: <m>x = -5</m>, <m>x = -2</m>, <m>x = 1</m>, <m>x = 4</m>.</p>
+<p>Both ends go up, so the degree is even and the leading coefficient is positive. Four zeros also fits a degree of <m>4</m>.</p>
+</answer>
+</task>
+</exercise>
+
+<exercise xml:id="xr124-lt12-graph-2">
+<introduction>
+<p>The graph of a polynomial <m>y = B(x)</m> is shown below.</p>
+<image width="50%">
+<shortdescription>A polynomial graph with three zeros that starts up on the left and ends down on the right.</shortdescription>
+<description>
+<p>A smooth curve that comes down from the upper left, crosses the x-axis at x = negative 3, dips below the axis, rises to cross at x = 0, rises above the axis, falls to cross at x = 3, and continues down toward the lower right. The left end has an arrow pointing up and the right end has an arrow pointing down.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr124-lt12-poly-2">
+<diagram dimensions="(360,410)" margins="(30,25,30,25)">
+<definition>q(x) = -0.3*(x + 3)*x*(x - 3)</definition>
+<coordinates bbox="(-5,-6,5,6)">
+<grid spacings="((-5,1,5),(-6,1,6))" stroke="#999"/>
+<axes xlabel="x" ylabel="y" hlabels="(-4,1,4)" vlabels="(-5,1,5)" arrows="1" clear-background="yes"/>
+<graph function="q" domain="(-3.78,3.78)" stroke="#0072CE" thickness="3" arrows="2"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+
+<task workspace="1.25in">
+<statement>
+<p>Find all zeros of <m>B</m>. Is the degree even or odd? Is the leading coefficient positive or negative? Describe the end behavior.</p>
+</statement>
+<answer>
+<p>Zeros: <m>x = -3</m>, <m>x = 0</m>, <m>x = 3</m>.</p>
+<p>The ends go in opposite directions, so the degree is odd. The graph goes up on the left and down on the right, so the leading coefficient is negative.</p>
+</answer>
+</task>
+</exercise>
+</page>
+
+<page>
+<exercise xml:id="xr124-lt12-graph-3">
+<introduction>
+<p>The graph of a polynomial <m>y = D(x)</m> is shown below.</p>
+<image width="55%">
+<shortdescription>A polynomial graph with five zeros that starts down on the left and ends up on the right.</shortdescription>
+<description>
+<p>A smooth curve that comes up from the lower left, crosses the x-axis at x = negative 4, rises above the axis, falls to cross at x = negative 2, dips below the axis, rises to cross at x = 0, rises above the axis, falls to cross at x = 2, dips below the axis, and rises to cross at x = 4 and continue toward the upper right. The left end has an arrow pointing down and the right end has an arrow pointing up.</p>
+</description>
+<prefigure xmlns="https://prefigure.org" label="xr124-lt12-poly-3">
+<diagram dimensions="(420,290)" margins="(30,25,30,25)">
+<definition>q(x) = 0.02*(x + 4)*(x + 2)*x*(x - 2)*(x - 4)</definition>
+<coordinates bbox="(-6,-4,6,4)">
+<grid spacings="((-6,1,6),(-4,1,4))" stroke="#999"/>
+<axes xlabel="x" ylabel="y" hlabels="(-5,1,5)" vlabels="(-3,1,3)" arrows="1" clear-background="yes"/>
+<graph function="q" domain="(-4.364,4.364)" stroke="#0072CE" thickness="3" arrows="2"/>
+</coordinates>
+</diagram>
+</prefigure>
+</image>
+</introduction>
+
+<task workspace="1.25in">
+<statement>
+<p>Find all zeros of <m>D</m>. Is the degree even or odd? Is the leading coefficient positive or negative? Describe the end behavior.</p>
+</statement>
+<answer>
+<p>Zeros: <m>x = -4</m>, <m>x = -2</m>, <m>x = 0</m>, <m>x = 2</m>, <m>x = 4</m>.</p>
+<p>The ends go in opposite directions, so the degree is odd. The graph goes down on the left and up on the right, so the leading coefficient is positive.</p>
+</answer>
+</task>
+</exercise>
+</page>
+</worksheet>
