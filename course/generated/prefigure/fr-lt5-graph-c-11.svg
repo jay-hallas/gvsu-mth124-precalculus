@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="fr-lt5-graph-c-figure" width="328" height="308" viewBox="0 0 328 308">
+  <defs>
+    <clipPath id="fr-lt5-graph-c-__clipPath-0">
+      <rect x="30.0" y="25.0" width="268.0" height="258.0"/>
+    </clipPath>
+    <clipPath id="fr-lt5-graph-c-__clipPath-1">
+      <rect x="30.0" y="25.0" width="268.0" height="258.0"/>
+    </clipPath>
+    <marker id="fr-lt5-graph-c-arrow-head-end-2_None_24_60-black" markerWidth="9.0" markerHeight="8.0" markerUnits="userSpaceOnUse" orient="auto" refX="6.5" refY="4.0">
+      <path d="M 9.0 4.0L 0.0 8.0L 1.7 5.0L 1.7 3.0L 0.0 0.0Z" fill="black" stroke="none"/>
+    </marker>
+    <marker id="fr-lt5-graph-c-arrow-head-end-2_None_24_60-black-outline" markerWidth="13.0" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto" refX="8.5" refY="6.0">
+      <path d="M 11.8 7.8 L 2.8 11.8 A 2 2 0 0 1 0.0 10.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 11.8 4.2 A 2 2 0 0 1 11.8 7.8 Z" fill="white" stroke="none"/>
+    </marker>
+    <marker id="fr-lt5-graph-c-arrow-head-end-3_None_24_60-h0072CE" markerWidth="13.5" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto" refX="9.8" refY="6.0">
+      <path d="M 13.5 6.0L 0.0 12.0L 2.6 7.5L 2.6 4.5L 0.0 0.0Z" fill="#0072CE" stroke="none"/>
+    </marker>
+    <marker id="fr-lt5-graph-c-arrow-head-end-3_None_24_60-h0072CE-outline" markerWidth="17.5" markerHeight="16.0" markerUnits="userSpaceOnUse" orient="auto" refX="11.8" refY="8.0">
+      <path d="M 16.3 9.8 L 2.8 15.8 A 2 2 0 0 1 0.0 14.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 16.3 6.2 A 2 2 0 0 1 16.3 9.8 Z" fill="white" stroke="none"/>
+    </marker>
+    <marker id="fr-lt5-graph-c-arrow-head-start-2_None_24_60-black" markerWidth="9.0" markerHeight="8.0" markerUnits="userSpaceOnUse" orient="auto" refX="2.5" refY="4.0">
+      <g transform="rotate(180, 4.5, 4.0)">
+        <path d="M 9.0 4.0L 0.0 8.0L 1.7 5.0L 1.7 3.0L 0.0 0.0Z" fill="black" stroke="none"/>
+      </g>
+    </marker>
+    <marker id="fr-lt5-graph-c-arrow-head-start-2_None_24_60-black-outline" markerWidth="13.0" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto" refX="4.5" refY="6.0">
+      <g transform="rotate(180, 6.5, 6.0)">
+        <path d="M 11.8 7.8 L 2.8 11.8 A 2 2 0 0 1 0.0 10.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 11.8 4.2 A 2 2 0 0 1 11.8 7.8 Z" fill="white" stroke="none"/>
+      </g>
+    </marker>
+    <marker id="fr-lt5-graph-c-arrow-head-start-3_None_24_60-h0072CE" markerWidth="13.5" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto" refX="3.6999999999999993" refY="6.0">
+      <g transform="rotate(180, 6.75, 6.0)">
+        <path d="M 13.5 6.0L 0.0 12.0L 2.6 7.5L 2.6 4.5L 0.0 0.0Z" fill="#0072CE" stroke="none"/>
+      </g>
+    </marker>
+    <marker id="fr-lt5-graph-c-arrow-head-start-3_None_24_60-h0072CE-outline" markerWidth="17.5" markerHeight="16.0" markerUnits="userSpaceOnUse" orient="auto" refX="5.699999999999999" refY="8.0">
+      <g transform="rotate(180, 8.75, 8.0)">
+        <path d="M 16.3 9.8 L 2.8 15.8 A 2 2 0 0 1 0.0 14.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 16.3 6.2 A 2 2 0 0 1 16.3 9.8 Z" fill="white" stroke="none"/>
+      </g>
+    </marker>
+  </defs>
+  <g id="fr-lt5-graph-c-grid" stroke="#999" stroke-width="1">
+    <line x1="30.0" y1="283.0" x2="30.0" y2="25.0"/>
+    <line x1="63.5" y1="283.0" x2="63.5" y2="25.0"/>
+    <line x1="97.0" y1="283.0" x2="97.0" y2="25.0"/>
+    <line x1="130.5" y1="283.0" x2="130.5" y2="25.0"/>
+    <line x1="164.0" y1="283.0" x2="164.0" y2="25.0"/>
+    <line x1="197.5" y1="283.0" x2="197.5" y2="25.0"/>
+    <line x1="231.0" y1="283.0" x2="231.0" y2="25.0"/>
+    <line x1="264.5" y1="283.0" x2="264.5" y2="25.0"/>
+    <line x1="298.0" y1="283.0" x2="298.0" y2="25.0"/>
+    <line x1="30.0" y1="283.0" x2="298.0" y2="283.0"/>
+    <line x1="30.0" y1="250.8" x2="298.0" y2="250.8"/>
+    <line x1="30.0" y1="218.5" x2="298.0" y2="218.5"/>
+    <line x1="30.0" y1="186.2" x2="298.0" y2="186.2"/>
+    <line x1="30.0" y1="154.0" x2="298.0" y2="154.0"/>
+    <line x1="30.0" y1="121.8" x2="298.0" y2="121.8"/>
+    <line x1="30.0" y1="89.5" x2="298.0" y2="89.5"/>
+    <line x1="30.0" y1="57.2" x2="298.0" y2="57.2"/>
+    <line x1="30.0" y1="25.0" x2="298.0" y2="25.0"/>
+  </g>
+  <g id="fr-lt5-graph-c-axes" stroke="black" stroke-width="2">
+    <line id="fr-lt5-graph-c-__line-18" x1="30.0" y1="154.0" x2="298.0" y2="154.0" stroke="black" stroke-width="2" marker-end="url(#fr-lt5-graph-c-arrow-head-end-2_None_24_60-black)"/>
+    <g>
+      <line id="fr-lt5-graph-c-__line-19" x1="97.0" y1="157.0" x2="97.0" y2="151.0"/>
+      <line id="fr-lt5-graph-c-__line-20" x1="231.0" y1="157.0" x2="231.0" y2="151.0"/>
+    </g>
+    <line id="fr-lt5-graph-c-__line-21" x1="164.0" y1="283.0" x2="164.0" y2="25.0" stroke="black" stroke-width="2" marker-end="url(#fr-lt5-graph-c-arrow-head-end-2_None_24_60-black)"/>
+    <g>
+      <line id="fr-lt5-graph-c-__line-22" x1="161.0" y1="218.5" x2="167.0" y2="218.5"/>
+      <line id="fr-lt5-graph-c-__line-23" x1="161.0" y1="89.5" x2="167.0" y2="89.5"/>
+    </g>
+  </g>
+  <g id="fr-lt5-graph-c-__label-0" transform="translate(292.0,148.0) translate(-10.4,-8.2)">
+    <rect x="-6" y="-6" width="22.352" height="20.2" stroke="none" fill="white"/>
+    <g id="fr-lt5-graph-c-__g-0">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="10.352px" height="8.200px" role="img" focusable="false" viewBox="0 -442 572 453" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt5-graph-c-MJX-2-NCM-I-1D465" d="M527 373C527 419 482 442 432 442C389 442 355 419 329 373C308 419 273 442 222 442C173 442 133 419 101 374C74 335 60 306 60 287C60 278 65 273 75 273C84 273 90 278 92 287C111 345 153 413 220 413C253 413 269 392 269 351C269 330 251 252 216 118C199 51 169 18 126 18C112 18 99 21 88 26C114 36 127 54 127 80C127 106 114 119 87 119C54 119 29 91 29 58C29 12 76-11 125-11C167-11 201 12 228 58C247 12 283-11 335-11C383-11 423 12 455 57C482 96 496 125 496 144C496 153 491 158 481 158C472 158 467 153 464 144C447 87 402 18 337 18C304 18 287 38 287 79C287 92 292 120 303 165L337 300C356 375 387 413 431 413C445 413 458 410 469 405C442 396 429 378 429 351C429 325 443 312 470 312C502 312 527 341 527 373Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:x" data-semantic-speech="x">
+              <use data-c="1D465" xlink:href="#fr-lt5-graph-c-MJX-2-NCM-I-1D465"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt5-graph-c-__label-1" transform="translate(170.0,31.0) translate(0.0,-0.0)">
+    <rect x="-6" y="-6" width="20.872" height="23.712" stroke="none" fill="white"/>
+    <g id="fr-lt5-graph-c-__g-1">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.712px" width="8.872px" height="11.712px" role="img" focusable="false" viewBox="0 -442 490 647" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt5-graph-c-MJX-3-NCM-I-1D466" d="M163 442C118 442 83 417 58 367C39 328 29 301 29 286C29 277 34 272 45 272C59 272 60 278 64 293C87 372 119 412 160 412C173 412 180 403 180 385C180 369 175 346 164 317C126 214 107 145 107 108C107 32 154-13 231-13C264-13 295-1 323 23C288-109 233-175 158-175C124-175 101-164 89-142C129-140 149-121 149-85C149-60 136-47 109-47C72-47 50-78 50-115C50-170 100-205 158-205C273-205 367-99 392-1L486 377C489 388 490 396 490 401C490 421 479 431 458 431C442 431 429 423 420 408C414 387 409 369 406 354L342 97C332 61 279 16 234 16C196 16 177 41 177 92C177 134 194 198 227 284C240 319 247 343 247 357C247 406 212 442 163 442Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:y" data-semantic-speech="y">
+              <use data-c="1D466" xlink:href="#fr-lt5-graph-c-MJX-3-NCM-I-1D466"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt5-graph-c-__label-2" transform="translate(97.0,165.0) translate(-7.5,-0.0)">
+    <rect x="-6" y="-6" width="27.08" height="24.055999999999997" stroke="none" fill="white"/>
+    <g id="fr-lt5-graph-c-__g-2">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt5-graph-c-MJX-4-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+          <path id="fr-lt5-graph-c-MJX-4-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-2}" data-semantic-speech="minus 2">
+              <use data-c="2D" xlink:href="#fr-lt5-graph-c-MJX-4-NCM-N-2D"/>
+              <use data-c="32" xlink:href="#fr-lt5-graph-c-MJX-4-NCM-N-32" transform="translate(333,0)"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt5-graph-c-__label-3" transform="translate(231.0,165.0) translate(-4.5,-0.0)">
+    <rect x="-6" y="-6" width="21.048000000000002" height="24.055999999999997" stroke="none" fill="white"/>
+    <g id="fr-lt5-graph-c-__g-3">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt5-graph-c-MJX-5-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{2}" data-semantic-speech="2">
+              <use data-c="32" xlink:href="#fr-lt5-graph-c-MJX-5-NCM-N-32"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt5-graph-c-__label-4" transform="translate(153.0,218.5) translate(-15.1,-6.0)">
+    <rect x="-6" y="-6" width="27.08" height="24.055999999999997" stroke="none" fill="white"/>
+    <g id="fr-lt5-graph-c-__g-4">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt5-graph-c-MJX-6-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+          <path id="fr-lt5-graph-c-MJX-6-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-2}" data-semantic-speech="minus 2">
+              <use data-c="2D" xlink:href="#fr-lt5-graph-c-MJX-6-NCM-N-2D"/>
+              <use data-c="32" xlink:href="#fr-lt5-graph-c-MJX-6-NCM-N-32" transform="translate(333,0)"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt5-graph-c-__label-5" transform="translate(153.0,89.5) translate(-9.0,-6.0)">
+    <rect x="-6" y="-6" width="21.048000000000002" height="24.055999999999997" stroke="none" fill="white"/>
+    <g id="fr-lt5-graph-c-__g-5">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt5-graph-c-MJX-7-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{2}" data-semantic-speech="2">
+              <use data-c="32" xlink:href="#fr-lt5-graph-c-MJX-7-NCM-N-32"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <path id="fr-lt5-graph-c-__path-0" d="M 38.0 231.4 L 41.9 230.6 L 45.7 229.9 L 49.4 229.1 L 53.2 228.3 L 56.9 227.5 L 60.5 226.8 L 64.1 226.0 L 67.7 225.2 L 71.2 224.4 L 74.7 223.7 L 78.2 222.9 L 81.6 222.1 L 84.9 221.3 L 88.3 220.6 L 91.6 219.8 L 94.8 219.0 L 98.1 218.2 L 101.3 217.5 L 104.4 216.7 L 107.5 215.9 L 110.6 215.1 L 113.6 214.4 L 116.6 213.6 L 119.5 212.8 L 122.5 212.0 L 125.3 211.3 L 128.2 210.5 L 131.0 209.7 L 133.7 209.0 L 136.4 208.2 L 139.1 207.4 L 141.8 206.6 L 144.4 205.9 L 146.9 205.1 L 149.5 204.3 L 152.0 203.5 L 154.4 202.8 L 156.8 202.0 L 161.5 200.4 L 166.1 198.9 L 170.5 197.3 L 174.7 195.8 L 178.8 194.2 L 182.8 192.7 L 186.5 191.2 L 190.2 189.6 L 193.6 188.1 L 197.0 186.5 L 200.1 185.0 L 203.1 183.4 L 206.0 181.9 L 208.7 180.3 L 211.2 178.8 L 213.6 177.2 L 215.9 175.7 L 218.0 174.1 L 219.9 172.6 L 221.7 171.0 L 223.3 169.5 L 224.7 167.9 L 226.1 166.4 L 227.2 164.8 L 228.2 163.3 L 229.1 161.7 L 229.8 160.2 L 230.3 158.6 L 230.7 157.1 L 230.9 155.5 L 231.0 154.0 L 230.9 152.5 L 230.7 150.9 L 230.3 149.4 L 229.8 147.8 L 229.1 146.3 L 228.2 144.7 L 227.2 143.2 L 226.1 141.6 L 224.7 140.1 L 223.3 138.5 L 221.7 137.0 L 219.9 135.4 L 218.0 133.9 L 215.9 132.3 L 213.6 130.8 L 211.2 129.2 L 208.7 127.7 L 206.0 126.1 L 203.1 124.6 L 200.1 123.0 L 197.0 121.5 L 193.6 119.9 L 190.2 118.4 L 186.5 116.8 L 182.8 115.3 L 178.8 113.8 L 174.7 112.2 L 170.5 110.7 L 166.1 109.1 L 161.5 107.6 L 156.8 106.0 L 154.4 105.2 L 152.0 104.5 L 149.5 103.7 L 146.9 102.9 L 144.4 102.1 L 141.8 101.4 L 139.1 100.6 L 136.4 99.8 L 133.7 99.0 L 131.0 98.3 L 128.2 97.5 L 125.3 96.7 L 122.5 95.9 L 119.5 95.2 L 116.6 94.4 L 113.6 93.6 L 110.6 92.9 L 107.5 92.1 L 104.4 91.3 L 101.3 90.5 L 98.1 89.8 L 94.8 89.0 L 91.6 88.2 L 88.3 87.4 L 84.9 86.7 L 81.6 85.9 L 78.2 85.1 L 74.7 84.3 L 71.2 83.6 L 67.7 82.8 L 64.1 82.0 L 60.5 81.2 L 56.9 80.5 L 53.2 79.7 L 49.4 78.9 L 45.7 78.1 L 41.9 77.4 L 38.0 76.6" stroke="#0072CE" stroke-width="3" fill="none" clip-path="url(#fr-lt5-graph-c-__clipPath-1)" marker-end="url(#fr-lt5-graph-c-arrow-head-end-3_None_24_60-h0072CE)" marker-start="url(#fr-lt5-graph-c-arrow-head-start-3_None_24_60-h0072CE)"/>
+  <g id="fr-lt5-graph-c-__label-6" transform="translate(53.5,47.6) translate(2.2,0.0)">
+    <g id="fr-lt5-graph-c-__g-6">
+      <text font-family="sans-serif" font-size="14">(c)</text>
+    </g>
+  </g>
+</svg>

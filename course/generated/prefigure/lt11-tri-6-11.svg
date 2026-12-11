@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="lt11-tri-6-figure" width="330" height="270" viewBox="0 0 330 270">
+  <defs>
+    <clipPath id="lt11-tri-6-__clipPath-0">
+      <rect x="5.0" y="5.0" width="320.0" height="260.0"/>
+    </clipPath>
+    <clipPath id="lt11-tri-6-__clipPath-1">
+      <rect x="5.0" y="5.0" width="320.0" height="260.0"/>
+    </clipPath>
+  </defs>
+  <line id="lt11-tri-6-__line-0" x1="25.0" y1="235.0" x2="267.4" y2="235.0" stroke="black" stroke-width="2" fill="none"/>
+  <line id="lt11-tri-6-__line-1" x1="267.4" y1="235.0" x2="267.4" y2="31.6" stroke="black" stroke-width="4" fill="none"/>
+  <line id="lt11-tri-6-__line-2" x1="25.0" y1="235.0" x2="267.4" y2="31.6" stroke="#0072CE" stroke-width="2" fill="none"/>
+  <line id="lt11-tri-6-__line-3" x1="125.0" y1="235.0" x2="267.4" y2="31.6" stroke="#0072CE" stroke-width="2" fill="none"/>
+  <line id="lt11-tri-6-__line-4" x1="255.4" y1="235.0" x2="255.4" y2="223.0" stroke="black" stroke-width="2" fill="none"/>
+  <line id="lt11-tri-6-__line-5" x1="255.4" y1="223.0" x2="267.4" y2="223.0" stroke="black" stroke-width="2" fill="none"/>
+  <g id="lt11-tri-6-__label-0" transform="translate(25.0,251.0) translate(-6.8,-6.2)">
+    <g id="lt11-tri-6-__g-0">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="13.648px" height="12.360px" role="img" focusable="false" viewBox="0 -683 754 683" x="0.0" y="0.0">
+        <defs>
+          <path id="lt11-tri-6-MJX-2-NCM-I-1D443" d="M555 683L235 683C212 683 201 682 201 660C201 649 212 644 234 644C254 644 294 647 294 631C294 629 293 623 290 613L158 82C152 60 142 47 128 42C121 40 103 39 72 39C50 39 40 37 40 16C40 5 46 0 59 0L184 3L248 2C259 2 299 0 312 0C328 0 336 8 336 24C336 34 325 39 304 39C264 39 244 43 244 52C244 52 245 55 247 68L307 312L472 312C537 312 599 332 657 371C722 414 754 467 754 530C754 629 660 683 555 683M524 644C611 644 654 614 654 554C654 498 626 423 597 397C559 363 509 346 447 346L313 346L379 610C387 644 387 644 429 644Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:P" data-semantic-speech="upper P">
+              <use data-c="1D443" xlink:href="#lt11-tri-6-MJX-2-NCM-I-1D443"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="lt11-tri-6-__label-1" transform="translate(125.0,251.0) translate(-7.2,-8.1)">
+    <g id="lt11-tri-6-__g-1">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.512px" width="14.320px" height="16.272px" role="img" focusable="false" viewBox="0 -705 791 899" x="0.0" y="0.0">
+        <defs>
+          <path id="lt11-tri-6-MJX-3-NCM-I-1D444" d="M306-24C335-24 366-19 399-10C396-48 395-72 395-81C395-156 424-194 481-194C542-194 589-145 612-100C637-48 650-14 650 2C650 11 645 16 635 16C628 16 623 12 620 3C605-43 564-90 508-90C457-90 450-49 442 6C526 39 597 96 654 178C711 260 740 345 740 434C740 513 717 577 670 628C623 679 561 705 484 705C431 705 378 692 325 665C217 612 138 528 87 415C62 358 49 302 49 245C49 88 151-24 306-24M645 466C645 405 630 335 600 254C565 161 511 92 436 48C432 70 426 90 418 108C405 138 381 153 346 153C291 153 241 103 241 48C241 39 242 30 244 23C177 54 144 117 144 213C144 255 152 306 169 366C204 493 267 583 358 636C401 660 441 672 478 672C588 672 645 581 645 466M346 123C383 123 402 96 402 43C402 34 399 29 393 27C365 15 338 9 312 9C284 9 270 22 270 48C270 86 308 123 346 123Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:Q" data-semantic-speech="upper Q">
+              <use data-c="1D444" xlink:href="#lt11-tri-6-MJX-3-NCM-I-1D444"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="lt11-tri-6-__label-2" transform="translate(63.0,224.0) translate(-12.4,-6.4)">
+    <g id="lt11-tri-6-__g-2">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="24.872px" height="12.832px" role="img" focusable="false" viewBox="0 -686.9 1374.3 708.9" x="0.0" y="0.0">
+        <defs>
+          <path id="lt11-tri-6-MJX-4-NCM-N-34" d="M353 677C344 677 336 672 330 663L28 199L28 163L289 163L289 81C289 63 285 51 278 46C271 41 252 39 219 39L194 39L194 0C223 2 269 3 331 3C393 3 439 2 468 0L468 39L443 39C410 39 391 41 384 46C377 51 373 63 373 81L373 163L471 163L471 202L373 202L373 660C373 670 366 677 353 677M295 553L295 202L67 202Z"/>
+          <path id="lt11-tri-6-MJX-4-NCM-N-30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z"/>
+          <path id="lt11-tri-6-MJX-4-NCM-N-2218" d="M356 250C356 300 347 321 312 356C283 385 247 400 206 400C124 400 56 332 56 250C56 168 124 100 206 100C288 100 356 168 356 250M309 250C309 208 303 200 279 177C259 157 235 147 206 147C149 147 103 193 103 250C103 307 149 353 206 353C263 353 309 307 309 250Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="msup" data-semantic-type="superscript" data-semantic-role="integer" data-semantic-annotation="depth:1" data-semantic-id="2" data-semantic-children="0,1" data-semantic-attributes="latex:40^\circ" data-semantic-speech="40 Superscript ring">
+              <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="2" data-semantic-attributes="latex:40" data-semantic-speech="40" data-semantic-prefix="Base">
+                <use data-c="34" xlink:href="#lt11-tri-6-MJX-4-NCM-N-34"/>
+                <use data-c="30" xlink:href="#lt11-tri-6-MJX-4-NCM-N-30" transform="translate(500,0)"/>
+              </g>
+              <g data-mml-node="mo" transform="translate(1033,404.1) scale(0.707)" data-semantic-type="operator" data-semantic-role="multiplication" data-semantic-annotation="depth:2" data-semantic-id="1" data-semantic-parent="2" data-semantic-attributes="latex:\circ" data-semantic-speech="ring" data-semantic-prefix="Exponent">
+                <use data-c="2218" xlink:href="#lt11-tri-6-MJX-4-NCM-N-2218"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="lt11-tri-6-__label-3" transform="translate(155.0,223.0) translate(-12.4,-6.3)">
+    <g id="lt11-tri-6-__g-3">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="24.872px" height="12.632px" role="img" focusable="false" viewBox="0 -675.9 1374.3 697.9" x="0.0" y="0.0">
+        <defs>
+          <path id="lt11-tri-6-MJX-5-NCM-N-35" d="M118 315C123 315 129 319 134 326C164 371 205 393 257 393C292 393 319 373 337 332C348 305 354 264 354 209C354 146 346 102 331 76C306 35 272 14 229 14C162 14 109 62 91 114C94 113 96 114 100 114C130 114 155 137 155 167C155 198 130 219 100 219C65 219 50 200 50 163C50 63 131-22 231-22C292-22 344 0 386 44C428 88 449 141 449 202C449 260 432 310 398 353C361 400 315 423 259 423C212 423 171 408 138 378L138 556C165 548 191 544 218 544C264 544 304 555 338 578C369 597 390 616 402 634C408 642 411 648 411 651C411 661 406 666 396 666C341 645 294 634 256 634C211 634 168 643 127 662C122 664 118 665 114 665C105 665 100 656 100 637L100 345C100 324 100 315 118 315Z"/>
+          <path id="lt11-tri-6-MJX-5-NCM-N-2218" d="M356 250C356 300 347 321 312 356C283 385 247 400 206 400C124 400 56 332 56 250C56 168 124 100 206 100C288 100 356 168 356 250M309 250C309 208 303 200 279 177C259 157 235 147 206 147C149 147 103 193 103 250C103 307 149 353 206 353C263 353 309 307 309 250Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="msup" data-semantic-type="superscript" data-semantic-role="integer" data-semantic-annotation="depth:1" data-semantic-id="2" data-semantic-children="0,1" data-semantic-attributes="latex:55^\circ" data-semantic-speech="55 Superscript ring">
+              <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="2" data-semantic-attributes="latex:55" data-semantic-speech="55" data-semantic-prefix="Base">
+                <use data-c="35" xlink:href="#lt11-tri-6-MJX-5-NCM-N-35"/>
+                <use data-c="35" xlink:href="#lt11-tri-6-MJX-5-NCM-N-35" transform="translate(500,0)"/>
+              </g>
+              <g data-mml-node="mo" transform="translate(1033,393.1) scale(0.707)" data-semantic-type="operator" data-semantic-role="multiplication" data-semantic-annotation="depth:2" data-semantic-id="1" data-semantic-parent="2" data-semantic-attributes="latex:\circ" data-semantic-speech="ring" data-semantic-prefix="Exponent">
+                <use data-c="2218" xlink:href="#lt11-tri-6-MJX-5-NCM-N-2218"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="lt11-tri-6-__label-4" transform="translate(75.0,251.0) translate(-9.0,-6.2)">
+    <g id="lt11-tri-6-__g-4">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="18.096px" height="12.456px" role="img" focusable="false" viewBox="0 -666 1000 688" x="0.0" y="0.0">
+        <defs>
+          <path id="lt11-tri-6-MJX-6-NCM-N-35" d="M118 315C123 315 129 319 134 326C164 371 205 393 257 393C292 393 319 373 337 332C348 305 354 264 354 209C354 146 346 102 331 76C306 35 272 14 229 14C162 14 109 62 91 114C94 113 96 114 100 114C130 114 155 137 155 167C155 198 130 219 100 219C65 219 50 200 50 163C50 63 131-22 231-22C292-22 344 0 386 44C428 88 449 141 449 202C449 260 432 310 398 353C361 400 315 423 259 423C212 423 171 408 138 378L138 556C165 548 191 544 218 544C264 544 304 555 338 578C369 597 390 616 402 634C408 642 411 648 411 651C411 661 406 666 396 666C341 645 294 634 256 634C211 634 168 643 127 662C122 664 118 665 114 665C105 665 100 656 100 637L100 345C100 324 100 315 118 315Z"/>
+          <path id="lt11-tri-6-MJX-6-NCM-N-30" d="M249-22C390-22 460 92 460 320C460 473 428 575 365 625C330 652 291 666 250 666C109 666 39 551 39 320C39 136 88-22 249-22M361 524C368 489 371 425 371 332C371 240 367 172 360 128C347 48 310 8 249 8C226 8 203 17 182 34C155 57 139 104 132 176C129 201 128 253 128 332C128 419 131 480 136 513C145 568 163 603 191 618C213 630 232 636 249 636C314 636 350 583 361 524Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:50" data-semantic-speech="50">
+              <use data-c="35" xlink:href="#lt11-tri-6-MJX-6-NCM-N-35"/>
+              <use data-c="30" xlink:href="#lt11-tri-6-MJX-6-NCM-N-30" transform="translate(500,0)"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="lt11-tri-6-__label-5" transform="translate(197.0,251.0) translate(-4.7,-6.4)">
+    <g id="lt11-tri-6-__g-5">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="9.408px" height="12.760px" role="img" focusable="false" viewBox="0 -694 520 705" x="0.0" y="0.0">
+        <defs>
+          <path id="lt11-tri-6-MJX-7-NCM-I-1D451" d="M429 632L370 389C349 426 320 445 281 445C216 445 159 412 109 345C63 283 40 218 40 151C40 63 91-11 175-11C218-11 260 12 300 59C311 21 345-11 392-11C461-11 483 71 498 145C498 154 493 159 483 159C474 159 468 152 465 138C445 59 421 19 394 19C377 19 368 33 368 60C368 75 370 91 374 107L516 679L516 683C513 690 507 694 499 694C476 694 434 690 374 683C363 682 357 674 357 660C357 650 366 645 384 645C403 645 429 646 429 632M341 376C351 355 356 341 356 332C355 328 354 323 353 316L304 122C301 111 294 99 285 87C248 42 212 19 177 19C138 19 118 49 118 108C118 132 124 168 136 216C157 301 187 359 224 390C244 407 263 415 282 415C309 415 329 402 341 376Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:d" data-semantic-speech="d">
+              <use data-c="1D451" xlink:href="#lt11-tri-6-MJX-7-NCM-I-1D451"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="lt11-tri-6-__label-6" transform="translate(283.0,135.0) translate(-5.2,-6.4)">
+    <g id="lt11-tri-6-__g-6">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="10.424px" height="12.760px" role="img" focusable="false" viewBox="0 -694 576 705" x="0.0" y="0.0">
+        <defs>
+          <path id="lt11-tri-6-MJX-8-NCM-I-210E" d="M512 138C489 59 457 19 415 19C402 19 395 28 395 47C395 62 401 85 413 116C453 223 473 296 473 335C473 406 427 445 356 445C303 445 257 423 218 380L291 679C289 688 287 694 274 694C241 694 168 685 155 684C140 682 132 675 132 660C132 650 141 645 159 645C180 645 203 646 205 632L59 43C56 32 55 25 55 21C55 0 66-11 87-11C107-11 121-1 128 18L168 182C180 231 189 268 196 293C199 300 207 314 220 334C256 388 300 415 353 415C386 415 402 393 402 350C402 309 382 236 342 130C333 107 329 89 329 74C329 26 365-11 413-11C457-11 492 14 517 65C536 105 546 132 546 145C546 154 541 159 530 159C527 159 512 150 512 138Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:h" data-semantic-speech="h">
+              <use data-c="210E" xlink:href="#lt11-tri-6-MJX-8-NCM-I-210E"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,397 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="fr-lt9-parabola-figure" width="420" height="360" viewBox="0 0 420 360">
+  <defs>
+    <clipPath id="fr-lt9-parabola-__clipPath-0">
+      <rect x="30.0" y="25.0" width="360.0" height="310.0"/>
+    </clipPath>
+    <clipPath id="fr-lt9-parabola-__clipPath-1">
+      <rect x="30.0" y="25.0" width="360.0" height="310.0"/>
+    </clipPath>
+    <marker id="fr-lt9-parabola-arrow-head-end-2_None_24_60-black" markerWidth="9.0" markerHeight="8.0" markerUnits="userSpaceOnUse" orient="auto" refX="6.5" refY="4.0">
+      <path d="M 9.0 4.0L 0.0 8.0L 1.7 5.0L 1.7 3.0L 0.0 0.0Z" fill="black" stroke="none"/>
+    </marker>
+    <marker id="fr-lt9-parabola-arrow-head-end-2_None_24_60-black-outline" markerWidth="13.0" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto" refX="8.5" refY="6.0">
+      <path d="M 11.8 7.8 L 2.8 11.8 A 2 2 0 0 1 0.0 10.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 11.8 4.2 A 2 2 0 0 1 11.8 7.8 Z" fill="white" stroke="none"/>
+    </marker>
+    <marker id="fr-lt9-parabola-arrow-head-start-2_None_24_60-black" markerWidth="9.0" markerHeight="8.0" markerUnits="userSpaceOnUse" orient="auto" refX="2.5" refY="4.0">
+      <g transform="rotate(180, 4.5, 4.0)">
+        <path d="M 9.0 4.0L 0.0 8.0L 1.7 5.0L 1.7 3.0L 0.0 0.0Z" fill="black" stroke="none"/>
+      </g>
+    </marker>
+    <marker id="fr-lt9-parabola-arrow-head-start-2_None_24_60-black-outline" markerWidth="13.0" markerHeight="12.0" markerUnits="userSpaceOnUse" orient="auto" refX="4.5" refY="6.0">
+      <g transform="rotate(180, 6.5, 6.0)">
+        <path d="M 11.8 7.8 L 2.8 11.8 A 2 2 0 0 1 0.0 10.0 L 0.0 2.0 A 2 2 0 0 1 2.8 0.2 L 11.8 4.2 A 2 2 0 0 1 11.8 7.8 Z" fill="white" stroke="none"/>
+      </g>
+    </marker>
+  </defs>
+  <g id="fr-lt9-parabola-grid" stroke="#999" stroke-width="1">
+    <line x1="30.0" y1="335.0" x2="30.0" y2="25.0"/>
+    <line x1="66.0" y1="335.0" x2="66.0" y2="25.0"/>
+    <line x1="102.0" y1="335.0" x2="102.0" y2="25.0"/>
+    <line x1="138.0" y1="335.0" x2="138.0" y2="25.0"/>
+    <line x1="174.0" y1="335.0" x2="174.0" y2="25.0"/>
+    <line x1="210.0" y1="335.0" x2="210.0" y2="25.0"/>
+    <line x1="246.0" y1="335.0" x2="246.0" y2="25.0"/>
+    <line x1="282.0" y1="335.0" x2="282.0" y2="25.0"/>
+    <line x1="318.0" y1="335.0" x2="318.0" y2="25.0"/>
+    <line x1="354.0" y1="335.0" x2="354.0" y2="25.0"/>
+    <line x1="390.0" y1="335.0" x2="390.0" y2="25.0"/>
+    <line x1="30.0" y1="335.0" x2="390.0" y2="335.0"/>
+    <line x1="30.0" y1="304.0" x2="390.0" y2="304.0"/>
+    <line x1="30.0" y1="273.0" x2="390.0" y2="273.0"/>
+    <line x1="30.0" y1="242.0" x2="390.0" y2="242.0"/>
+    <line x1="30.0" y1="211.0" x2="390.0" y2="211.0"/>
+    <line x1="30.0" y1="180.0" x2="390.0" y2="180.0"/>
+    <line x1="30.0" y1="149.0" x2="390.0" y2="149.0"/>
+    <line x1="30.0" y1="118.0" x2="390.0" y2="118.0"/>
+    <line x1="30.0" y1="87.0" x2="390.0" y2="87.0"/>
+    <line x1="30.0" y1="56.0" x2="390.0" y2="56.0"/>
+    <line x1="30.0" y1="25.0" x2="390.0" y2="25.0"/>
+  </g>
+  <g id="fr-lt9-parabola-axes" stroke="black" stroke-width="2">
+    <line id="fr-lt9-parabola-__line-22" x1="30.0" y1="180.0" x2="390.0" y2="180.0" stroke="black" stroke-width="2" marker-end="url(#fr-lt9-parabola-arrow-head-end-2_None_24_60-black)"/>
+    <g>
+      <line id="fr-lt9-parabola-__line-23" x1="66.0" y1="183.0" x2="66.0" y2="177.0"/>
+      <line id="fr-lt9-parabola-__line-24" x1="102.0" y1="183.0" x2="102.0" y2="177.0"/>
+      <line id="fr-lt9-parabola-__line-25" x1="138.0" y1="183.0" x2="138.0" y2="177.0"/>
+      <line id="fr-lt9-parabola-__line-26" x1="210.0" y1="183.0" x2="210.0" y2="177.0"/>
+      <line id="fr-lt9-parabola-__line-27" x1="246.0" y1="183.0" x2="246.0" y2="177.0"/>
+      <line id="fr-lt9-parabola-__line-28" x1="282.0" y1="183.0" x2="282.0" y2="177.0"/>
+      <line id="fr-lt9-parabola-__line-29" x1="318.0" y1="183.0" x2="318.0" y2="177.0"/>
+      <line id="fr-lt9-parabola-__line-30" x1="354.0" y1="183.0" x2="354.0" y2="177.0"/>
+    </g>
+    <line id="fr-lt9-parabola-__line-31" x1="174.0" y1="335.0" x2="174.0" y2="25.0" stroke="black" stroke-width="2" marker-end="url(#fr-lt9-parabola-arrow-head-end-2_None_24_60-black)"/>
+    <g>
+      <line id="fr-lt9-parabola-__line-32" x1="171.0" y1="304.0" x2="177.0" y2="304.0"/>
+      <line id="fr-lt9-parabola-__line-33" x1="171.0" y1="273.0" x2="177.0" y2="273.0"/>
+      <line id="fr-lt9-parabola-__line-34" x1="171.0" y1="242.0" x2="177.0" y2="242.0"/>
+      <line id="fr-lt9-parabola-__line-35" x1="171.0" y1="211.0" x2="177.0" y2="211.0"/>
+      <line id="fr-lt9-parabola-__line-36" x1="171.0" y1="149.0" x2="177.0" y2="149.0"/>
+      <line id="fr-lt9-parabola-__line-37" x1="171.0" y1="118.0" x2="177.0" y2="118.0"/>
+      <line id="fr-lt9-parabola-__line-38" x1="171.0" y1="87.0" x2="177.0" y2="87.0"/>
+      <line id="fr-lt9-parabola-__line-39" x1="171.0" y1="56.0" x2="177.0" y2="56.0"/>
+    </g>
+  </g>
+  <g id="fr-lt9-parabola-__label-0" transform="translate(384.0,174.0) translate(-10.4,-8.2)">
+    <rect x="-6" y="-6" width="22.352" height="20.2" stroke="none" fill="white"/>
+    <g id="fr-lt9-parabola-__g-0">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="10.352px" height="8.200px" role="img" focusable="false" viewBox="0 -442 572 453" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt9-parabola-MJX-2-NCM-I-1D465" d="M527 373C527 419 482 442 432 442C389 442 355 419 329 373C308 419 273 442 222 442C173 442 133 419 101 374C74 335 60 306 60 287C60 278 65 273 75 273C84 273 90 278 92 287C111 345 153 413 220 413C253 413 269 392 269 351C269 330 251 252 216 118C199 51 169 18 126 18C112 18 99 21 88 26C114 36 127 54 127 80C127 106 114 119 87 119C54 119 29 91 29 58C29 12 76-11 125-11C167-11 201 12 228 58C247 12 283-11 335-11C383-11 423 12 455 57C482 96 496 125 496 144C496 153 491 158 481 158C472 158 467 153 464 144C447 87 402 18 337 18C304 18 287 38 287 79C287 92 292 120 303 165L337 300C356 375 387 413 431 413C445 413 458 410 469 405C442 396 429 378 429 351C429 325 443 312 470 312C502 312 527 341 527 373Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:x" data-semantic-speech="x">
+              <use data-c="1D465" xlink:href="#fr-lt9-parabola-MJX-2-NCM-I-1D465"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt9-parabola-__label-1" transform="translate(180.0,31.0) translate(0.0,-0.0)">
+    <rect x="-6" y="-6" width="20.872" height="23.712" stroke="none" fill="white"/>
+    <g id="fr-lt9-parabola-__g-1">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -3.712px" width="8.872px" height="11.712px" role="img" focusable="false" viewBox="0 -442 490 647" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt9-parabola-MJX-3-NCM-I-1D466" d="M163 442C118 442 83 417 58 367C39 328 29 301 29 286C29 277 34 272 45 272C59 272 60 278 64 293C87 372 119 412 160 412C173 412 180 403 180 385C180 369 175 346 164 317C126 214 107 145 107 108C107 32 154-13 231-13C264-13 295-1 323 23C288-109 233-175 158-175C124-175 101-164 89-142C129-140 149-121 149-85C149-60 136-47 109-47C72-47 50-78 50-115C50-170 100-205 158-205C273-205 367-99 392-1L486 377C489 388 490 396 490 401C490 421 479 431 458 431C442 431 429 423 420 408C414 387 409 369 406 354L342 97C332 61 279 16 234 16C196 16 177 41 177 92C177 134 194 198 227 284C240 319 247 343 247 357C247 406 212 442 163 442Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:y" data-semantic-speech="y">
+              <use data-c="1D466" xlink:href="#fr-lt9-parabola-MJX-3-NCM-I-1D466"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt9-parabola-__label-2" transform="translate(66.0,191.0) translate(-7.5,-0.0)">
+    <rect x="-6" y="-6" width="27.08" height="24.456" stroke="none" fill="white"/>
+    <g id="fr-lt9-parabola-__g-2">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="15.080px" height="12.456px" role="img" focusable="false" viewBox="0 -666 833 688" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt9-parabola-MJX-4-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+          <path id="fr-lt9-parabola-MJX-4-NCM-N-33" d="M303 353C369 378 431 441 431 526C431 569 410 604 369 631C333 654 292 666 246 666C201 666 162 654 127 631C88 605 68 571 68 528C68 495 90 472 122 472C154 472 176 495 176 527C176 560 157 578 119 580C145 615 186 633 242 633C302 633 332 598 332 527C332 485 324 450 309 421C282 373 245 364 183 364C171 362 165 357 165 348C165 333 172 333 192 333L235 333C310 333 348 280 348 173C348 88 317 14 241 14C176 14 128 36 99 80C134 79 160 105 160 139C160 173 135 198 101 198C62 198 42 178 42 137C42 88 64 49 108 18C147-9 193-22 244-22C301-22 350-3 393 34C436 71 457 117 457 173C457 267 383 332 303 353Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-3}" data-semantic-speech="minus 3">
+              <use data-c="2D" xlink:href="#fr-lt9-parabola-MJX-4-NCM-N-2D"/>
+              <use data-c="33" xlink:href="#fr-lt9-parabola-MJX-4-NCM-N-33" transform="translate(333,0)"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt9-parabola-__label-3" transform="translate(102.0,191.0) translate(-7.5,-0.0)">
+    <rect x="-6" y="-6" width="27.08" height="24.055999999999997" stroke="none" fill="white"/>
+    <g id="fr-lt9-parabola-__g-3">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt9-parabola-MJX-5-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+          <path id="fr-lt9-parabola-MJX-5-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-2}" data-semantic-speech="minus 2">
+              <use data-c="2D" xlink:href="#fr-lt9-parabola-MJX-5-NCM-N-2D"/>
+              <use data-c="32" xlink:href="#fr-lt9-parabola-MJX-5-NCM-N-32" transform="translate(333,0)"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt9-parabola-__label-4" transform="translate(138.0,191.0) translate(-7.5,-0.0)">
+    <rect x="-6" y="-6" width="27.08" height="24.055999999999997" stroke="none" fill="white"/>
+    <g id="fr-lt9-parabola-__g-4">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt9-parabola-MJX-6-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+          <path id="fr-lt9-parabola-MJX-6-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-1}" data-semantic-speech="minus 1">
+              <use data-c="2D" xlink:href="#fr-lt9-parabola-MJX-6-NCM-N-2D"/>
+              <use data-c="31" xlink:href="#fr-lt9-parabola-MJX-6-NCM-N-31" transform="translate(333,0)"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt9-parabola-__label-5" transform="translate(210.0,191.0) translate(-4.5,-0.0)">
+    <rect x="-6" y="-6" width="21.048000000000002" height="24.055999999999997" stroke="none" fill="white"/>
+    <g id="fr-lt9-parabola-__g-5">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt9-parabola-MJX-7-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{1}" data-semantic-speech="1">
+              <use data-c="31" xlink:href="#fr-lt9-parabola-MJX-7-NCM-N-31"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt9-parabola-__label-6" transform="translate(246.0,191.0) translate(-4.5,-0.0)">
+    <rect x="-6" y="-6" width="21.048000000000002" height="24.055999999999997" stroke="none" fill="white"/>
+    <g id="fr-lt9-parabola-__g-6">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt9-parabola-MJX-8-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{2}" data-semantic-speech="2">
+              <use data-c="32" xlink:href="#fr-lt9-parabola-MJX-8-NCM-N-32"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt9-parabola-__label-7" transform="translate(282.0,191.0) translate(-4.5,-0.0)">
+    <rect x="-6" y="-6" width="21.048000000000002" height="24.456" stroke="none" fill="white"/>
+    <g id="fr-lt9-parabola-__g-7">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="9.048px" height="12.456px" role="img" focusable="false" viewBox="0 -666 500 688" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt9-parabola-MJX-9-NCM-N-33" d="M303 353C369 378 431 441 431 526C431 569 410 604 369 631C333 654 292 666 246 666C201 666 162 654 127 631C88 605 68 571 68 528C68 495 90 472 122 472C154 472 176 495 176 527C176 560 157 578 119 580C145 615 186 633 242 633C302 633 332 598 332 527C332 485 324 450 309 421C282 373 245 364 183 364C171 362 165 357 165 348C165 333 172 333 192 333L235 333C310 333 348 280 348 173C348 88 317 14 241 14C176 14 128 36 99 80C134 79 160 105 160 139C160 173 135 198 101 198C62 198 42 178 42 137C42 88 64 49 108 18C147-9 193-22 244-22C301-22 350-3 393 34C436 71 457 117 457 173C457 267 383 332 303 353Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{3}" data-semantic-speech="3">
+              <use data-c="33" xlink:href="#fr-lt9-parabola-MJX-9-NCM-N-33"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt9-parabola-__label-8" transform="translate(318.0,191.0) translate(-4.5,-0.0)">
+    <rect x="-6" y="-6" width="21.048000000000002" height="24.256" stroke="none" fill="white"/>
+    <g id="fr-lt9-parabola-__g-8">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.256px" role="img" focusable="false" viewBox="0 -677 500 677" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt9-parabola-MJX-10-NCM-N-34" d="M353 677C344 677 336 672 330 663L28 199L28 163L289 163L289 81C289 63 285 51 278 46C271 41 252 39 219 39L194 39L194 0C223 2 269 3 331 3C393 3 439 2 468 0L468 39L443 39C410 39 391 41 384 46C377 51 373 63 373 81L373 163L471 163L471 202L373 202L373 660C373 670 366 677 353 677M295 553L295 202L67 202Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{4}" data-semantic-speech="4">
+              <use data-c="34" xlink:href="#fr-lt9-parabola-MJX-10-NCM-N-34"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt9-parabola-__label-9" transform="translate(354.0,191.0) translate(-4.5,-0.0)">
+    <rect x="-6" y="-6" width="21.048000000000002" height="24.456" stroke="none" fill="white"/>
+    <g id="fr-lt9-parabola-__g-9">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="9.048px" height="12.456px" role="img" focusable="false" viewBox="0 -666 500 688" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt9-parabola-MJX-11-NCM-N-35" d="M118 315C123 315 129 319 134 326C164 371 205 393 257 393C292 393 319 373 337 332C348 305 354 264 354 209C354 146 346 102 331 76C306 35 272 14 229 14C162 14 109 62 91 114C94 113 96 114 100 114C130 114 155 137 155 167C155 198 130 219 100 219C65 219 50 200 50 163C50 63 131-22 231-22C292-22 344 0 386 44C428 88 449 141 449 202C449 260 432 310 398 353C361 400 315 423 259 423C212 423 171 408 138 378L138 556C165 548 191 544 218 544C264 544 304 555 338 578C369 597 390 616 402 634C408 642 411 648 411 651C411 661 406 666 396 666C341 645 294 634 256 634C211 634 168 643 127 662C122 664 118 665 114 665C105 665 100 656 100 637L100 345C100 324 100 315 118 315Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{5}" data-semantic-speech="5">
+              <use data-c="35" xlink:href="#fr-lt9-parabola-MJX-11-NCM-N-35"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt9-parabola-__label-10" transform="translate(163.0,304.0) translate(-15.1,-6.1)">
+    <rect x="-6" y="-6" width="27.08" height="24.256" stroke="none" fill="white"/>
+    <g id="fr-lt9-parabola-__g-10">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.256px" role="img" focusable="false" viewBox="0 -677 833 677" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt9-parabola-MJX-12-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+          <path id="fr-lt9-parabola-MJX-12-NCM-N-34" d="M353 677C344 677 336 672 330 663L28 199L28 163L289 163L289 81C289 63 285 51 278 46C271 41 252 39 219 39L194 39L194 0C223 2 269 3 331 3C393 3 439 2 468 0L468 39L443 39C410 39 391 41 384 46C377 51 373 63 373 81L373 163L471 163L471 202L373 202L373 660C373 670 366 677 353 677M295 553L295 202L67 202Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-4}" data-semantic-speech="minus 4">
+              <use data-c="2D" xlink:href="#fr-lt9-parabola-MJX-12-NCM-N-2D"/>
+              <use data-c="34" xlink:href="#fr-lt9-parabola-MJX-12-NCM-N-34" transform="translate(333,0)"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt9-parabola-__label-11" transform="translate(163.0,273.0) translate(-15.1,-6.2)">
+    <rect x="-6" y="-6" width="27.08" height="24.456" stroke="none" fill="white"/>
+    <g id="fr-lt9-parabola-__g-11">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="15.080px" height="12.456px" role="img" focusable="false" viewBox="0 -666 833 688" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt9-parabola-MJX-13-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+          <path id="fr-lt9-parabola-MJX-13-NCM-N-33" d="M303 353C369 378 431 441 431 526C431 569 410 604 369 631C333 654 292 666 246 666C201 666 162 654 127 631C88 605 68 571 68 528C68 495 90 472 122 472C154 472 176 495 176 527C176 560 157 578 119 580C145 615 186 633 242 633C302 633 332 598 332 527C332 485 324 450 309 421C282 373 245 364 183 364C171 362 165 357 165 348C165 333 172 333 192 333L235 333C310 333 348 280 348 173C348 88 317 14 241 14C176 14 128 36 99 80C134 79 160 105 160 139C160 173 135 198 101 198C62 198 42 178 42 137C42 88 64 49 108 18C147-9 193-22 244-22C301-22 350-3 393 34C436 71 457 117 457 173C457 267 383 332 303 353Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-3}" data-semantic-speech="minus 3">
+              <use data-c="2D" xlink:href="#fr-lt9-parabola-MJX-13-NCM-N-2D"/>
+              <use data-c="33" xlink:href="#fr-lt9-parabola-MJX-13-NCM-N-33" transform="translate(333,0)"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt9-parabola-__label-12" transform="translate(163.0,242.0) translate(-15.1,-6.0)">
+    <rect x="-6" y="-6" width="27.08" height="24.055999999999997" stroke="none" fill="white"/>
+    <g id="fr-lt9-parabola-__g-12">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt9-parabola-MJX-14-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+          <path id="fr-lt9-parabola-MJX-14-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-2}" data-semantic-speech="minus 2">
+              <use data-c="2D" xlink:href="#fr-lt9-parabola-MJX-14-NCM-N-2D"/>
+              <use data-c="32" xlink:href="#fr-lt9-parabola-MJX-14-NCM-N-32" transform="translate(333,0)"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt9-parabola-__label-13" transform="translate(163.0,211.0) translate(-15.1,-6.0)">
+    <rect x="-6" y="-6" width="27.08" height="24.055999999999997" stroke="none" fill="white"/>
+    <g id="fr-lt9-parabola-__g-13">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt9-parabola-MJX-15-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+          <path id="fr-lt9-parabola-MJX-15-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-1}" data-semantic-speech="minus 1">
+              <use data-c="2D" xlink:href="#fr-lt9-parabola-MJX-15-NCM-N-2D"/>
+              <use data-c="31" xlink:href="#fr-lt9-parabola-MJX-15-NCM-N-31" transform="translate(333,0)"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt9-parabola-__label-14" transform="translate(163.0,149.0) translate(-9.0,-6.0)">
+    <rect x="-6" y="-6" width="21.048000000000002" height="24.055999999999997" stroke="none" fill="white"/>
+    <g id="fr-lt9-parabola-__g-14">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt9-parabola-MJX-16-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{1}" data-semantic-speech="1">
+              <use data-c="31" xlink:href="#fr-lt9-parabola-MJX-16-NCM-N-31"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt9-parabola-__label-15" transform="translate(163.0,118.0) translate(-9.0,-6.0)">
+    <rect x="-6" y="-6" width="21.048000000000002" height="24.055999999999997" stroke="none" fill="white"/>
+    <g id="fr-lt9-parabola-__g-15">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt9-parabola-MJX-17-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{2}" data-semantic-speech="2">
+              <use data-c="32" xlink:href="#fr-lt9-parabola-MJX-17-NCM-N-32"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt9-parabola-__label-16" transform="translate(163.0,87.0) translate(-9.0,-6.2)">
+    <rect x="-6" y="-6" width="21.048000000000002" height="24.456" stroke="none" fill="white"/>
+    <g id="fr-lt9-parabola-__g-16">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="9.048px" height="12.456px" role="img" focusable="false" viewBox="0 -666 500 688" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt9-parabola-MJX-18-NCM-N-33" d="M303 353C369 378 431 441 431 526C431 569 410 604 369 631C333 654 292 666 246 666C201 666 162 654 127 631C88 605 68 571 68 528C68 495 90 472 122 472C154 472 176 495 176 527C176 560 157 578 119 580C145 615 186 633 242 633C302 633 332 598 332 527C332 485 324 450 309 421C282 373 245 364 183 364C171 362 165 357 165 348C165 333 172 333 192 333L235 333C310 333 348 280 348 173C348 88 317 14 241 14C176 14 128 36 99 80C134 79 160 105 160 139C160 173 135 198 101 198C62 198 42 178 42 137C42 88 64 49 108 18C147-9 193-22 244-22C301-22 350-3 393 34C436 71 457 117 457 173C457 267 383 332 303 353Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{3}" data-semantic-speech="3">
+              <use data-c="33" xlink:href="#fr-lt9-parabola-MJX-18-NCM-N-33"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="fr-lt9-parabola-__label-17" transform="translate(163.0,56.0) translate(-9.0,-6.1)">
+    <rect x="-6" y="-6" width="21.048000000000002" height="24.256" stroke="none" fill="white"/>
+    <g id="fr-lt9-parabola-__g-17">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.256px" role="img" focusable="false" viewBox="0 -677 500 677" x="0.0" y="0.0">
+        <defs>
+          <path id="fr-lt9-parabola-MJX-19-NCM-N-34" d="M353 677C344 677 336 672 330 663L28 199L28 163L289 163L289 81C289 63 285 51 278 46C271 41 252 39 219 39L194 39L194 0C223 2 269 3 331 3C393 3 439 2 468 0L468 39L443 39C410 39 391 41 384 46C377 51 373 63 373 81L373 163L471 163L471 202L373 202L373 660C373 670 366 677 353 677M295 553L295 202L67 202Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{4}" data-semantic-speech="4">
+              <use data-c="34" xlink:href="#fr-lt9-parabola-MJX-19-NCM-N-34"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <path id="fr-lt9-parabola-__path-0" stroke="#0072CE" stroke-width="3" fill="none" d="M 66.0 304.0 L 68.9 294.2 L 71.8 284.6 L 74.6 275.1 L 77.5 265.9 L 80.4 256.9 L 83.3 248.1 L 86.2 239.4 L 89.0 231.0 L 91.9 222.8 L 94.8 214.7 L 97.7 206.9 L 100.6 199.2 L 103.4 191.8 L 106.3 184.6 L 109.2 177.5 L 112.1 170.7 L 115.0 164.0 L 117.8 157.6 L 120.7 151.3 L 123.6 145.3 L 126.5 139.4 L 129.4 133.8 L 132.2 128.3 L 135.1 123.1 L 138.0 118.0 L 140.9 113.1 L 143.8 108.5 L 146.6 104.0 L 149.5 99.7 L 152.4 95.7 L 155.3 91.8 L 158.2 88.1 L 161.0 84.7 L 163.9 81.4 L 166.8 78.3 L 169.7 75.4 L 172.6 72.8 L 175.4 70.3 L 178.3 68.0 L 181.2 65.9 L 184.1 64.0 L 187.0 62.3 L 189.8 60.9 L 192.7 59.6 L 195.6 58.5 L 198.5 57.6 L 201.4 56.9 L 204.2 56.4 L 207.1 56.1 L 210.0 56.0 L 212.9 56.1 L 215.8 56.4 L 218.6 56.9 L 221.5 57.6 L 224.4 58.5 L 227.3 59.6 L 230.2 60.9 L 233.0 62.3 L 235.9 64.0 L 238.8 65.9 L 241.7 68.0 L 244.6 70.3 L 247.4 72.8 L 250.3 75.4 L 253.2 78.3 L 256.1 81.4 L 259.0 84.7 L 261.8 88.1 L 264.7 91.8 L 267.6 95.7 L 270.5 99.7 L 273.4 104.0 L 276.2 108.5 L 279.1 113.1 L 282.0 118.0 L 284.9 123.1 L 287.8 128.3 L 290.6 133.8 L 293.5 139.4 L 296.4 145.3 L 299.3 151.3 L 302.2 157.6 L 305.0 164.0 L 307.9 170.7 L 310.8 177.5 L 313.7 184.6 L 316.6 191.8 L 319.4 199.2 L 322.3 206.9 L 325.2 214.7 L 328.1 222.8 L 331.0 231.0 L 333.8 239.4 L 336.7 248.1 L 339.6 256.9 L 342.5 265.9 L 345.4 275.1 L 348.2 284.6 L 351.1 294.2 L 354.0 304.0" clip-path="url(#fr-lt9-parabola-__clipPath-1)"/>
+  <circle id="fr-lt9-parabola-__circle-0" cx="66.0" cy="304.0" r="4" stroke="#0072CE" stroke-width="2" fill="#0072CE"/>
+  <circle id="fr-lt9-parabola-__circle-1" cx="354.0" cy="304.0" r="4" stroke="#0072CE" stroke-width="2" fill="#0072CE"/>
+</svg>

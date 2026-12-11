@@ -1,0 +1,310 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="gq124-1-piecewise-figure" width="380" height="300" viewBox="0 0 380 300">
+  <defs>
+    <clipPath id="gq124-1-piecewise-__clipPath-0">
+      <rect x="10.0" y="10.0" width="360.0" height="280.0"/>
+    </clipPath>
+    <clipPath id="gq124-1-piecewise-__clipPath-1">
+      <rect x="10.0" y="10.0" width="360.0" height="280.0"/>
+    </clipPath>
+  </defs>
+  <g id="gq124-1-piecewise-grid-axes">
+    <g id="gq124-1-piecewise-grid" stroke="#ccc" stroke-width="1">
+      <line x1="33.5" y1="290.0" x2="33.5" y2="10.0"/>
+      <line x1="72.6" y1="290.0" x2="72.6" y2="10.0"/>
+      <line x1="111.7" y1="290.0" x2="111.7" y2="10.0"/>
+      <line x1="150.9" y1="290.0" x2="150.9" y2="10.0"/>
+      <line x1="190.0" y1="290.0" x2="190.0" y2="10.0"/>
+      <line x1="229.1" y1="290.0" x2="229.1" y2="10.0"/>
+      <line x1="268.3" y1="290.0" x2="268.3" y2="10.0"/>
+      <line x1="307.4" y1="290.0" x2="307.4" y2="10.0"/>
+      <line x1="346.5" y1="290.0" x2="346.5" y2="10.0"/>
+      <line x1="10.0" y1="266.7" x2="370.0" y2="266.7"/>
+      <line x1="10.0" y1="227.8" x2="370.0" y2="227.8"/>
+      <line x1="10.0" y1="188.9" x2="370.0" y2="188.9"/>
+      <line x1="10.0" y1="150.0" x2="370.0" y2="150.0"/>
+      <line x1="10.0" y1="111.1" x2="370.0" y2="111.1"/>
+      <line x1="10.0" y1="72.2" x2="370.0" y2="72.2"/>
+      <line x1="10.0" y1="33.3" x2="370.0" y2="33.3"/>
+    </g>
+    <g id="gq124-1-piecewise-axes" stroke="black" stroke-width="2">
+      <line id="gq124-1-piecewise-__line-16" x1="10.0" y1="150.0" x2="370.0" y2="150.0" stroke="black" stroke-width="2"/>
+      <g id="gq124-1-piecewise-__g-0">
+        <line id="gq124-1-piecewise-__line-17" x1="33.5" y1="153.0" x2="33.5" y2="147.0"/>
+        <line id="gq124-1-piecewise-__line-18" x1="72.6" y1="153.0" x2="72.6" y2="147.0"/>
+        <line id="gq124-1-piecewise-__line-19" x1="111.7" y1="153.0" x2="111.7" y2="147.0"/>
+        <line id="gq124-1-piecewise-__line-20" x1="150.9" y1="153.0" x2="150.9" y2="147.0"/>
+        <line id="gq124-1-piecewise-__line-21" x1="229.1" y1="153.0" x2="229.1" y2="147.0"/>
+        <line id="gq124-1-piecewise-__line-22" x1="268.3" y1="153.0" x2="268.3" y2="147.0"/>
+        <line id="gq124-1-piecewise-__line-23" x1="307.4" y1="153.0" x2="307.4" y2="147.0"/>
+        <line id="gq124-1-piecewise-__line-24" x1="346.5" y1="153.0" x2="346.5" y2="147.0"/>
+        <line id="gq124-1-piecewise-__line-25" x1="33.5" y1="153.0" x2="33.5" y2="147.0"/>
+        <line id="gq124-1-piecewise-__line-26" x1="72.6" y1="153.0" x2="72.6" y2="147.0"/>
+        <line id="gq124-1-piecewise-__line-27" x1="111.7" y1="153.0" x2="111.7" y2="147.0"/>
+        <line id="gq124-1-piecewise-__line-28" x1="150.9" y1="153.0" x2="150.9" y2="147.0"/>
+        <line id="gq124-1-piecewise-__line-29" x1="229.1" y1="153.0" x2="229.1" y2="147.0"/>
+        <line id="gq124-1-piecewise-__line-30" x1="268.3" y1="153.0" x2="268.3" y2="147.0"/>
+        <line id="gq124-1-piecewise-__line-31" x1="307.4" y1="153.0" x2="307.4" y2="147.0"/>
+        <line id="gq124-1-piecewise-__line-32" x1="346.5" y1="153.0" x2="346.5" y2="147.0"/>
+      </g>
+      <line id="gq124-1-piecewise-__line-33" x1="190.0" y1="290.0" x2="190.0" y2="10.0" stroke="black" stroke-width="2"/>
+      <g id="gq124-1-piecewise-__g-1">
+        <line id="gq124-1-piecewise-__line-34" x1="187.0" y1="266.7" x2="193.0" y2="266.7"/>
+        <line id="gq124-1-piecewise-__line-35" x1="187.0" y1="227.8" x2="193.0" y2="227.8"/>
+        <line id="gq124-1-piecewise-__line-36" x1="187.0" y1="188.9" x2="193.0" y2="188.9"/>
+        <line id="gq124-1-piecewise-__line-37" x1="187.0" y1="111.1" x2="193.0" y2="111.1"/>
+        <line id="gq124-1-piecewise-__line-38" x1="187.0" y1="72.2" x2="193.0" y2="72.2"/>
+        <line id="gq124-1-piecewise-__line-39" x1="187.0" y1="33.3" x2="193.0" y2="33.3"/>
+        <line id="gq124-1-piecewise-__line-40" x1="187.0" y1="266.7" x2="193.0" y2="266.7"/>
+        <line id="gq124-1-piecewise-__line-41" x1="187.0" y1="227.8" x2="193.0" y2="227.8"/>
+        <line id="gq124-1-piecewise-__line-42" x1="187.0" y1="188.9" x2="193.0" y2="188.9"/>
+        <line id="gq124-1-piecewise-__line-43" x1="187.0" y1="111.1" x2="193.0" y2="111.1"/>
+        <line id="gq124-1-piecewise-__line-44" x1="187.0" y1="72.2" x2="193.0" y2="72.2"/>
+        <line id="gq124-1-piecewise-__line-45" x1="187.0" y1="33.3" x2="193.0" y2="33.3"/>
+      </g>
+    </g>
+    <g id="gq124-1-piecewise-__label-0" transform="translate(33.5,161.0) translate(-7.5,-0.0)">
+      <g id="gq124-1-piecewise-__g-2">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.256px" role="img" focusable="false" viewBox="0 -677 833 677" x="0.0" y="0.0">
+          <defs>
+            <path id="gq124-1-piecewise-MJX-2-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="gq124-1-piecewise-MJX-2-NCM-N-34" d="M353 677C344 677 336 672 330 663L28 199L28 163L289 163L289 81C289 63 285 51 278 46C271 41 252 39 219 39L194 39L194 0C223 2 269 3 331 3C393 3 439 2 468 0L468 39L443 39C410 39 391 41 384 46C377 51 373 63 373 81L373 163L471 163L471 202L373 202L373 660C373 670 366 677 353 677M295 553L295 202L67 202Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-4}" data-semantic-speech="minus 4">
+                <use data-c="2D" xlink:href="#gq124-1-piecewise-MJX-2-NCM-N-2D"/>
+                <use data-c="34" xlink:href="#gq124-1-piecewise-MJX-2-NCM-N-34" transform="translate(333,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="gq124-1-piecewise-__label-1" transform="translate(72.6,161.0) translate(-7.5,-0.0)">
+      <g id="gq124-1-piecewise-__g-3">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="15.080px" height="12.456px" role="img" focusable="false" viewBox="0 -666 833 688" x="0.0" y="0.0">
+          <defs>
+            <path id="gq124-1-piecewise-MJX-3-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="gq124-1-piecewise-MJX-3-NCM-N-33" d="M303 353C369 378 431 441 431 526C431 569 410 604 369 631C333 654 292 666 246 666C201 666 162 654 127 631C88 605 68 571 68 528C68 495 90 472 122 472C154 472 176 495 176 527C176 560 157 578 119 580C145 615 186 633 242 633C302 633 332 598 332 527C332 485 324 450 309 421C282 373 245 364 183 364C171 362 165 357 165 348C165 333 172 333 192 333L235 333C310 333 348 280 348 173C348 88 317 14 241 14C176 14 128 36 99 80C134 79 160 105 160 139C160 173 135 198 101 198C62 198 42 178 42 137C42 88 64 49 108 18C147-9 193-22 244-22C301-22 350-3 393 34C436 71 457 117 457 173C457 267 383 332 303 353Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-3}" data-semantic-speech="minus 3">
+                <use data-c="2D" xlink:href="#gq124-1-piecewise-MJX-3-NCM-N-2D"/>
+                <use data-c="33" xlink:href="#gq124-1-piecewise-MJX-3-NCM-N-33" transform="translate(333,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="gq124-1-piecewise-__label-2" transform="translate(111.7,161.0) translate(-7.5,-0.0)">
+      <g id="gq124-1-piecewise-__g-4">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
+          <defs>
+            <path id="gq124-1-piecewise-MJX-4-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="gq124-1-piecewise-MJX-4-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-2}" data-semantic-speech="minus 2">
+                <use data-c="2D" xlink:href="#gq124-1-piecewise-MJX-4-NCM-N-2D"/>
+                <use data-c="32" xlink:href="#gq124-1-piecewise-MJX-4-NCM-N-32" transform="translate(333,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="gq124-1-piecewise-__label-3" transform="translate(150.9,161.0) translate(-7.5,-0.0)">
+      <g id="gq124-1-piecewise-__g-5">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
+          <defs>
+            <path id="gq124-1-piecewise-MJX-5-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="gq124-1-piecewise-MJX-5-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-1}" data-semantic-speech="minus 1">
+                <use data-c="2D" xlink:href="#gq124-1-piecewise-MJX-5-NCM-N-2D"/>
+                <use data-c="31" xlink:href="#gq124-1-piecewise-MJX-5-NCM-N-31" transform="translate(333,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="gq124-1-piecewise-__label-4" transform="translate(229.1,161.0) translate(-4.5,-0.0)">
+      <g id="gq124-1-piecewise-__g-6">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+          <defs>
+            <path id="gq124-1-piecewise-MJX-6-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{1}" data-semantic-speech="1">
+                <use data-c="31" xlink:href="#gq124-1-piecewise-MJX-6-NCM-N-31"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="gq124-1-piecewise-__label-5" transform="translate(268.3,161.0) translate(-4.5,-0.0)">
+      <g id="gq124-1-piecewise-__g-7">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+          <defs>
+            <path id="gq124-1-piecewise-MJX-7-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{2}" data-semantic-speech="2">
+                <use data-c="32" xlink:href="#gq124-1-piecewise-MJX-7-NCM-N-32"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="gq124-1-piecewise-__label-6" transform="translate(307.4,161.0) translate(-4.5,-0.0)">
+      <g id="gq124-1-piecewise-__g-8">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="9.048px" height="12.456px" role="img" focusable="false" viewBox="0 -666 500 688" x="0.0" y="0.0">
+          <defs>
+            <path id="gq124-1-piecewise-MJX-8-NCM-N-33" d="M303 353C369 378 431 441 431 526C431 569 410 604 369 631C333 654 292 666 246 666C201 666 162 654 127 631C88 605 68 571 68 528C68 495 90 472 122 472C154 472 176 495 176 527C176 560 157 578 119 580C145 615 186 633 242 633C302 633 332 598 332 527C332 485 324 450 309 421C282 373 245 364 183 364C171 362 165 357 165 348C165 333 172 333 192 333L235 333C310 333 348 280 348 173C348 88 317 14 241 14C176 14 128 36 99 80C134 79 160 105 160 139C160 173 135 198 101 198C62 198 42 178 42 137C42 88 64 49 108 18C147-9 193-22 244-22C301-22 350-3 393 34C436 71 457 117 457 173C457 267 383 332 303 353Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{3}" data-semantic-speech="3">
+                <use data-c="33" xlink:href="#gq124-1-piecewise-MJX-8-NCM-N-33"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="gq124-1-piecewise-__label-7" transform="translate(346.5,161.0) translate(-4.5,-0.0)">
+      <g id="gq124-1-piecewise-__g-9">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.256px" role="img" focusable="false" viewBox="0 -677 500 677" x="0.0" y="0.0">
+          <defs>
+            <path id="gq124-1-piecewise-MJX-9-NCM-N-34" d="M353 677C344 677 336 672 330 663L28 199L28 163L289 163L289 81C289 63 285 51 278 46C271 41 252 39 219 39L194 39L194 0C223 2 269 3 331 3C393 3 439 2 468 0L468 39L443 39C410 39 391 41 384 46C377 51 373 63 373 81L373 163L471 163L471 202L373 202L373 660C373 670 366 677 353 677M295 553L295 202L67 202Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{4}" data-semantic-speech="4">
+                <use data-c="34" xlink:href="#gq124-1-piecewise-MJX-9-NCM-N-34"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="gq124-1-piecewise-__label-8" transform="translate(179.0,266.7) translate(-15.1,-6.2)">
+      <g id="gq124-1-piecewise-__g-10">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="15.080px" height="12.456px" role="img" focusable="false" viewBox="0 -666 833 688" x="0.0" y="0.0">
+          <defs>
+            <path id="gq124-1-piecewise-MJX-10-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="gq124-1-piecewise-MJX-10-NCM-N-33" d="M303 353C369 378 431 441 431 526C431 569 410 604 369 631C333 654 292 666 246 666C201 666 162 654 127 631C88 605 68 571 68 528C68 495 90 472 122 472C154 472 176 495 176 527C176 560 157 578 119 580C145 615 186 633 242 633C302 633 332 598 332 527C332 485 324 450 309 421C282 373 245 364 183 364C171 362 165 357 165 348C165 333 172 333 192 333L235 333C310 333 348 280 348 173C348 88 317 14 241 14C176 14 128 36 99 80C134 79 160 105 160 139C160 173 135 198 101 198C62 198 42 178 42 137C42 88 64 49 108 18C147-9 193-22 244-22C301-22 350-3 393 34C436 71 457 117 457 173C457 267 383 332 303 353Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-3}" data-semantic-speech="minus 3">
+                <use data-c="2D" xlink:href="#gq124-1-piecewise-MJX-10-NCM-N-2D"/>
+                <use data-c="33" xlink:href="#gq124-1-piecewise-MJX-10-NCM-N-33" transform="translate(333,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="gq124-1-piecewise-__label-9" transform="translate(179.0,227.8) translate(-15.1,-6.0)">
+      <g id="gq124-1-piecewise-__g-11">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
+          <defs>
+            <path id="gq124-1-piecewise-MJX-11-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="gq124-1-piecewise-MJX-11-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-2}" data-semantic-speech="minus 2">
+                <use data-c="2D" xlink:href="#gq124-1-piecewise-MJX-11-NCM-N-2D"/>
+                <use data-c="32" xlink:href="#gq124-1-piecewise-MJX-11-NCM-N-32" transform="translate(333,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="gq124-1-piecewise-__label-10" transform="translate(179.0,188.9) translate(-15.1,-6.0)">
+      <g id="gq124-1-piecewise-__g-12">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
+          <defs>
+            <path id="gq124-1-piecewise-MJX-12-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+            <path id="gq124-1-piecewise-MJX-12-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-1}" data-semantic-speech="minus 1">
+                <use data-c="2D" xlink:href="#gq124-1-piecewise-MJX-12-NCM-N-2D"/>
+                <use data-c="31" xlink:href="#gq124-1-piecewise-MJX-12-NCM-N-31" transform="translate(333,0)"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="gq124-1-piecewise-__label-11" transform="translate(179.0,111.1) translate(-9.0,-6.0)">
+      <g id="gq124-1-piecewise-__g-13">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+          <defs>
+            <path id="gq124-1-piecewise-MJX-13-NCM-N-31" d="M269 666C228 624 168 603 89 603L89 564C141 564 184 572 217 588L217 82C217 64 213 52 204 47C195 42 170 39 130 39L95 39L95 0C120 2 174 3 257 3C340 3 394 2 419 0L419 39L384 39C343 39 318 42 310 47C302 52 297 64 297 82L297 636C297 660 295 666 269 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{1}" data-semantic-speech="1">
+                <use data-c="31" xlink:href="#gq124-1-piecewise-MJX-13-NCM-N-31"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="gq124-1-piecewise-__label-12" transform="translate(179.0,72.2) translate(-9.0,-6.0)">
+      <g id="gq124-1-piecewise-__g-14">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+          <defs>
+            <path id="gq124-1-piecewise-MJX-14-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{2}" data-semantic-speech="2">
+                <use data-c="32" xlink:href="#gq124-1-piecewise-MJX-14-NCM-N-32"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+    <g id="gq124-1-piecewise-__label-13" transform="translate(179.0,33.3) translate(-9.0,-6.2)">
+      <g id="gq124-1-piecewise-__g-15">
+        <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="9.048px" height="12.456px" role="img" focusable="false" viewBox="0 -666 500 688" x="0.0" y="0.0">
+          <defs>
+            <path id="gq124-1-piecewise-MJX-15-NCM-N-33" d="M303 353C369 378 431 441 431 526C431 569 410 604 369 631C333 654 292 666 246 666C201 666 162 654 127 631C88 605 68 571 68 528C68 495 90 472 122 472C154 472 176 495 176 527C176 560 157 578 119 580C145 615 186 633 242 633C302 633 332 598 332 527C332 485 324 450 309 421C282 373 245 364 183 364C171 362 165 357 165 348C165 333 172 333 192 333L235 333C310 333 348 280 348 173C348 88 317 14 241 14C176 14 128 36 99 80C134 79 160 105 160 139C160 173 135 198 101 198C62 198 42 178 42 137C42 88 64 49 108 18C147-9 193-22 244-22C301-22 350-3 393 34C436 71 457 117 457 173C457 267 383 332 303 353Z"/>
+          </defs>
+          <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+            <g data-mml-node="math">
+              <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{3}" data-semantic-speech="3">
+                <use data-c="33" xlink:href="#gq124-1-piecewise-MJX-15-NCM-N-33"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </g>
+    </g>
+  </g>
+  <path id="gq124-1-piecewise-__path-0" d="M 33.5 111.1 L 111.7 266.7 L 229.1 33.3 L 307.4 188.9 L 346.5 111.1" stroke="#0072CE" stroke-width="3" fill="none" clip-path="url(#gq124-1-piecewise-__clipPath-1)"/>
+  <circle id="gq124-1-piecewise-__circle-0" cx="33.5" cy="111.1" r="3.5" stroke="black" stroke-width="2" fill="#0072CE"/>
+  <circle id="gq124-1-piecewise-__circle-1" cx="111.7" cy="266.7" r="3.5" stroke="black" stroke-width="2" fill="#0072CE"/>
+  <circle id="gq124-1-piecewise-__circle-2" cx="229.1" cy="33.3" r="3.5" stroke="black" stroke-width="2" fill="#0072CE"/>
+  <circle id="gq124-1-piecewise-__circle-3" cx="307.4" cy="188.9" r="3.5" stroke="black" stroke-width="2" fill="#0072CE"/>
+  <circle id="gq124-1-piecewise-__circle-4" cx="346.5" cy="111.1" r="3.5" stroke="black" stroke-width="2" fill="#0072CE"/>
+</svg>

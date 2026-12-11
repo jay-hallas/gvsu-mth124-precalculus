@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="wa4-124-kite-figure" width="350" height="310" viewBox="0 0 350 310">
+  <defs>
+    <clipPath id="wa4-124-kite-__clipPath-0">
+      <rect x="5.0" y="5.0" width="340.0" height="300.0"/>
+    </clipPath>
+    <clipPath id="wa4-124-kite-__clipPath-1">
+      <rect x="5.0" y="5.0" width="340.0" height="300.0"/>
+    </clipPath>
+  </defs>
+  <line id="wa4-124-kite-__line-0" x1="18.1" y1="274.6" x2="334.1" y2="274.6" stroke="black" stroke-width="2" fill="none"/>
+  <line id="wa4-124-kite-__line-1" x1="39.9" y1="274.6" x2="39.9" y2="285.4" stroke="black" stroke-width="3" fill="none"/>
+  <g id="wa4-124-kite-__label-0" transform="translate(39.9,296.3) translate(2.2,0.0)">
+    <g id="wa4-124-kite-__g-0">
+      <text font-family="sans-serif" font-size="14">stake</text>
+    </g>
+  </g>
+  <line id="wa4-124-kite-__line-2" x1="39.9" y1="274.6" x2="297.5" y2="73.8" stroke="#0072CE" stroke-width="3" fill="none"/>
+  <g id="wa4-124-kite-__label-1" transform="translate(148.8,161.5) translate(2.2,0.0)">
+    <g id="wa4-124-kite-__g-1">
+      <text font-family="sans-serif" font-size="14" fill="#0072CE">150 ft</text>
+    </g>
+  </g>
+  <line id="wa4-124-kite-__line-3" x1="297.5" y1="274.6" x2="297.5" y2="73.8" stroke="black" stroke-width="2" stroke-dasharray="6 6" fill="none"/>
+  <line id="wa4-124-kite-__line-4" x1="284.4" y1="274.6" x2="284.4" y2="261.5" stroke="black" stroke-width="2" fill="none"/>
+  <line id="wa4-124-kite-__line-5" x1="284.4" y1="261.5" x2="297.5" y2="261.5" stroke="black" stroke-width="2" fill="none"/>
+  <path id="wa4-124-kite-__path-0" stroke="black" stroke-width="2" fill="none" d="M 62.0 257.4 L 62.1 257.5 L 62.2 257.6 L 62.3 257.8 L 62.4 257.9 L 62.5 258.1 L 62.6 258.2 L 62.7 258.4 L 62.8 258.5 L 62.9 258.7 L 63.0 258.9 L 63.2 259.0 L 63.3 259.2 L 63.4 259.3 L 63.5 259.5 L 63.6 259.6 L 63.7 259.8 L 63.8 259.9 L 63.8 260.1 L 63.9 260.3 L 64.0 260.4 L 64.1 260.6 L 64.2 260.7 L 64.3 260.9 L 64.4 261.1 L 64.5 261.2 L 64.6 261.4 L 64.7 261.6 L 64.8 261.7 L 64.8 261.9 L 64.9 262.0 L 65.0 262.2 L 65.1 262.4 L 65.2 262.5 L 65.2 262.7 L 65.3 262.9 L 65.4 263.1 L 65.5 263.2 L 65.5 263.4 L 65.6 263.6 L 65.7 263.7 L 65.8 263.9 L 65.8 264.1 L 65.9 264.2 L 66.0 264.4 L 66.0 264.6 L 66.1 264.8 L 66.2 264.9 L 66.2 265.1 L 66.3 265.3 L 66.4 265.5 L 66.4 265.6 L 66.5 265.8 L 66.5 266.0 L 66.6 266.2 L 66.6 266.3 L 66.7 266.5 L 66.7 266.7 L 66.8 266.9 L 66.8 267.1 L 66.9 267.2 L 66.9 267.4 L 67.0 267.6 L 67.0 267.8 L 67.1 268.0 L 67.1 268.1 L 67.2 268.3 L 67.2 268.5 L 67.2 268.7 L 67.3 268.9 L 67.3 269.0 L 67.4 269.2 L 67.4 269.4 L 67.4 269.6 L 67.5 269.8 L 67.5 270.0 L 67.5 270.1 L 67.5 270.3 L 67.6 270.5 L 67.6 270.7 L 67.6 270.9 L 67.7 271.1 L 67.7 271.2 L 67.7 271.4 L 67.7 271.6 L 67.7 271.8 L 67.8 272.0 L 67.8 272.2 L 67.8 272.3 L 67.8 272.5 L 67.8 272.7 L 67.8 272.9 L 67.8 273.1 L 67.8 273.3 L 67.8 273.5 L 67.9 273.6 L 67.9 273.8 L 67.9 274.0 L 67.9 274.2 L 67.9 274.4 L 67.9 274.6"/>
+  <g id="wa4-124-kite-__label-2" transform="translate(105.3,255.0) translate(-12.4,-6.3)">
+    <g id="wa4-124-kite-__g-2">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="24.872px" height="12.632px" role="img" focusable="false" viewBox="0 -675.9 1374.3 697.9" x="0.0" y="0.0">
+        <defs>
+          <path id="wa4-124-kite-MJX-2-NCM-N-33" d="M303 353C369 378 431 441 431 526C431 569 410 604 369 631C333 654 292 666 246 666C201 666 162 654 127 631C88 605 68 571 68 528C68 495 90 472 122 472C154 472 176 495 176 527C176 560 157 578 119 580C145 615 186 633 242 633C302 633 332 598 332 527C332 485 324 450 309 421C282 373 245 364 183 364C171 362 165 357 165 348C165 333 172 333 192 333L235 333C310 333 348 280 348 173C348 88 317 14 241 14C176 14 128 36 99 80C134 79 160 105 160 139C160 173 135 198 101 198C62 198 42 178 42 137C42 88 64 49 108 18C147-9 193-22 244-22C301-22 350-3 393 34C436 71 457 117 457 173C457 267 383 332 303 353Z"/>
+          <path id="wa4-124-kite-MJX-2-NCM-N-38" d="M250 666C201 666 158 650 122 618C86 586 68 546 68 497C68 456 83 419 113 386C120 378 142 361 179 335C88 288 42 227 42 153C42 100 64 57 107 24C147-7 194-22 249-22C305-22 354-4 395 32C436 68 457 115 457 170C457 216 441 257 408 294C396 307 365 330 316 361C393 402 431 454 431 515C431 606 344 666 250 666M379 515C379 463 348 418 286 381L167 459C136 479 120 505 120 536C120 596 185 633 249 633C318 633 379 584 379 515M250 14C168 14 99 73 99 153C99 220 136 274 210 315L328 240C376 209 400 174 400 134C400 62 325 14 250 14Z"/>
+          <path id="wa4-124-kite-MJX-2-NCM-N-2218" d="M356 250C356 300 347 321 312 356C283 385 247 400 206 400C124 400 56 332 56 250C56 168 124 100 206 100C288 100 356 168 356 250M309 250C309 208 303 200 279 177C259 157 235 147 206 147C149 147 103 193 103 250C103 307 149 353 206 353C263 353 309 307 309 250Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="msup" data-semantic-type="superscript" data-semantic-role="integer" data-semantic-annotation="depth:1" data-semantic-id="2" data-semantic-children="0,1" data-semantic-attributes="latex:38^\circ" data-semantic-speech="38 Superscript ring">
+              <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="clearspeak:simple;nemeth:number;depth:2" data-semantic-id="0" data-semantic-parent="2" data-semantic-attributes="latex:38" data-semantic-speech="38" data-semantic-prefix="Base">
+                <use data-c="33" xlink:href="#wa4-124-kite-MJX-2-NCM-N-33"/>
+                <use data-c="38" xlink:href="#wa4-124-kite-MJX-2-NCM-N-38" transform="translate(500,0)"/>
+              </g>
+              <g data-mml-node="mo" transform="translate(1033,393.1) scale(0.707)" data-semantic-type="operator" data-semantic-role="multiplication" data-semantic-annotation="depth:2" data-semantic-id="1" data-semantic-parent="2" data-semantic-attributes="latex:\circ" data-semantic-speech="ring" data-semantic-prefix="Exponent">
+                <use data-c="2218" xlink:href="#wa4-124-kite-MJX-2-NCM-N-2218"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <path id="wa4-124-kite-__path-1" d="M 297.5 73.8 L 314.9 45.5 L 297.5 17.3 L 280.1 45.5 Z" stroke="#002967" stroke-width="2" fill="none" clip-path="url(#wa4-124-kite-__clipPath-1)"/>
+  <line id="wa4-124-kite-__line-6" x1="297.5" y1="73.8" x2="297.5" y2="17.3" stroke="#002967" stroke-width="2" fill="none"/>
+  <line id="wa4-124-kite-__line-7" x1="280.1" y1="45.5" x2="314.9" y2="45.5" stroke="#002967" stroke-width="2" fill="none"/>
+</svg>

@@ -2233,6 +2233,474 @@ var ptx_lunr_docs = [
   "body": "  The graph of a polynomial is shown below. The arrows show that the graph keeps going in the same direction.   An M-shaped polynomial graph with both ends going down.  The graph rises from the lower left, crosses the x-axis at x = -3, reaches a high point, falls through the origin, dips below the axis, rises through x = 2 to a second high point, and falls through x = 5 to the lower right.    q(x) = -0.1*(x + 3)*x*(x - 2)*(x - 5)             Find all zeros of .    , , , and .      Is the degree of even or odd? Is its leading coefficient positive or negative?    Even degree, because both ends go the same direction. Negative leading coefficient, because both ends go down.      Describe the end behavior of .    As , ; as , .    "
 },
 {
+  "id": "xr124-lt1",
+  "level": "1",
+  "url": "xr124-lt1.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT1: Function Notation",
+  "body": " LT1: Function Notation   On the final, this learning target is one question. You evaluate a formula at an input, read an output from a graph, and solve an equation like from the graph, giving every solution. is the height of the graph at . To solve , find every input where the height of the graph is .       Evaluate each function at the given input. Show each step.     Let . Find .         Let . Find .     The exponent applies only to , so square first: , and then . Multiplying before squaring gives , which is not correct.      Let . Find .         Let . Find .             Use the graph of shown below. The graph starts at and ends at .   A graph made of four straight pieces that rises, falls, falls more steeply, and rises again.   A coordinate grid with x from negative 7 to 6 and y from negative 5 to 5. The graph of g is made of straight segments connecting (negative 6, negative 4), (negative 2, 4), (0, 2), (2, negative 2), and (5, 4). The endpoints at (negative 6, negative 4) and (5, 4) are marked with dots. The graph crosses the x-axis at x = negative 4, x = 1, and x = 3.                  Find and .    and . Go to each -value and read the height of the graph there.      Solve . Give every solution.    The graph has height where it crosses the -axis: , , and .      Solve . Give every solution.    Draw the horizontal line and see where it meets the graph: , , and .  Watch for answering instead. Solving asks for inputs, while asks for an output.      How many solutions does have? Explain.    None. The highest the graph reaches is , so the line never meets it.        A drain is opened at the bottom of a full water tank. The amount of water in the tank, in gallons, minutes after the drain is opened is .     Find and explain what it means in this context.    . Ten minutes after the drain is opened, the tank holds gallons of water.      Solve and explain what your answer means.     The tank holds gallons minutes after the drain is opened.      "
+},
+{
+  "id": "xr124-lt1-evaluate",
+  "level": "2",
+  "url": "xr124-lt1.html#xr124-lt1-evaluate",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Evaluate each function at the given input. Show each step.     Let . Find .         Let . Find .     The exponent applies only to , so square first: , and then . Multiplying before squaring gives , which is not correct.      Let . Find .         Let . Find .       "
+},
+{
+  "id": "xr124-lt1-graph",
+  "level": "2",
+  "url": "xr124-lt1.html#xr124-lt1-graph",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Use the graph of shown below. The graph starts at and ends at .   A graph made of four straight pieces that rises, falls, falls more steeply, and rises again.   A coordinate grid with x from negative 7 to 6 and y from negative 5 to 5. The graph of g is made of straight segments connecting (negative 6, negative 4), (negative 2, 4), (0, 2), (2, negative 2), and (5, 4). The endpoints at (negative 6, negative 4) and (5, 4) are marked with dots. The graph crosses the x-axis at x = negative 4, x = 1, and x = 3.                  Find and .    and . Go to each -value and read the height of the graph there.      Solve . Give every solution.    The graph has height where it crosses the -axis: , , and .      Solve . Give every solution.    Draw the horizontal line and see where it meets the graph: , , and .  Watch for answering instead. Solving asks for inputs, while asks for an output.      How many solutions does have? Explain.    None. The highest the graph reaches is , so the line never meets it.    "
+},
+{
+  "id": "xr124-lt1-context",
+  "level": "2",
+  "url": "xr124-lt1.html#xr124-lt1-context",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  A drain is opened at the bottom of a full water tank. The amount of water in the tank, in gallons, minutes after the drain is opened is .     Find and explain what it means in this context.    . Ten minutes after the drain is opened, the tank holds gallons of water.      Solve and explain what your answer means.     The tank holds gallons minutes after the drain is opened.    "
+},
+{
+  "id": "xr124-lt2",
+  "level": "1",
+  "url": "xr124-lt2.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT2: Average Rate of Change",
+  "body": " LT2: Average Rate of Change   On the final, this learning target is one question. You find the average rate of change of a formula on an interval, then find an average rate of change from a table in context, with units, and explain what it means. On , the average rate of change is , in output units per input unit. To explain it, give the interval, the average change, and the units.       Find the average rate of change of each function on the given interval. Show the two function values you use.     on    and .      on    and .      on    and .  Watch for . The square happens first, so .          An oven is turned on to preheat. The table shows the temperature of the oven, in degrees Fahrenheit, minutes after it is turned on.          (minutes)         (°F)            Find the average rate of change of from to . Include units. Then write a sentence explaining what your answer means in this context.     During the first minutes after the oven is turned on, its temperature rises by an average of degrees Fahrenheit per minute.      Find the average rate of change of from to , and compare it with your answer above. What does the comparison tell you about how the oven heats up?     The oven heats much faster during the first minutes than during the next . From to minutes it has reached degrees and is no longer heating at all.        The table shows the total number of downloads of a new app, in thousands, weeks after it was released.          (weeks)         (thousands)            Find the average rate of change of from to . Include units, and explain what it means.     Between week and week after the release, the app gained an average of about downloads per week.      Find the average rate of change from to . Are downloads speeding up or slowing down?    thousand downloads per week. That is less than the earlier average, so new downloads are slowing down, even though the total is still growing.      "
+},
+{
+  "id": "xr124-lt2-formula",
+  "level": "2",
+  "url": "xr124-lt2.html#xr124-lt2-formula",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Find the average rate of change of each function on the given interval. Show the two function values you use.     on    and .      on    and .      on    and .  Watch for . The square happens first, so .    "
+},
+{
+  "id": "xr124-lt2-oven",
+  "level": "2",
+  "url": "xr124-lt2.html#xr124-lt2-oven",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  An oven is turned on to preheat. The table shows the temperature of the oven, in degrees Fahrenheit, minutes after it is turned on.          (minutes)         (°F)            Find the average rate of change of from to . Include units. Then write a sentence explaining what your answer means in this context.     During the first minutes after the oven is turned on, its temperature rises by an average of degrees Fahrenheit per minute.      Find the average rate of change of from to , and compare it with your answer above. What does the comparison tell you about how the oven heats up?     The oven heats much faster during the first minutes than during the next . From to minutes it has reached degrees and is no longer heating at all.    "
+},
+{
+  "id": "xr124-lt2-downloads",
+  "level": "2",
+  "url": "xr124-lt2.html#xr124-lt2-downloads",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  The table shows the total number of downloads of a new app, in thousands, weeks after it was released.          (weeks)         (thousands)            Find the average rate of change of from to . Include units, and explain what it means.     Between week and week after the release, the app gained an average of about downloads per week.      Find the average rate of change from to . Are downloads speeding up or slowing down?    thousand downloads per week. That is less than the earlier average, so new downloads are slowing down, even though the total is still growing.    "
+},
+{
+  "id": "xr124-lt3",
+  "level": "1",
+  "url": "xr124-lt3.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT3: Linear Functions",
+  "body": " LT3: Linear Functions   On the final, this learning target is one question. You write the equation of a line through two points in point-slope form and in slope-intercept form, then build a linear formula from two facts in a context and explain what its slope and vertical intercept mean. Slope: . Point-slope: . Slope-intercept: .       Find an equation of the line through each pair of points. Give your answer in point-slope form and in slope-intercept form.     and     Point-slope, using : .  Slope-intercept: , so .  Check with the other point: .      and     Point-slope, using : .  Slope-intercept: , so .  Check: .      and    , so the line is horizontal.  Point-slope: . Slope-intercept: .          An event hall charges a flat cleaning fee plus the same amount for each hour the hall is rented. A -hour event costs in total, and an -hour event costs in total. Let be the total cost, in dollars, of renting the hall for hours.     Find a formula for .    The two facts are the points and .  Point-slope: , so , which gives  Check: .      Write a sentence explaining what the slope of means in this context. Include units.    Each additional hour of renting the hall adds to the total cost.      What does the vertical intercept of mean in this context?    The vertical intercept, , is the cleaning fee: the cost before any hours are added.          A farm uses propane from a large tank at a steady rate. Six days after the tank is refilled, it holds gallons. Twenty days after it is refilled, it holds gallons. Let be the amount of propane in the tank, in gallons, days after it is refilled.     Find a formula for .    Use the points and .  , so , which gives      Explain what the slope and the vertical intercept of mean in this context. Include units.    Slope: the farm uses gallons of propane each day. Vertical intercept: right after it is refilled, the tank holds gallons.      How many days after it is refilled will the tank be empty?    gives . The tank will be empty a little less than days after it is refilled.      "
+},
+{
+  "id": "xr124-lt3-points",
+  "level": "2",
+  "url": "xr124-lt3.html#xr124-lt3-points",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Find an equation of the line through each pair of points. Give your answer in point-slope form and in slope-intercept form.     and     Point-slope, using : .  Slope-intercept: , so .  Check with the other point: .      and     Point-slope, using : .  Slope-intercept: , so .  Check: .      and    , so the line is horizontal.  Point-slope: . Slope-intercept: .    "
+},
+{
+  "id": "xr124-lt3-venue",
+  "level": "2",
+  "url": "xr124-lt3.html#xr124-lt3-venue",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  An event hall charges a flat cleaning fee plus the same amount for each hour the hall is rented. A -hour event costs in total, and an -hour event costs in total. Let be the total cost, in dollars, of renting the hall for hours.     Find a formula for .    The two facts are the points and .  Point-slope: , so , which gives  Check: .      Write a sentence explaining what the slope of means in this context. Include units.    Each additional hour of renting the hall adds to the total cost.      What does the vertical intercept of mean in this context?    The vertical intercept, , is the cleaning fee: the cost before any hours are added.    "
+},
+{
+  "id": "xr124-lt3-propane",
+  "level": "2",
+  "url": "xr124-lt3.html#xr124-lt3-propane",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  A farm uses propane from a large tank at a steady rate. Six days after the tank is refilled, it holds gallons. Twenty days after it is refilled, it holds gallons. Let be the amount of propane in the tank, in gallons, days after it is refilled.     Find a formula for .    Use the points and .  , so , which gives      Explain what the slope and the vertical intercept of mean in this context. Include units.    Slope: the farm uses gallons of propane each day. Vertical intercept: right after it is refilled, the tank holds gallons.      How many days after it is refilled will the tank be empty?    gives . The tank will be empty a little less than days after it is refilled.    "
+},
+{
+  "id": "xr124-lt4",
+  "level": "1",
+  "url": "xr124-lt4.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT4: Composition",
+  "body": " LT4: Composition   On the final, this learning target is one question. You evaluate compositions from a table, then find from formulas and simplify. : work from the inside out, finding first. With formulas, replace every in with in parentheses, then simplify. Remember that .       The table gives some values of and .                                         Find .    Inside first: . Then . So .      Find .    , then . So .      Find .    , then . So .      Find and . Are they the same?    .  .  They are not the same. The order of a composition matters.      Find the value of that makes .    Work from the outside in. In the row, the output comes from , so must be . In the row, , so .  Check: .          Find each composition and simplify.     Let and . Find .     Check with : and .      With the same and , find .    adds to whatever goes in, so      Let and . Find .     Watch for . The middle term is easy to lose.      Let and . Find , then use your answer to find .     . Check from the inside out: and .      "
+},
+{
+  "id": "xr124-lt4-table",
+  "level": "2",
+  "url": "xr124-lt4.html#xr124-lt4-table",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  The table gives some values of and .                                         Find .    Inside first: . Then . So .      Find .    , then . So .      Find .    , then . So .      Find and . Are they the same?    .  .  They are not the same. The order of a composition matters.      Find the value of that makes .    Work from the outside in. In the row, the output comes from , so must be . In the row, , so .  Check: .    "
+},
+{
+  "id": "xr124-lt4-formulas",
+  "level": "2",
+  "url": "xr124-lt4.html#xr124-lt4-formulas",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Find each composition and simplify.     Let and . Find .     Check with : and .      With the same and , find .    adds to whatever goes in, so      Let and . Find .     Watch for . The middle term is easy to lose.      Let and . Find , then use your answer to find .     . Check from the inside out: and .    "
+},
+{
+  "id": "xr124-lt5",
+  "level": "1",
+  "url": "xr124-lt5.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT5: Inverses",
+  "body": " LT5: Inverses   On the final, this learning target is one question. You decide which of two functions in a table has an inverse and explain how you know, evaluate that inverse at two outputs, and find a formula for the inverse of a linear function. A function has an inverse when no two different inputs share an output. means , so in a table, look for in the output row. For a formula, write , switch and , and solve for .       The table gives some values of and .                                         Which of or has an inverse? Explain how you know.    has an inverse. Every output of comes from exactly one input.  does not, because and . Two different inputs share the output , so the inverse would not know whether to send back to or to .      For the function that has an inverse, find its inverse evaluated at .    Find in the row: , so .      For the same function, find its inverse evaluated at .    , so .  Watch for looking up in the row. The inverse takes an output of as its input.      Find and .    , so .  , since , and then . A function undoes its inverse, so is always .          Find a formula for the inverse of each linear function. Check your answer.         . Check: .          . Check with a number: , and .          . The inverse undoes the steps of in reverse order: adds and then divides by , so the inverse multiplies by and then subtracts .        The function converts a temperature of degrees Celsius to degrees Fahrenheit.     Find a formula for . What does the inverse do?    Switch and solve: , so . The inverse is .  It converts a temperature in degrees Fahrenheit back to degrees Celsius.      Find and explain what it means.    . A temperature of degrees Fahrenheit is degrees Celsius.      "
+},
+{
+  "id": "xr124-lt5-table",
+  "level": "2",
+  "url": "xr124-lt5.html#xr124-lt5-table",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  The table gives some values of and .                                         Which of or has an inverse? Explain how you know.    has an inverse. Every output of comes from exactly one input.  does not, because and . Two different inputs share the output , so the inverse would not know whether to send back to or to .      For the function that has an inverse, find its inverse evaluated at .    Find in the row: , so .      For the same function, find its inverse evaluated at .    , so .  Watch for looking up in the row. The inverse takes an output of as its input.      Find and .    , so .  , since , and then . A function undoes its inverse, so is always .    "
+},
+{
+  "id": "xr124-lt5-formulas",
+  "level": "2",
+  "url": "xr124-lt5.html#xr124-lt5-formulas",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Find a formula for the inverse of each linear function. Check your answer.         . Check: .          . Check with a number: , and .          . The inverse undoes the steps of in reverse order: adds and then divides by , so the inverse multiplies by and then subtracts .    "
+},
+{
+  "id": "xr124-lt5-temperature",
+  "level": "2",
+  "url": "xr124-lt5.html#xr124-lt5-temperature",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  The function converts a temperature of degrees Celsius to degrees Fahrenheit.     Find a formula for . What does the inverse do?    Switch and solve: , so . The inverse is .  It converts a temperature in degrees Fahrenheit back to degrees Celsius.      Find and explain what it means.    . A temperature of degrees Fahrenheit is degrees Celsius.    "
+},
+{
+  "id": "xr124-lt6",
+  "level": "1",
+  "url": "xr124-lt6.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT6: Reading a Circular Function Graph",
+  "body": " LT6: Reading a Circular Function Graph   On the final, this learning target is one question. From the graph of a circular function, you find the maximum and minimum values, the equation of the midline, the amplitude, and the period. The midline is , the amplitude is , and the period is the horizontal distance from one maximum to the next.       The graph of a circular function is shown below.   A wave that starts at a maximum of 5, falls to a minimum of negative 1, and repeats every 10 units.   A smooth wave from x = 0 to x = 20. It starts at a maximum at (0, 5), falls to a minimum at (5, negative 1), rises to a maximum at (10, 5), falls to a minimum at (15, negative 1), and rises to (20, 5). It crosses its midline y = 2 at x = 2.5, 7.5, 12.5, and 17.5.     f(x) = 3*cos(pi*x\/5) + 2             Find the maximum and minimum values of , the equation of the midline, the amplitude, and the period.    Maximum: . Minimum: .  Midline: . Amplitude: .  Period: the maxima are at and , so the period is .          The graph of a circular function is shown below.   A wave below the x-axis that starts on its midline at negative 3, goes down first, and repeats every 4 units.   A smooth wave from x = 0 to x = 8. It starts at (0, negative 3), falls to a minimum at (1, negative 5), rises through (2, negative 3) to a maximum at (3, negative 1), and returns to (4, negative 3). The pattern repeats from x = 4 to x = 8.     f(x) = -2*sin(pi*x\/2) - 3             Find the maximum and minimum values of , the equation of the midline, the amplitude, and the period.    Maximum: . Minimum: .  Midline: . Amplitude: .  Period: the maxima are at and , so the period is .  The amplitude is a distance, so it is positive even though the whole graph is below the -axis.        The graph of a circular function is shown below.   A wave that starts at a minimum of negative 2, rises to a maximum of 4, and repeats every 12 units.   A smooth wave from x = 0 to x = 24. It starts at a minimum at (0, negative 2), rises to a maximum at (6, 4), falls to a minimum at (12, negative 2), rises to a maximum at (18, 4), and falls to (24, negative 2).     f(x) = -3*cos(pi*x\/6) + 1             Find the maximum and minimum values of , the equation of the midline, the amplitude, and the period.    Maximum: . Minimum: .  Midline: . Amplitude: .  Period: the minima are at and , so the period is . Measuring from one maximum to the next, to , gives the same answer.      Use your answers to write a formula for .    The graph starts at a minimum, so the base function is , with .  Check: , the minimum.      "
+},
+{
+  "id": "xr124-lt6-graph-1",
+  "level": "2",
+  "url": "xr124-lt6.html#xr124-lt6-graph-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  The graph of a circular function is shown below.   A wave that starts at a maximum of 5, falls to a minimum of negative 1, and repeats every 10 units.   A smooth wave from x = 0 to x = 20. It starts at a maximum at (0, 5), falls to a minimum at (5, negative 1), rises to a maximum at (10, 5), falls to a minimum at (15, negative 1), and rises to (20, 5). It crosses its midline y = 2 at x = 2.5, 7.5, 12.5, and 17.5.     f(x) = 3*cos(pi*x\/5) + 2             Find the maximum and minimum values of , the equation of the midline, the amplitude, and the period.    Maximum: . Minimum: .  Midline: . Amplitude: .  Period: the maxima are at and , so the period is .    "
+},
+{
+  "id": "xr124-lt6-graph-2",
+  "level": "2",
+  "url": "xr124-lt6.html#xr124-lt6-graph-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  The graph of a circular function is shown below.   A wave below the x-axis that starts on its midline at negative 3, goes down first, and repeats every 4 units.   A smooth wave from x = 0 to x = 8. It starts at (0, negative 3), falls to a minimum at (1, negative 5), rises through (2, negative 3) to a maximum at (3, negative 1), and returns to (4, negative 3). The pattern repeats from x = 4 to x = 8.     f(x) = -2*sin(pi*x\/2) - 3             Find the maximum and minimum values of , the equation of the midline, the amplitude, and the period.    Maximum: . Minimum: .  Midline: . Amplitude: .  Period: the maxima are at and , so the period is .  The amplitude is a distance, so it is positive even though the whole graph is below the -axis.    "
+},
+{
+  "id": "xr124-lt6-graph-3",
+  "level": "2",
+  "url": "xr124-lt6.html#xr124-lt6-graph-3",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  The graph of a circular function is shown below.   A wave that starts at a minimum of negative 2, rises to a maximum of 4, and repeats every 12 units.   A smooth wave from x = 0 to x = 24. It starts at a minimum at (0, negative 2), rises to a maximum at (6, 4), falls to a minimum at (12, negative 2), rises to a maximum at (18, 4), and falls to (24, negative 2).     f(x) = -3*cos(pi*x\/6) + 1             Find the maximum and minimum values of , the equation of the midline, the amplitude, and the period.    Maximum: . Minimum: .  Midline: . Amplitude: .  Period: the minima are at and , so the period is . Measuring from one maximum to the next, to , gives the same answer.      Use your answers to write a formula for .    The graph starts at a minimum, so the base function is , with .  Check: , the minimum.    "
+},
+{
+  "id": "xr124-lt7",
+  "level": "1",
+  "url": "xr124-lt7.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT7: Formulas for Circular Functions",
+  "body": " LT7: Formulas for Circular Functions   On the final, this learning target is one question about something that turns or repeats, with no picture given. You decide where the model starts, find the maximum, minimum, midline, amplitude, period, and , and write the formula. Draw a picture before you start. Use with amplitude , midline , and . Start at the maximum: . Start at the minimum: . On the midline going up: . On the midline going down: . Use radian mode.       This problem does not include a picture. Draw one before you start.  The center of a pinwheel is inches above the ground, and the tip of each blade is inches from the center. The pinwheel spins steadily and makes one full turn every seconds. At , the tip of one blade points straight up. Let be the height of that blade tip above the ground, in inches, seconds after it points straight up.     At , where does the model start? Which base function matches?    Pointing straight up is as high as the tip gets, so the model starts at the maximum. The base function is .      Find the maximum and minimum heights of the tip. Use them to find the midline and the amplitude.    Maximum: inches. Minimum: inches.  Midline: , the height of the center. Amplitude: , the length from the center to the tip.      Find the period and , then write a formula for .    Period: seconds. .          This problem does not include a picture. Draw one before you start.  On a carousel, a horse moves smoothly up and down as the ride turns. Its saddle is feet above the platform at its highest and feet above the platform at its lowest, and it completes one full up-and-down cycle every seconds. At , the saddle is at its lowest point. Let be the height of the saddle above the platform, in feet, seconds after it is at its lowest point.     At , where does the model start? Which base function matches?    The model starts at the minimum, so the base function is .      Find the midline and the amplitude.    Midline: . Amplitude: .      Find the period and , then write a formula for .    Period: seconds. .  Check: , the lowest height, and , the highest, half a period later.          This problem does not include a picture. Draw one before you start.  A bicycle is turned upside down for a repair, and its front wheel is spun at a steady speed. The hub of the wheel is inches above the floor, and the valve stem is inches from the hub. The wheel makes one full turn every seconds. At , the valve stem is level with the hub and moving down. Let be the height of the valve stem above the floor, in inches, seconds after that moment.     At , where does the model start? Which base function matches?    Level with the hub means on the midline, and it is moving down. The base function is .      Find the maximum, minimum, midline, and amplitude.    Maximum: inches. Minimum: inches. Midline: . Amplitude: .      Find the period and , then write a formula for .    Period: seconds. .        On a spring day, the temperature in a city rises and falls between a low of degrees Fahrenheit at 3 a.m. and a high of degrees Fahrenheit at 3 p.m., and the pattern repeats every hours. Let be the temperature, in degrees Fahrenheit, hours after 9 a.m.     At 9 a.m., where is the temperature in its cycle? Which base function matches?    9 a.m. is halfway between the low at 3 a.m. and the high at 3 p.m., so the temperature is on the midline and rising. The base function is .      Write a formula for .    Midline: . Amplitude: . Period: hours, so .  Check: 3 p.m. is , and .      Use your formula to find the temperature at 1 p.m.    1 p.m. is . degrees Fahrenheit. Make sure your calculator is in radian mode.      "
+},
+{
+  "id": "xr124-lt7-pinwheel",
+  "level": "2",
+  "url": "xr124-lt7.html#xr124-lt7-pinwheel",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  This problem does not include a picture. Draw one before you start.  The center of a pinwheel is inches above the ground, and the tip of each blade is inches from the center. The pinwheel spins steadily and makes one full turn every seconds. At , the tip of one blade points straight up. Let be the height of that blade tip above the ground, in inches, seconds after it points straight up.     At , where does the model start? Which base function matches?    Pointing straight up is as high as the tip gets, so the model starts at the maximum. The base function is .      Find the maximum and minimum heights of the tip. Use them to find the midline and the amplitude.    Maximum: inches. Minimum: inches.  Midline: , the height of the center. Amplitude: , the length from the center to the tip.      Find the period and , then write a formula for .    Period: seconds. .    "
+},
+{
+  "id": "xr124-lt7-carousel",
+  "level": "2",
+  "url": "xr124-lt7.html#xr124-lt7-carousel",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  This problem does not include a picture. Draw one before you start.  On a carousel, a horse moves smoothly up and down as the ride turns. Its saddle is feet above the platform at its highest and feet above the platform at its lowest, and it completes one full up-and-down cycle every seconds. At , the saddle is at its lowest point. Let be the height of the saddle above the platform, in feet, seconds after it is at its lowest point.     At , where does the model start? Which base function matches?    The model starts at the minimum, so the base function is .      Find the midline and the amplitude.    Midline: . Amplitude: .      Find the period and , then write a formula for .    Period: seconds. .  Check: , the lowest height, and , the highest, half a period later.    "
+},
+{
+  "id": "xr124-lt7-bike",
+  "level": "2",
+  "url": "xr124-lt7.html#xr124-lt7-bike",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  This problem does not include a picture. Draw one before you start.  A bicycle is turned upside down for a repair, and its front wheel is spun at a steady speed. The hub of the wheel is inches above the floor, and the valve stem is inches from the hub. The wheel makes one full turn every seconds. At , the valve stem is level with the hub and moving down. Let be the height of the valve stem above the floor, in inches, seconds after that moment.     At , where does the model start? Which base function matches?    Level with the hub means on the midline, and it is moving down. The base function is .      Find the maximum, minimum, midline, and amplitude.    Maximum: inches. Minimum: inches. Midline: . Amplitude: .      Find the period and , then write a formula for .    Period: seconds. .    "
+},
+{
+  "id": "xr124-lt7-temperature",
+  "level": "2",
+  "url": "xr124-lt7.html#xr124-lt7-temperature",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  On a spring day, the temperature in a city rises and falls between a low of degrees Fahrenheit at 3 a.m. and a high of degrees Fahrenheit at 3 p.m., and the pattern repeats every hours. Let be the temperature, in degrees Fahrenheit, hours after 9 a.m.     At 9 a.m., where is the temperature in its cycle? Which base function matches?    9 a.m. is halfway between the low at 3 a.m. and the high at 3 p.m., so the temperature is on the midline and rising. The base function is .      Write a formula for .    Midline: . Amplitude: . Period: hours, so .  Check: 3 p.m. is , and .      Use your formula to find the temperature at 1 p.m.    1 p.m. is . degrees Fahrenheit. Make sure your calculator is in radian mode.    "
+},
+{
+  "id": "xr124-lt8",
+  "level": "1",
+  "url": "xr124-lt8.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT8: Exponential Functions",
+  "body": " LT8: Exponential Functions   On the final, this learning target is one question. You find an exponential formula through two points, then work a percent growth or decay problem: explain where the factor comes from, write the formula, and evaluate it. With two points, plug both in, divide one equation by the other to cancel , and solve for . Then substitute back to find . For a percent written as a decimal , growth gives and decay gives .       Find a formula for the exponential function whose graph passes through the given points. Show how you find and how you find .     and    The points give and . Divide the second equation by the first:  Then , so . The formula is .  Check: .      and    The points give and . Dividing,  Then , so . The formula is . The outputs are getting smaller, so it makes sense that is less than .      and    The points give and . Dividing, the exponents subtract: .  Then , so . The formula is .  Check: .          For each function, decide whether it shows growth or decay, and by what percent each time goes up by .        Decay. , so it decreases by each time.         Growth. , so it increases by each time.         Growth of each time, since .         Decay of each time, since . Watch for reading this as decay; is the part that remains.        A savings account starts with and earns interest each year. Let be the value of the account, in dollars, years after it is opened.     What is the growth factor ? Explain in a complete sentence where it comes from.    . Each year the account keeps all of its value, which is , and gains more, so it is multiplied by .      Write a formula for , then find the value of the account years after it is opened.    , and .          A cup of coffee has milligrams of caffeine. After someone drinks it, their body removes of the caffeine that is left each hour. Let be the amount of caffeine in their body, in milligrams, hours after they finish the coffee.     What is the decay factor ? Explain in a complete sentence where it comes from.    . Each hour of the caffeine is removed, so of it remains, and written as a decimal is .      Write a formula for , then find the amount of caffeine left hours after the coffee is finished.    , and milligrams.  Watch for , which would mean only is left each hour.      "
+},
+{
+  "id": "xr124-lt8-points",
+  "level": "2",
+  "url": "xr124-lt8.html#xr124-lt8-points",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Find a formula for the exponential function whose graph passes through the given points. Show how you find and how you find .     and    The points give and . Divide the second equation by the first:  Then , so . The formula is .  Check: .      and    The points give and . Dividing,  Then , so . The formula is . The outputs are getting smaller, so it makes sense that is less than .      and    The points give and . Dividing, the exponents subtract: .  Then , so . The formula is .  Check: .    "
+},
+{
+  "id": "xr124-lt8-factors",
+  "level": "2",
+  "url": "xr124-lt8.html#xr124-lt8-factors",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  For each function, decide whether it shows growth or decay, and by what percent each time goes up by .        Decay. , so it decreases by each time.         Growth. , so it increases by each time.         Growth of each time, since .         Decay of each time, since . Watch for reading this as decay; is the part that remains.    "
+},
+{
+  "id": "xr124-lt8-savings",
+  "level": "2",
+  "url": "xr124-lt8.html#xr124-lt8-savings",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  A savings account starts with and earns interest each year. Let be the value of the account, in dollars, years after it is opened.     What is the growth factor ? Explain in a complete sentence where it comes from.    . Each year the account keeps all of its value, which is , and gains more, so it is multiplied by .      Write a formula for , then find the value of the account years after it is opened.    , and .    "
+},
+{
+  "id": "xr124-lt8-caffeine",
+  "level": "2",
+  "url": "xr124-lt8.html#xr124-lt8-caffeine",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  A cup of coffee has milligrams of caffeine. After someone drinks it, their body removes of the caffeine that is left each hour. Let be the amount of caffeine in their body, in milligrams, hours after they finish the coffee.     What is the decay factor ? Explain in a complete sentence where it comes from.    . Each hour of the caffeine is removed, so of it remains, and written as a decimal is .      Write a formula for , then find the amount of caffeine left hours after the coffee is finished.    , and milligrams.  Watch for , which would mean only is left each hour.    "
+},
+{
+  "id": "xr124-lt9",
+  "level": "1",
+  "url": "xr124-lt9.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT9: Increasing, Decreasing, and Concavity",
+  "body": " LT9: Increasing, Decreasing, and Concavity   On the final, this learning target is one question about a graph. You give the intervals where the function is increasing and where it is decreasing, and decide whether the graph is concave up or concave down at a given point. Read the graph from left to right: increasing means the graph rises and decreasing means it falls. Write intervals with -values, from where the graph starts rising or falling to where it stops. Concave up bends upward like a cup, and concave down bends downward like a cap.       The graph shows for .   A cubic curve that rises to a high point at x = negative 2, falls to a low point at x = 2, and rises again.   A smooth curve from (negative 4, negative 1) to (4, 3), with dots at both endpoints. It rises to a high point at (negative 2, 3), falls through (0, 1) to a low point at (2, negative 1), and then rises to (4, 3).     f(x) = (x^3 - 12*x)\/8 + 1               On what interval(s) is increasing?    and .      On what interval(s) is decreasing?    .  The intervals use -values. Watch for writing the heights, like , instead.      Is the graph concave up or concave down at ? At ?    At , the graph is at a high point and bends downward like a cap, so it is concave down. At , it is at a low point and bends upward like a cup, so it is concave up.          The graph shows for .   A cubic curve that falls to a low point at x = 0, rises to a high point at x = 4, and falls again.   A smooth curve from about (negative 2, 6.33) to (6, 1), with dots at both endpoints. It falls to a low point at (0, 1), rises to a high point at about (4, 6.33), and then falls to (6, 1).     f(x) = -x^3\/6 + x^2 + 1               On what interval(s) is increasing? On what interval(s) is it decreasing?    Increasing on . Decreasing on and .      Is the graph concave up or concave down at ? At ?    Concave up at , where it has a low point. Concave down at , where it has a high point.      The graph changes from one kind of bending to the other at . Where is it concave up, and where is it concave down?    Concave up on and concave down on .          The graph shows for .   A wave from x = 0 to x = 12 with high points at x = 2 and x = 10 and a low point at x = 6.   A smooth wave from (0, 0) to (12, 0), with dots at both endpoints. It rises to a high point at (2, 2), falls through (4, 0) to a low point at (6, negative 2), rises through (8, 0) to a high point at (10, 2), and falls to (12, 0).     f(x) = 2*sin(pi*x\/4)               On what interval(s) is increasing? On what interval(s) is it decreasing?    Increasing on and . Decreasing on and .      Is the graph concave up or concave down at ? At ?    Concave up at , the low point. Concave down at , a high point.      "
+},
+{
+  "id": "xr124-lt9-graph-1",
+  "level": "2",
+  "url": "xr124-lt9.html#xr124-lt9-graph-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  The graph shows for .   A cubic curve that rises to a high point at x = negative 2, falls to a low point at x = 2, and rises again.   A smooth curve from (negative 4, negative 1) to (4, 3), with dots at both endpoints. It rises to a high point at (negative 2, 3), falls through (0, 1) to a low point at (2, negative 1), and then rises to (4, 3).     f(x) = (x^3 - 12*x)\/8 + 1               On what interval(s) is increasing?    and .      On what interval(s) is decreasing?    .  The intervals use -values. Watch for writing the heights, like , instead.      Is the graph concave up or concave down at ? At ?    At , the graph is at a high point and bends downward like a cap, so it is concave down. At , it is at a low point and bends upward like a cup, so it is concave up.    "
+},
+{
+  "id": "xr124-lt9-graph-2",
+  "level": "2",
+  "url": "xr124-lt9.html#xr124-lt9-graph-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  The graph shows for .   A cubic curve that falls to a low point at x = 0, rises to a high point at x = 4, and falls again.   A smooth curve from about (negative 2, 6.33) to (6, 1), with dots at both endpoints. It falls to a low point at (0, 1), rises to a high point at about (4, 6.33), and then falls to (6, 1).     f(x) = -x^3\/6 + x^2 + 1               On what interval(s) is increasing? On what interval(s) is it decreasing?    Increasing on . Decreasing on and .      Is the graph concave up or concave down at ? At ?    Concave up at , where it has a low point. Concave down at , where it has a high point.      The graph changes from one kind of bending to the other at . Where is it concave up, and where is it concave down?    Concave up on and concave down on .    "
+},
+{
+  "id": "xr124-lt9-wave",
+  "level": "2",
+  "url": "xr124-lt9.html#xr124-lt9-wave",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  The graph shows for .   A wave from x = 0 to x = 12 with high points at x = 2 and x = 10 and a low point at x = 6.   A smooth wave from (0, 0) to (12, 0), with dots at both endpoints. It rises to a high point at (2, 2), falls through (4, 0) to a low point at (6, negative 2), rises through (8, 0) to a high point at (10, 2), and falls to (12, 0).     f(x) = 2*sin(pi*x\/4)               On what interval(s) is increasing? On what interval(s) is it decreasing?    Increasing on and . Decreasing on and .      Is the graph concave up or concave down at ? At ?    Concave up at , the low point. Concave down at , a high point.    "
+},
+{
+  "id": "xr124-lt10",
+  "level": "1",
+  "url": "xr124-lt10.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT10: Exponential and Log Equations",
+  "body": " LT10: Exponential and Log Equations   On the final, this learning target is one question. You solve an exponential equation and a log equation, giving an exact answer and a rounded one, and then work a heating or cooling model: find and and solve for a time. Get the exponential (or the ) alone before you undo it. is base and is base . If , then . If , then . In , is the surrounding temperature and is the starting temperature. Keep values unrounded until the last step.       Solve each equation. Give an exact answer, then round it to two decimal places.         This one comes out to a whole number, since . Watch for multiplying first to get ; the exponent belongs only to the .                          is negative, and dividing by makes the answer positive.          Solve each equation. Give an exact answer, then round it to two decimal places when it is not a whole number.                 is base , so undo it with , not .                          A mug of hot cocoa is F when it is poured, and it sits on a table in a room that stays at F. The temperature of the cocoa, in degrees Fahrenheit, minutes after it is poured can be modeled by     Find and , then write the model.    , the room temperature that the cocoa cools toward. The starting temperature is , so .      How many minutes after it is poured is the cocoa F? Set up an equation and solve it. Give an exact answer, then round it to two decimal places.     The cocoa is F about minutes after it is poured.      Will the cocoa ever cool to F? Explain using the model.    No. is always positive, so is always above . The cocoa gets closer and closer to room temperature but never goes below it.        A stick of butter is taken out of the refrigerator at F and set on the counter in a kitchen that stays at F. The temperature of the butter, in degrees Fahrenheit, minutes after it comes out of the refrigerator can be modeled by     Find and , then write the model.    , the kitchen temperature. , so .  When an object warms up, is negative, because it starts below the surrounding temperature.      The butter is soft enough to spread at F. How many minutes after it comes out of the refrigerator does that happen? Give an exact answer, then round it to two decimal places.     The butter reaches F about minutes after it comes out of the refrigerator.      "
+},
+{
+  "id": "xr124-lt10-exp",
+  "level": "2",
+  "url": "xr124-lt10.html#xr124-lt10-exp",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Solve each equation. Give an exact answer, then round it to two decimal places.         This one comes out to a whole number, since . Watch for multiplying first to get ; the exponent belongs only to the .                          is negative, and dividing by makes the answer positive.    "
+},
+{
+  "id": "xr124-lt10-log",
+  "level": "2",
+  "url": "xr124-lt10.html#xr124-lt10-log",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Solve each equation. Give an exact answer, then round it to two decimal places when it is not a whole number.                 is base , so undo it with , not .                    "
+},
+{
+  "id": "xr124-lt10-cocoa",
+  "level": "2",
+  "url": "xr124-lt10.html#xr124-lt10-cocoa",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  A mug of hot cocoa is F when it is poured, and it sits on a table in a room that stays at F. The temperature of the cocoa, in degrees Fahrenheit, minutes after it is poured can be modeled by     Find and , then write the model.    , the room temperature that the cocoa cools toward. The starting temperature is , so .      How many minutes after it is poured is the cocoa F? Set up an equation and solve it. Give an exact answer, then round it to two decimal places.     The cocoa is F about minutes after it is poured.      Will the cocoa ever cool to F? Explain using the model.    No. is always positive, so is always above . The cocoa gets closer and closer to room temperature but never goes below it.    "
+},
+{
+  "id": "xr124-lt10-butter",
+  "level": "2",
+  "url": "xr124-lt10.html#xr124-lt10-butter",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  A stick of butter is taken out of the refrigerator at F and set on the counter in a kitchen that stays at F. The temperature of the butter, in degrees Fahrenheit, minutes after it comes out of the refrigerator can be modeled by     Find and , then write the model.    , the kitchen temperature. , so .  When an object warms up, is negative, because it starts below the surrounding temperature.      The butter is soft enough to spread at F. How many minutes after it comes out of the refrigerator does that happen? Give an exact answer, then round it to two decimal places.     The butter reaches F about minutes after it comes out of the refrigerator.    "
+},
+{
+  "id": "xr124-lt11",
+  "level": "1",
+  "url": "xr124-lt11.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT11: Right Triangles",
+  "body": " LT11: Right Triangles   On the final, this learning target is one question. You use two sides of a right triangle to find the third side, several trig values as fractions, and both acute angles, and then you solve one application problem. Use degree mode. , , , and , , and are their reciprocals. , where is the hypotenuse, and the two acute angles add to .       In the right triangle below, the right angle is at .   A right triangle with legs 28 and b and hypotenuse 53.   Right triangle with the right angle at C in the lower left, A at the lower right, and B at the top. The vertical leg from C to B has length 28, the horizontal leg from C to A is labeled b, and the hypotenuse from A to B has length 53.           A  B  C  28  b  53         Find .         Find , , , and as fractions.    From , the opposite side is and the adjacent side is . From , the opposite side is and the adjacent side is .  , , , .      Find angles and in degrees, rounded to two decimal places.    , and .          In the right triangle below, the right angle is at .   A right triangle with legs 12 and 35 and hypotenuse c.   Right triangle with the right angle at C in the lower left, A at the lower right, and B at the top. The vertical leg from C to B has length 12, the horizontal leg from C to A has length 35, and the hypotenuse from A to B is labeled c.           A  B  C  12  35  c         Find .    , so .      Find , , , and as fractions.    , , , .  Notice that . The side adjacent to is the side opposite .      Find angles and in degrees, rounded to two decimal places.    , and .        In the right triangle below, the right angle is at , angle is , and the hypotenuse is .   A right triangle with a 52 degree angle at A, hypotenuse 18, and legs a and b.   Right triangle with the right angle at C in the lower left, A at the lower right, and B at the top. The angle at A is marked 52 degrees. The vertical leg from C to B is labeled a, the horizontal leg from C to A is labeled b, and the hypotenuse has length 18.           A  B  C  a  b  18  52^\\circ         Find , , and angle . Round to two decimal places.    is opposite : , so .  is adjacent to : , so .  .          Draw a picture for each problem. Round each answer to two decimal places.     A -foot ladder leans against a wall and makes a angle with the level ground. How high up the wall does the ladder reach?    The ladder is the hypotenuse, and the height on the wall is opposite the angle.      A wheelchair ramp rises feet over a horizontal distance of feet. What angle does the ramp make with the ground?    The rise is opposite the angle and the horizontal distance is adjacent to it.      From a point on level ground feet from the base of a building, the angle of elevation to the top of the building is . How tall is the building?    The height is opposite the angle and the feet is adjacent to it.      A zip line cable is feet long and drops feet from start to finish. What angle does the cable make with the horizontal?    The cable is the hypotenuse and the drop is opposite the angle.      A -foot rope runs from the top of a tent pole to a stake in the ground feet from the base of the pole. What angle does the rope make with the ground?    The rope is the hypotenuse and the feet along the ground is adjacent to the angle.      "
+},
+{
+  "id": "xr124-lt11-tri-1",
+  "level": "2",
+  "url": "xr124-lt11.html#xr124-lt11-tri-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  In the right triangle below, the right angle is at .   A right triangle with legs 28 and b and hypotenuse 53.   Right triangle with the right angle at C in the lower left, A at the lower right, and B at the top. The vertical leg from C to B has length 28, the horizontal leg from C to A is labeled b, and the hypotenuse from A to B has length 53.           A  B  C  28  b  53         Find .         Find , , , and as fractions.    From , the opposite side is and the adjacent side is . From , the opposite side is and the adjacent side is .  , , , .      Find angles and in degrees, rounded to two decimal places.    , and .    "
+},
+{
+  "id": "xr124-lt11-tri-2",
+  "level": "2",
+  "url": "xr124-lt11.html#xr124-lt11-tri-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  In the right triangle below, the right angle is at .   A right triangle with legs 12 and 35 and hypotenuse c.   Right triangle with the right angle at C in the lower left, A at the lower right, and B at the top. The vertical leg from C to B has length 12, the horizontal leg from C to A has length 35, and the hypotenuse from A to B is labeled c.           A  B  C  12  35  c         Find .    , so .      Find , , , and as fractions.    , , , .  Notice that . The side adjacent to is the side opposite .      Find angles and in degrees, rounded to two decimal places.    , and .    "
+},
+{
+  "id": "xr124-lt11-tri-3",
+  "level": "2",
+  "url": "xr124-lt11.html#xr124-lt11-tri-3",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  In the right triangle below, the right angle is at , angle is , and the hypotenuse is .   A right triangle with a 52 degree angle at A, hypotenuse 18, and legs a and b.   Right triangle with the right angle at C in the lower left, A at the lower right, and B at the top. The angle at A is marked 52 degrees. The vertical leg from C to B is labeled a, the horizontal leg from C to A is labeled b, and the hypotenuse has length 18.           A  B  C  a  b  18  52^\\circ         Find , , and angle . Round to two decimal places.    is opposite : , so .  is adjacent to : , so .  .    "
+},
+{
+  "id": "xr124-lt11-apps",
+  "level": "2",
+  "url": "xr124-lt11.html#xr124-lt11-apps",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Draw a picture for each problem. Round each answer to two decimal places.     A -foot ladder leans against a wall and makes a angle with the level ground. How high up the wall does the ladder reach?    The ladder is the hypotenuse, and the height on the wall is opposite the angle.      A wheelchair ramp rises feet over a horizontal distance of feet. What angle does the ramp make with the ground?    The rise is opposite the angle and the horizontal distance is adjacent to it.      From a point on level ground feet from the base of a building, the angle of elevation to the top of the building is . How tall is the building?    The height is opposite the angle and the feet is adjacent to it.      A zip line cable is feet long and drops feet from start to finish. What angle does the cable make with the horizontal?    The cable is the hypotenuse and the drop is opposite the angle.      A -foot rope runs from the top of a tent pole to a stake in the ground feet from the base of the pole. What angle does the rope make with the ground?    The rope is the hypotenuse and the feet along the ground is adjacent to the angle.    "
+},
+{
+  "id": "xr124-lt12",
+  "level": "1",
+  "url": "xr124-lt12.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "LT12: Polynomials",
+  "body": " LT12: Polynomials   On the final, this learning target is one question. From a factored formula, you find the zeros, the degree, the leading coefficient, and the end behavior. From a graph, you find the zeros, decide whether the degree is even or odd and whether the leading coefficient is positive or negative, and describe the end behavior. A factor gives a zero at . With no repeated factors, the degree is the number of linear factors, and the leading coefficient is the number in front when the formula is multiplied out.     Positive leading coefficient  Negative leading coefficient    Even degree  both ends up  both ends down    Odd degree  down left, up right  up left, down right         For each polynomial, find all zeros, the degree, the leading coefficient, and the end behavior.        Zeros: , , . Degree: . Leading coefficient: .  Odd degree with a negative leading coefficient: the graph goes up on the left and down on the right.         Zeros: , , , . Degree: . Leading coefficient: .  Even degree with a negative leading coefficient: both ends go down.         Zeros: , , , . Degree: . Leading coefficient: .  Even degree with a positive leading coefficient: both ends go up.  The factor counts as a linear factor and gives the zero .         Zeros: , . Degree: . Leading coefficient: .  Even degree with a negative leading coefficient: both ends go down. This is a parabola that opens downward.         Zeros: gives , and the other factors give and . Degree: .  Leading coefficient: multiplying the terms of the factors gives , so it is .  Odd degree with a positive leading coefficient: the graph goes down on the left and up on the right.          The graph of a polynomial is shown below. The arrows show that the graph keeps going in the same direction.   A polynomial graph with four zeros whose ends both point up.   A smooth curve that comes down from the upper left, crosses the x-axis at x = negative 5, dips below the axis, crosses at x = negative 2, rises a little above the axis, crosses at x = 1, dips below the axis again, crosses at x = 4, and rises toward the upper right. Both ends have arrows pointing up.     q(x) = 0.05*(x + 5)*(x + 2)*(x - 1)*(x - 4)             Find all zeros of . Is the degree even or odd? Is the leading coefficient positive or negative? Describe the end behavior.    Zeros: , , , .  Both ends go up, so the degree is even and the leading coefficient is positive. Four zeros also fits a degree of .       The graph of a polynomial is shown below.   A polynomial graph with three zeros that starts up on the left and ends down on the right.   A smooth curve that comes down from the upper left, crosses the x-axis at x = negative 3, dips below the axis, rises to cross at x = 0, rises above the axis, falls to cross at x = 3, and continues down toward the lower right. The left end has an arrow pointing up and the right end has an arrow pointing down.     q(x) = -0.3*(x + 3)*x*(x - 3)             Find all zeros of . Is the degree even or odd? Is the leading coefficient positive or negative? Describe the end behavior.    Zeros: , , .  The ends go in opposite directions, so the degree is odd. The graph goes up on the left and down on the right, so the leading coefficient is negative.         The graph of a polynomial is shown below.   A polynomial graph with five zeros that starts down on the left and ends up on the right.   A smooth curve that comes up from the lower left, crosses the x-axis at x = negative 4, rises above the axis, falls to cross at x = negative 2, dips below the axis, rises to cross at x = 0, rises above the axis, falls to cross at x = 2, dips below the axis, and rises to cross at x = 4 and continue toward the upper right. The left end has an arrow pointing down and the right end has an arrow pointing up.     q(x) = 0.02*(x + 4)*(x + 2)*x*(x - 2)*(x - 4)             Find all zeros of . Is the degree even or odd? Is the leading coefficient positive or negative? Describe the end behavior.    Zeros: , , , , .  The ends go in opposite directions, so the degree is odd. The graph goes down on the left and up on the right, so the leading coefficient is positive.      "
+},
+{
+  "id": "xr124-lt12-formulas",
+  "level": "2",
+  "url": "xr124-lt12.html#xr124-lt12-formulas",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  For each polynomial, find all zeros, the degree, the leading coefficient, and the end behavior.        Zeros: , , . Degree: . Leading coefficient: .  Odd degree with a negative leading coefficient: the graph goes up on the left and down on the right.         Zeros: , , , . Degree: . Leading coefficient: .  Even degree with a negative leading coefficient: both ends go down.         Zeros: , , , . Degree: . Leading coefficient: .  Even degree with a positive leading coefficient: both ends go up.  The factor counts as a linear factor and gives the zero .         Zeros: , . Degree: . Leading coefficient: .  Even degree with a negative leading coefficient: both ends go down. This is a parabola that opens downward.         Zeros: gives , and the other factors give and . Degree: .  Leading coefficient: multiplying the terms of the factors gives , so it is .  Odd degree with a positive leading coefficient: the graph goes down on the left and up on the right.    "
+},
+{
+  "id": "xr124-lt12-graph-1",
+  "level": "2",
+  "url": "xr124-lt12.html#xr124-lt12-graph-1",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  The graph of a polynomial is shown below. The arrows show that the graph keeps going in the same direction.   A polynomial graph with four zeros whose ends both point up.   A smooth curve that comes down from the upper left, crosses the x-axis at x = negative 5, dips below the axis, crosses at x = negative 2, rises a little above the axis, crosses at x = 1, dips below the axis again, crosses at x = 4, and rises toward the upper right. Both ends have arrows pointing up.     q(x) = 0.05*(x + 5)*(x + 2)*(x - 1)*(x - 4)             Find all zeros of . Is the degree even or odd? Is the leading coefficient positive or negative? Describe the end behavior.    Zeros: , , , .  Both ends go up, so the degree is even and the leading coefficient is positive. Four zeros also fits a degree of .    "
+},
+{
+  "id": "xr124-lt12-graph-2",
+  "level": "2",
+  "url": "xr124-lt12.html#xr124-lt12-graph-2",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  The graph of a polynomial is shown below.   A polynomial graph with three zeros that starts up on the left and ends down on the right.   A smooth curve that comes down from the upper left, crosses the x-axis at x = negative 3, dips below the axis, rises to cross at x = 0, rises above the axis, falls to cross at x = 3, and continues down toward the lower right. The left end has an arrow pointing up and the right end has an arrow pointing down.     q(x) = -0.3*(x + 3)*x*(x - 3)             Find all zeros of . Is the degree even or odd? Is the leading coefficient positive or negative? Describe the end behavior.    Zeros: , , .  The ends go in opposite directions, so the degree is odd. The graph goes up on the left and down on the right, so the leading coefficient is negative.    "
+},
+{
+  "id": "xr124-lt12-graph-3",
+  "level": "2",
+  "url": "xr124-lt12.html#xr124-lt12-graph-3",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  The graph of a polynomial is shown below.   A polynomial graph with five zeros that starts down on the left and ends up on the right.   A smooth curve that comes up from the lower left, crosses the x-axis at x = negative 4, rises above the axis, falls to cross at x = negative 2, dips below the axis, rises to cross at x = 0, rises above the axis, falls to cross at x = 2, dips below the axis, and rises to cross at x = 4 and continue toward the upper right. The left end has an arrow pointing down and the right end has an arrow pointing up.     q(x) = 0.02*(x + 4)*(x + 2)*x*(x - 2)*(x - 4)             Find all zeros of . Is the degree even or odd? Is the leading coefficient positive or negative? Describe the end behavior.    Zeros: , , , , .  The ends go in opposite directions, so the degree is odd. The graph goes down on the left and up on the right, so the leading coefficient is positive.    "
+},
+{
   "id": "activity-function-fundamentals",
   "level": "1",
   "url": "activity-function-fundamentals.html",

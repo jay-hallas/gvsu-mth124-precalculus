@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="gq124-3-graph-c-figure" width="210" height="210" viewBox="0 0 210 210">
+  <defs>
+    <clipPath id="gq124-3-graph-c-__clipPath-0">
+      <rect x="5.0" y="5.0" width="200.0" height="200.0"/>
+    </clipPath>
+    <clipPath id="gq124-3-graph-c-__clipPath-1">
+      <rect x="5.0" y="5.0" width="200.0" height="200.0"/>
+    </clipPath>
+  </defs>
+  <g id="gq124-3-graph-c-grid" stroke="#ccc" stroke-width="1">
+    <line x1="16.8" y1="205.0" x2="16.8" y2="5.0"/>
+    <line x1="46.2" y1="205.0" x2="46.2" y2="5.0"/>
+    <line x1="75.6" y1="205.0" x2="75.6" y2="5.0"/>
+    <line x1="105.0" y1="205.0" x2="105.0" y2="5.0"/>
+    <line x1="134.4" y1="205.0" x2="134.4" y2="5.0"/>
+    <line x1="163.8" y1="205.0" x2="163.8" y2="5.0"/>
+    <line x1="193.2" y1="205.0" x2="193.2" y2="5.0"/>
+    <line x1="5.0" y1="193.2" x2="205.0" y2="193.2"/>
+    <line x1="5.0" y1="163.8" x2="205.0" y2="163.8"/>
+    <line x1="5.0" y1="134.4" x2="205.0" y2="134.4"/>
+    <line x1="5.0" y1="105.0" x2="205.0" y2="105.0"/>
+    <line x1="5.0" y1="75.6" x2="205.0" y2="75.6"/>
+    <line x1="5.0" y1="46.2" x2="205.0" y2="46.2"/>
+    <line x1="5.0" y1="16.8" x2="205.0" y2="16.8"/>
+  </g>
+  <g id="gq124-3-graph-c-axes" stroke="black" stroke-width="2">
+    <line id="gq124-3-graph-c-__line-14" x1="5.0" y1="105.0" x2="205.0" y2="105.0" stroke="black" stroke-width="2"/>
+    <g id="gq124-3-graph-c-__g-0">
+      <line id="gq124-3-graph-c-__line-15" x1="46.2" y1="108.0" x2="46.2" y2="102.0"/>
+      <line id="gq124-3-graph-c-__line-16" x1="163.8" y1="108.0" x2="163.8" y2="102.0"/>
+      <line id="gq124-3-graph-c-__line-17" x1="46.2" y1="108.0" x2="46.2" y2="102.0"/>
+      <line id="gq124-3-graph-c-__line-18" x1="163.8" y1="108.0" x2="163.8" y2="102.0"/>
+    </g>
+    <line id="gq124-3-graph-c-__line-19" x1="105.0" y1="205.0" x2="105.0" y2="5.0" stroke="black" stroke-width="2"/>
+    <g id="gq124-3-graph-c-__g-1">
+      <line id="gq124-3-graph-c-__line-20" x1="102.0" y1="163.8" x2="108.0" y2="163.8"/>
+      <line id="gq124-3-graph-c-__line-21" x1="102.0" y1="46.2" x2="108.0" y2="46.2"/>
+      <line id="gq124-3-graph-c-__line-22" x1="102.0" y1="163.8" x2="108.0" y2="163.8"/>
+      <line id="gq124-3-graph-c-__line-23" x1="102.0" y1="46.2" x2="108.0" y2="46.2"/>
+    </g>
+  </g>
+  <g id="gq124-3-graph-c-__label-0" transform="translate(46.2,116.0) translate(-7.5,-0.0)">
+    <g id="gq124-3-graph-c-__g-2">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
+        <defs>
+          <path id="gq124-3-graph-c-MJX-2-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+          <path id="gq124-3-graph-c-MJX-2-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-2}" data-semantic-speech="minus 2">
+              <use data-c="2D" xlink:href="#gq124-3-graph-c-MJX-2-NCM-N-2D"/>
+              <use data-c="32" xlink:href="#gq124-3-graph-c-MJX-2-NCM-N-32" transform="translate(333,0)"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="gq124-3-graph-c-__label-1" transform="translate(163.8,116.0) translate(-4.5,-0.0)">
+    <g id="gq124-3-graph-c-__g-3">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="gq124-3-graph-c-MJX-3-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{2}" data-semantic-speech="2">
+              <use data-c="32" xlink:href="#gq124-3-graph-c-MJX-3-NCM-N-32"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="gq124-3-graph-c-__label-2" transform="translate(94.0,163.8) translate(-15.1,-6.0)">
+    <g id="gq124-3-graph-c-__g-4">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="15.080px" height="12.056px" role="img" focusable="false" viewBox="0 -666 833 666" x="0.0" y="0.0">
+        <defs>
+          <path id="gq124-3-graph-c-MJX-4-NCM-N-2D" d="M11 187L276 187L276 245L11 245Z"/>
+          <path id="gq124-3-graph-c-MJX-4-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="text" data-semantic-role="unknown" data-semantic-font="normal" data-semantic-annotation="clearspeak:unit;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{-2}" data-semantic-speech="minus 2">
+              <use data-c="2D" xlink:href="#gq124-3-graph-c-MJX-4-NCM-N-2D"/>
+              <use data-c="32" xlink:href="#gq124-3-graph-c-MJX-4-NCM-N-32" transform="translate(333,0)"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="gq124-3-graph-c-__label-3" transform="translate(94.0,46.2) translate(-9.0,-6.0)">
+    <g id="gq124-3-graph-c-__g-5">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: 0.000px" width="9.048px" height="12.056px" role="img" focusable="false" viewBox="0 -666 500 666" x="0.0" y="0.0">
+        <defs>
+          <path id="gq124-3-graph-c-MJX-5-NCM-N-32" d="M237 666C186 666 143 648 106 612C69 576 50 534 50 483C50 449 75 424 106 424C136 424 161 450 161 480C161 513 137 536 105 536C102 536 100 536 98 535C117 584 161 627 224 627C306 627 352 556 352 470C352 403 318 331 250 255L62 43C49 28 50 29 50 0L421 0L450 180L417 180C409 129 402 100 396 91C391 86 361 84 306 84L139 84L236 179C304 243 390 312 419 365C439 400 449 435 449 470C449 588 357 666 237 666Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mtext" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-annotation="general:text;clearspeak:simple;nemeth:number;depth:1" data-semantic-id="0" data-semantic-attributes="latex:\text{2}" data-semantic-speech="2">
+              <use data-c="32" xlink:href="#gq124-3-graph-c-MJX-5-NCM-N-32"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <path id="gq124-3-graph-c-__path-0" d="M 193.2 105.0 L 193.1 100.4 L 192.7 95.8 L 191.9 91.2 L 190.9 86.7 L 189.6 82.3 L 188.1 77.9 L 186.2 73.7 L 184.1 69.6 L 181.8 65.6 L 179.2 61.8 L 176.4 58.1 L 173.3 54.7 L 170.0 51.4 L 166.6 48.3 L 162.9 45.5 L 159.1 42.9 L 155.1 40.6 L 151.0 38.5 L 146.8 36.6 L 142.4 35.1 L 138.0 33.8 L 133.5 32.8 L 128.9 32.1 L 124.3 31.6 L 119.7 31.5 L 115.1 31.6 L 110.5 32.1 L 105.9 32.8 L 101.4 33.8 L 97.0 35.1 L 92.6 36.6 L 88.4 38.5 L 84.3 40.6 L 80.3 42.9 L 76.5 45.5 L 72.8 48.3 L 69.4 51.4 L 66.1 54.7 L 63.1 58.1 L 60.2 61.8 L 57.6 65.6 L 55.3 69.6 L 53.2 73.7 L 51.3 77.9 L 49.8 82.3 L 48.5 86.7 L 47.5 91.2 L 46.8 95.8 L 46.3 100.4 L 46.2 105.0 L 46.3 109.6 L 46.8 114.2 L 47.5 118.8 L 48.5 123.3 L 49.8 127.7 L 51.3 132.1 L 53.2 136.3 L 55.3 140.4 L 57.6 144.4 L 60.2 148.2 L 63.1 151.9 L 66.1 155.3 L 69.4 158.6 L 72.8 161.7 L 76.5 164.5 L 80.3 167.1 L 84.3 169.4 L 88.4 171.5 L 92.6 173.4 L 97.0 174.9 L 101.4 176.2 L 105.9 177.2 L 110.5 177.9 L 115.1 178.4 L 119.7 178.5 L 124.3 178.4 L 128.9 177.9 L 133.5 177.2 L 138.0 176.2 L 142.4 174.9 L 146.8 173.4 L 151.0 171.5 L 155.1 169.4 L 159.1 167.1 L 162.9 164.5 L 166.6 161.7 L 170.0 158.6 L 173.3 155.3 L 176.4 151.9 L 179.2 148.2 L 181.8 144.4 L 184.1 140.4 L 186.2 136.3 L 188.1 132.1 L 189.6 127.7 L 190.9 123.3 L 191.9 118.8 L 192.7 114.2 L 193.1 109.6 L 193.2 105.0 Z" stroke="#0072CE" stroke-width="2.5" fill="none"/>
+  <g id="gq124-3-graph-c-__label-4" transform="translate(28.5,28.5) translate(2.2,0.0)">
+    <g id="gq124-3-graph-c-__g-6">
+      <text font-family="sans-serif" font-size="14">(c)</text>
+    </g>
+  </g>
+</svg>
